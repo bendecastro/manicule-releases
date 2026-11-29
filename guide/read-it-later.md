@@ -1,0 +1,42 @@
+# Read it later
+
+Back to the [guide](README.md).
+
+## Add a page to your reading queue
+<!-- guide: commands item.readLater readLater.toggle readLater.page page.readLater -->
+
+Read later puts a page in your reading queue. It works on bookmarks and on remembered pages. A page you do not read within 30 days drops out of the queue on its own, so the queue never fills up with things you will not read. Dropped pages stay saved.
+
+**Keys**: `r` turns Read later on or off for the bookmark you are on, or for every selected one. In the save form, `Alt+R` does the same. You can also set a browser-wide shortcut for **Read later this page** (see [Keys](keys.md#global-shortcuts)): it saves the page with the mark, with no form, and pressing it again within a few seconds takes it back.
+
+**Mouse**: right-click a bookmark and choose **Read later**. In the save form, turn on **Read later** under **Save with**.
+
+**Example**: a long article turns up at work. Press `Alt+Shift+S`, then `Alt+R`, then `Enter`. Tonight it is waiting in Read later.
+
+Rows marked Read later show an open book and the reading time, for example "Read later · 12 min".
+
+## Choose what to read next
+<!-- guide: commands goTo.readLater item.upNext upNext.toggle upNext.move; places Read later, Up next -->
+
+**Read later** in the sidebar lists your queue in three parts: **Up next** (up to five pages you want to read first), then the rest of the queue, newest first, then a folded **Dropped from queue** list. The heading shows how many pages there are and their total reading time. New Tab shows Up next too, with its count and total time.
+
+![Read later with one page in Up next and two more in the queue](images/read-later.png)
+
+**Keys**: `g` then `r` goes to Read later. `R` (Shift and `r`) puts a page in Up next or takes it out. In Read later, `J` and `K` move a page down or up in Up next. On New Tab's Up next rows, `r` takes the mark off, `c` marks the page read and `f` favorites it. To sort any list by reading time, press `s` then `r`; for queue order, `s` then `q`.
+
+**Mouse**: click **Read later** in the sidebar. Right-click a page and choose **Up next**. Click **Dropped from queue** to unfold it.
+
+**Example**: five articles sit in your queue. Press `R` on the two you want first; they move to Up next. Use `J` to put the shorter one second.
+
+## Mark a page read
+<!-- guide: commands readLater.markRead -->
+
+Marking a page read takes it out of the queue and Up next. The page stays saved.
+
+**Keys**: in Read later, `c` (Done) marks the page, or every selected page, read. Reading to the end of an article in Manicule's reader marks it read on its own (see [Look closer at a bookmark](look-closer-at-a-bookmark.md#read-watch-or-view-a-bookmark)).
+
+**Mouse**: in Read later, tick the pages' checkboxes and click **Done** in the bar above the list.
+
+**Example**: you finish an article in the browser. Back in Read later, press `c` on it. The change bar says "Marked read", with Undo.
+
+Change how long an unread page stays in the queue in Settings, Reading, **Drop unread Read later marks**.

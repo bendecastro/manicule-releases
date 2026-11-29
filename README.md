@@ -32,7 +32,7 @@ The helper saves your tags, notes and favorites as Markdown files, by default in
 
 4. Check: within a few seconds Settings shows **Connected ✓** with the helper's version, and `manicule-helper status` in a terminal lists your browser and the Markdown folder. If `manicule-helper` is not found, the installer printed the line to add to your shell's startup file.
 
-The files the helper writes are described in [FORMAT.md](FORMAT.md).
+The files the helper writes are described in [FORMAT.md](FORMAT.md). How to use Manicule, job by job, is in the [user guide](guide/README.md).
 
 ## Main keyboard shortcuts
 

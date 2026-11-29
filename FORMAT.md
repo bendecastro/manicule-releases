@@ -127,10 +127,10 @@ Status: **built** = written today. **reserved (item)** = not written yet; the wo
 | `image_copy` | `imageCopy` | time | When the current image copy or screenshot was taken. | built |
 | `image_copy_file`, `image_copy_cleared` | `copies.image` | as `page_text_file`, `page_text_cleared` | The same for the image copy or screenshot. | built |
 | `full_copy` | `fullCopy` | time | When the full copy file was last taken; `has:copy` reads it. | reserved (066-full-copies) |
-| `later` | `later` | time | Marked Read later, at this time; absent when not marked. | reserved (064-read-later) |
-| `up_next` | `upNext` | number | Place in Up next, 1 first; absent when not in Up next. Positions are whole numbers with no gaps. | reserved (064-read-later) |
-| `dropped` | `dropped` | time | When the read-later mark lapsed unread (Dropped from queue); cleared when marked again. | reserved (064-read-later) |
-| `read` | `read` | time | When the page was last marked read. | reserved (064-read-later) |
+| `later` | `later` | time | Marked Read later, at this time; absent when not marked. A value that is not a time reads as none and is dropped on the next save. With `dropped` also set (a hand edit), `later` decides: marked when it is after `dropped`, else dropped. | built |
+| `up_next` | `upNext` | number | Place in Up next, 1 first; absent when not in Up next. Written without gaps; readers tolerate gaps and ties (records merged from several machines), ordering by place, then `later`, then normalized URL. A value that is not a whole number from 1 reads as none. | built |
+| `dropped` | `dropped` | time | When the read-later mark lapsed unread (Dropped from queue); cleared when marked again. | built |
+| `read` | `read` | time | When the page was last marked read. | built |
 | `reading_position` | `readingPosition` | number from 0 to 1 | How far through the page text the reader was left, to resume there. A video's place is `facts.position`. | reserved (064-read-later) |
 | `due` | `due` | time | When it is due. Snooze sets a later `due`; Done removes it. There is no separate snooze field: `is:snoozed` is a `due` in the future. Snooze writes the start of the chosen day in local time, as a UTC time. A date alone (`due: 2026-12-04`, typed by hand) is the start of that day in the reading computer's time zone (the agent's choice); a value that is not a date or time reads as none and is dropped on the next save. | built |
 | `remembered` | `remembered` | time | A remembered page, remembered at this time. Kept when the page gets a bookmark (decision 405): a Chrome bookmark of this URL on the reading machine takes precedence, so the page shows there as a bookmark, and as a remembered page wherever no bookmark exists. Cleared when the page is deleted as a bookmark in Manicule or the old address is trashed by an explicit Manicule address change; a rekey carries it to the new address. | built |
