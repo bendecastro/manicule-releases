@@ -20,9 +20,9 @@ To update: download the zip again, replace the folder's contents with the new fi
 
 ## 2. Install the helper (optional)
 
-The helper saves your tags, notes and favorites as Markdown files, by default in `~/Documents/Manicule`. It runs on Linux (x64 and arm64) and on Macs with Apple silicon, and needs nothing else installed.
+The helper takes scheduled backups, follows your desktop theme and lets AI agents reach Manicule. It runs on Linux (x64 and arm64) and on Macs with Apple silicon, and needs nothing else installed.
 
-1. Open Manicule's Settings (press `g` then `,` in the app) and go to **Markdown files and helper**.
+1. Open Manicule's Settings (press `g` then `,` in the app) and go to **Helper**.
 2. Click **Set up the helper**, then **Allow helper connection**, and accept the browser's prompt. If Settings asks you to reload Manicule, do so.
 3. Run the one-line installer in a terminal. Settings shows it with a **Copy** button; it is:
 
@@ -30,7 +30,7 @@ The helper saves your tags, notes and favorites as Markdown files, by default in
    curl -fsSL https://github.com/bendecastro/manicule-releases/releases/latest/download/install.sh | sh -s -- --extension-id cihgdfpcmbllmmefmdimhppjapoioiaa
    ```
 
-4. Check: within a few seconds Settings shows **Connected ✓** with the helper's version, and `manicule-helper status` in a terminal lists your browser and the Markdown folder. If `manicule-helper` is not found, the installer printed the line to add to your shell's startup file.
+4. Check: within a few seconds Settings shows **Connected ✓** with the helper's version, and `manicule-helper status` in a terminal lists your browser and the helper's folder. If `manicule-helper` is not found, the installer printed the line to add to your shell's startup file.
 
 The files the helper writes are described in [FORMAT.md](FORMAT.md). How to use Manicule, job by job, is in the [user guide](guide/README.md).
 

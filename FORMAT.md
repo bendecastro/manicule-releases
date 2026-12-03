@@ -1,8 +1,10 @@
 # Manicule's Markdown files
 
+> **Not a running feature.** Manicule no longer writes or reads these files, nor their copy files, and Import refuses the old backup zip that holds them. The current format is [the library folder](#the-library-folder), at the end of this page. The sections before it are kept as the record of format version 1, and for the field list in [Fields and compatibility](#fields-and-compatibility).
+
 With the helper installed, Manicule keeps one Markdown file for every bookmarked page in a folder on your computer (by default `Manicule` in your Documents folder; change it in Manicule's settings or with `manicule-helper folder <path>`). You, a sync app or an AI tool can read and edit these files; Manicule reads the changes back.
 
-This page describes format version 1. The code that writes and reads it is `writeSidecarFile` and `readSidecarFile` in `packages/core/src/sidecar-file.ts` in the Manicule repository; this page and that code must agree.
+This page describes format version 1. The code that writes and reads it is `writeSidecarFile` and `readSidecarFile` in `packages/core/src/sidecar-file.ts` in the Manicule repository, which reads and writes the front matter's YAML subset through `packages/core/src/front-matter.ts`; this page and that code must agree.
 
 ## One file per page
 
@@ -135,7 +137,7 @@ Status: **built** = written today. **reserved (item)** = not written yet; the wo
 | `due` | `due` | time | When it is due. Snooze sets a later `due`; Done removes it. There is no separate snooze field: `is:snoozed` is a `due` in the future. Snooze writes the start of the chosen day in local time, as a UTC time. A date alone (`due: 2026-12-04`, typed by hand) is the start of that day in the reading computer's time zone (the agent's choice); a value that is not a date or time reads as none and is dropped on the next save. | built |
 | `remembered` | `remembered` | time | A remembered page, remembered at this time. Kept when the page gets a bookmark (decision 405): a Chrome bookmark of this URL on the reading machine takes precedence, so the page shows there as a bookmark, and as a remembered page wherever no bookmark exists. Cleared when the page is deleted as a bookmark in Manicule or the old address is trashed by an explicit Manicule address change; a rekey carries it to the new address. | built |
 | `last_used` | `lastUsed` | time | When a remembered page was last used by an explicit action (Remember, re-Remember, restore, a note or tag edit), set in the same write as `updated` and carried with the winning record like any field. Opens and visits never write it; they stay in each machine's usage store, and the expiry date on a machine is the latest of this field, `updated` and local last use (the later of `opens` and permitted `history`), plus the expiry period (decision 405). A clock without `remembered` does not make a page remembered or eligible for expiry. | built |
-| `ai` | `ai` | map | AI metadata with its own `schema` version ([PRD §8.2](PRD.md#82-sidecar-store-and-fields-owned-by-manicule)). | reserved (010-ai) |
+| `ai` | `ai` | map | AI metadata with its own `schema` version ([PRD §8.2](PRD.md#82-records-and-fields)). | reserved (010-ai) |
 | `manicule` | (none) | number | The format version, `1`. | built |
 | (body) | `note` | Markdown | The note: the body up to `## Highlights`. | built |
 | (body) `## Highlights` | `highlights` | list | Highlights and clips ([Highlights](#highlights)). | reserved (065-highlights) |
@@ -219,4 +221,102 @@ manicule: 1
 ---
 
 Read the section on partial indexes again before the migration.
+```
+
+## The library folder
+
+The library folder holds the master copy: one file per bookmark, keyed by a permanent id rather than by address. The code that writes and reads it is `encodeLibraryFile`, `readLibraryFile`, `encodeLibraryMarker` and `readLibraryMarker` in `packages/core/src/library-file.ts`; this section and that code must agree.
+
+### Layout
+
+| Path | Holds |
+| --- | --- |
+| `.manicule/library.md` | The library marker: front matter with `manicule_library`, the format version (`1`). Manicule reads and writes nothing in a folder without it, and refuses a folder whose marker has a newer version. |
+| `<readable part>-<id>.md` | One bookmark. The readable part comes from the title when the file is first written and never changes. The name is only a label: the bookmark is the `id` in the front matter. |
+| `.manicule/folders/<id>.md` | One folder. |
+| `.manicule/deletes/<id>.md` | A delete record: what stays of a bookmark or folder you emptied from the Trash. Kept for good. |
+
+A bookmark in the Trash keeps its file: the delete is a stamped entry in it (`deleted`). Delete a bookmark through Manicule: a file you delete by hand is not a delete, and Manicule writes it back the next time it writes that bookmark. A sync app's conflict copy names the same `id` as the file it copies and is read as a second version of that bookmark.
+
+### Stamps
+
+Every field carries the stamp of its last write, written as `<time>.<counter>.<writer>`: the time in milliseconds since 1970 (UTC), a counter, and the id of the browser profile that wrote it. For one field the higher stamp wins; time first, then the counter, then the writer id.
+
+### Front matter
+
+| Key | Type | Meaning |
+| --- | --- | --- |
+| `manicule_library` | number, required | The library format version, `1`. A file with a higher one is not read. |
+| `kind` | `bookmark`, `folder` or `delete`, required | What the file holds. |
+| `id` | string, required | The permanent id. Identity comes from here, never from the file name. |
+| `fields` | list of maps, required | One entry per field, sorted by name. Each entry has `name`, `stamp`, and the value as one of `value`, `json` or `body`. |
+| `name` | string | Inside a `fields` entry: the field's name. Fields Manicule does not know are kept with their stamps and merged like the others. |
+| `stamp` | stamp | The stamp of the field's last write; inside `deleted`, of the delete; inside `purges`, of the purge. |
+| `value` | value | Inside a `fields` entry: the value, on its line or as a map below it. |
+| `json` | string | Inside a `fields` entry: the value as JSON, for a value the plain form cannot hold (a list of maps, an empty map). |
+| `body` | `true` | Inside the `note` field's entry: the note is the body, below the front matter. |
+| `deleted` | map | Only when the bookmark or folder is deleted: the delete's `stamp`, `seen` (a list of `name` and `stamp`: the stamp of each field the delete had seen; an edit the delete had not seen keeps the bookmark) and `live_twins`. |
+| `live_twins` | list of ids | Inside `deleted`: the bookmarks with the same address still live when this one was deleted. |
+| `purges` | list of maps | Your purges of this delete from the Trash: each `stamp`, and `purged_delete`, the stamp of the delete it purged. |
+| `purged_delete` | stamp | Inside a `purges` entry. |
+| `settled` | list of strings | The content hashes of hand-edited versions of this file you have already chosen on in Sync conflicts. |
+| `parent_chain` | list of maps | Delete records only: the folders from the bookmark's parent up to its root, innermost first, each with `id`, `title` and `position`, so a bookmark edited elsewhere after the purge can be put back in its folders. |
+| `title` | string | Inside a `parent_chain` entry: the folder's title. |
+| `position` | string | Inside a `parent_chain` entry: the folder's position value. |
+| `root` | `bookmarks-bar`, `other` or `mobile` | Delete records only: the root the chain ends at. |
+| `digest` | string, required | A digest of the whole file without this line (FNV-1a 64 of its UTF-8 bytes, 16 hex digits). A file whose bytes do not match it is not a version Manicule wrote. |
+
+Fields Manicule writes include `title`, `url`, `note`, `tags` and the read-later fields, and three with a fixed shape:
+
+- `kind`, the record's kind: `bookmark` or `folder`, written once when the bookmark or folder is made.
+- `place`, the move field: `parent` (the folder's id, or a root's reserved id `root:bookmarks-bar`, `root:other` or `root:mobile`), `previousParent` (the parent it moved from, or `null` for one made in place) and `previousRole` (the root, `bookmarks-bar`, `other` or `mobile`, that the previous parent sat under). Its stamp is the stamp of the move.
+- `position:<stamp>`, the position value: the order key among its siblings, in a field named by the stamp of the move that placed it (as `position:1796032800000.0.A`), so it counts only while that move is the bookmark's current `place`.
+
+A delete record keeps the bookmark's or folder's own `kind`, `title`, `place` and the `position:` field of that place, and no other field, so a folder emptied from the Trash comes back with its title and place when a bookmark inside it is edited elsewhere. It also keeps `deleted`, `purges` and `settled`.
+
+In a bookmark or folder file, the `kind` field names the same kind as the front matter's `kind`.
+
+### Editing by hand
+
+Every hand edit is shown in **Sync conflicts**, never taken in: a file whose bytes do not match its `digest` is shown beside the library's values, where you keep the file's text or the library's. Until you choose, Manicule does not write over that file. A file whose front matter does not parse or is not closed (a sync still in progress) is left alone until it can be read; it never deletes anything.
+
+### Library file example
+
+```markdown
+---
+manicule_library: 1
+kind: bookmark
+id: b7Kq2xR9
+fields:
+  - name: kind
+    stamp: "1796032800000.0.A"
+    value: bookmark
+  - name: later
+    stamp: "1796033100000.0.B"
+    value: 2026-11-30T10:05:00Z
+  - name: note
+    stamp: "1796032800000.0.A"
+    body: true
+  - name: place
+    stamp: "1796032800000.0.A"
+    value:
+      parent: fD3m8pLw
+      previousParent: root:bookmarks-bar
+      previousRole: bookmarks-bar
+  - name: position:1796032800000.0.A
+    stamp: "1796032800000.0.A"
+    value: a0
+  - name: tags
+    stamp: "1796032800000.0.B"
+    value: [postgres, performance]
+  - name: title
+    stamp: "1796032860000.0.A"
+    value: Postgres indexing in practice
+  - name: url
+    stamp: "1796032800000.0.A"
+    value: https://example.com/articles/postgres-indexing
+digest: "5d27fc66e25f9c3a"
+---
+
+Read the section on partial indexes again.
 ```

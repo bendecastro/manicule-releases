@@ -3,9 +3,9 @@
 Back to the [guide](README.md).
 
 ## Delete and restore
-<!-- guide: commands item.delete bookmark.delete trash.restore trash.restoreInto trash.purge goTo.trash; places Trash -->
+<!-- guide: commands item.delete bookmark.delete trash.restoreBookmark trash.restoreBookmarksInto goTo.trash trash.empty trash.previewPurge trash.purge; places Trash -->
 
-Deleting a bookmark removes it from the browser. Its tags and note wait in **Trash** for 30 days, in case you want it back. Deleting a folder deletes everything in it.
+Deleting a bookmark removes it from the browser. Its tags and note wait in **Trash**, in case you want it back. Deleting a folder deletes everything in it.
 
 **Keys**: `d` deletes the bookmark or folder you are on, or everything selected. `g` then `t` goes to Trash. In Trash, `r` restores a page to where it was. To restore into another folder, cut it with `x`, go to that folder and paste with `p`.
 
@@ -13,7 +13,9 @@ Deleting a bookmark removes it from the browser. Its tags and note wait in **Tra
 
 **Example**: you delete an old recipe and regret it a week later. Press `g` `t`, find it, and press `r`. It is back in its folder with its tags and note.
 
-Pages are removed from Trash for good after 30 days. Saving the same page again before then brings back its old tags and note.
+Nothing leaves Trash on its own. Saving the same page again brings back its old tags and note.
+
+To delete for good, press `d` on a row in Trash, or use **Empty Trash…** at the top of Trash (or `:` then `empty trash`). Manicule first lists every bookmark it would delete, with the count, and deletes only that list once you confirm. Bookmarks deleted for good leave the Trash on every computer and cannot be restored. If the Trash changed in the meantime, for example another computer brought a bookmark back, nothing is deleted and the list is shown again.
 
 ## Undo a change
 <!-- guide: commands undo redo changeset.undo -->
@@ -26,16 +28,27 @@ Almost every change in Manicule can be taken back: a delete, a move, a tag, a sn
 
 **Example**: you moved twenty bookmarks into the wrong folder. Press `u`; all twenty go back where they were. Press `U` and they move again.
 
+## See every change in Activity
+<!-- guide: commands goTo.activity; places Activity -->
+
+**Activity** lists every change from the last 30 days, newest first: who made it (you, Manicule, or an agent by the name it gave, which Manicule cannot check), what changed and when. Each change has **Undo**, or **Redo** once undone; when neither is possible, the row says why. This is where you undo a change an agent made.
+
+When an agent asks for a large or destructive change, it waits at the top of Activity as a plan. **Discard** cancels it, so the agent cannot apply it. A plan that needs your click (by default, changes that cannot be undone, such as emptying the trash; Settings, Agents, **Require a click in Manicule** picks which) also has **Apply**: it runs only when you click it. The number beside Activity in the sidebar counts the plans waiting.
+
+**Keys**: open the launcher, type "activity" and choose **Go to Activity**. There, `j` and `k` move between the buttons and `Enter` presses one.
+
+**Mouse**: click **Activity** in the sidebar, after Broken links.
+
 ## Remove duplicates
 <!-- guide: commands goTo.duplicates; places Duplicates -->
 
-**Duplicates** lists pages you saved more than once, with the folder each copy is in. They share one set of tags and one note.
+**Duplicates** lists pages you saved more than once, with the folder each copy is in. Each copy is its own bookmark with its own tags and note.
 
-**Keys**: open it from the launcher (`:` then `duplicates`). On a copy you do not need, `d` deletes that copy; the tags and note stay with the others.
+**Keys**: open it from the launcher (`:` then `duplicates`). On a copy you do not need, `d` deletes that copy. It goes to Trash with its own tags and note, so you can still restore it; the other copies keep theirs.
 
 **Mouse**: click **Duplicates** in the sidebar, then the delete button on the extra copy.
 
-**Example**: the same news site is in Bookmarks bar and in Unsorted. In Duplicates, delete the one in Unsorted.
+**Example**: the same news site is in Bookmarks bar and in Unsorted. In Duplicates, delete the one in Unsorted. If you had tagged that one, restore it from Trash, copy the tags, and delete it again.
 
 ## Find broken links
 <!-- guide: commands goTo.broken linkCheck.start linkCheck.cancel; places Broken links -->
@@ -51,25 +64,34 @@ To check, Manicule needs access to all sites. It explains why and asks only when
 **Example**: after a few years, some of your saved shops have closed. Run the check, select everything it lists with `Ctrl+A`, and press `d`.
 
 ## Settle sync conflicts
-<!-- guide: commands goTo.conflicts conflict.choose syncConflict.open; places Sync conflicts -->
+<!-- guide: commands goTo.conflicts syncConflict.answer; places Sync conflicts -->
 
-If you keep your bookmarks in Markdown files and sync them with Syncthing (see [Markdown files and the helper](markdown-files-and-the-helper.md)), two computers sometimes change the same file at once. Syncthing then keeps both versions. **Sync conflicts** shows in the sidebar while there are any.
+**Sync conflicts** lists the changes Manicule will not settle on its own while it keeps this browser and your library alike: a bookmark file changed by hand (every hand edit waits here; none is taken in until you answer), a bookmark you changed in this browser while the library changed it too, folders that appeared while Manicule was closed, and two bookmarks it cannot tell apart. Each row says what happened, shows both values, and has one button per answer, such as **Keep this browser's title** or **Keep the library's title**. It shows in the sidebar only while it lists something.
 
-**Keys**: open it from the launcher (`:` then `conflicts`). Move to a conflict with `j` and `k` and press `Enter` to see both versions side by side; `Esc` closes them.
+**Keys**: open it from the launcher (`:` then `conflicts`). Move with `j` and `k` and press `Enter` on a button.
 
-**Mouse**: click **Sync conflicts** in the sidebar, click **Open** on a conflict, and click **Keep this version** on the one you want.
+**Mouse**: click **Sync conflicts** in the sidebar, then the button for the answer you want.
 
-**Example**: you edited a note on two computers on the same evening. In Sync conflicts, compare the two notes and keep the longer one.
+**Example**: you renamed a bookmark here while another computer renamed it too. The row shows both titles; click the one to keep, and every computer gets it.
 
-You can undo your choice. Manicule never deletes Syncthing's extra copy; delete it yourself once you have chosen. Only Syncthing's conflict copies are recognised.
+## Confirm changes before they are made
+<!-- guide: commands goTo.mirrorPreview mirrorPreview.answer -->
+
+**Changes to confirm** is the preview Manicule shows before it makes a change you may not expect: a large change, such as deleting more than 25 bookmarks at once, and bookmarks changed or added in this browser while Manicule was not running. A large change says how many bookmarks it touches, in which folders, and whether it goes into the library or into this browser; it waits until you click **Confirm**. A change found at start shows this browser's value beside the library's, with one button for each. If anything changed since the preview was shown, nothing is written and the preview shows the change again.
+
+**Keys**: open it from the launcher (`:` then `confirm`), or press `Enter` on its entry in **Needs attention**.
+
+**Mouse**: click **Open the preview** on its entry in **Needs attention**, then the button for the answer you want.
+
+**Example**: you deleted a folder of 40 bookmarks in this browser. Manicule waits; the preview says it will delete 40 bookmarks from the library. Click **Confirm** and every computer gets the change.
 
 ## See what needs attention
 <!-- guide: commands goTo.needsAttention attention.dismiss; places Needs attention -->
 
-**Needs attention** lists trouble Manicule cannot fix on its own: a helper that needs an update or does not answer, a Markdown save or a scheduled backup that failed, sync conflicts waiting, stored data the browser may clear or has cleared, and bookmarks that are due. Each row says what happened and has one button to fix it. It shows first in the sidebar, with its count, only while there is something in it, and an entry leaves by itself once the trouble is fixed. The count of trouble entries (not bookmarks due) also shows on Manicule's toolbar icon.
+**Needs attention** lists trouble Manicule cannot fix on its own: a helper that needs an update or does not answer, a scheduled backup that failed, stored data the browser may clear or has cleared, and bookmarks that are due. Each row says what happened and has one button to fix it. It shows first in the sidebar, with its count, only while there is something in it, and an entry leaves by itself once the trouble is fixed. The count of trouble entries (not bookmarks due) also shows on Manicule's toolbar icon.
 
 **Keys**: `g` then `n` opens it. Move with `j` and `k` and press `Enter` to run the row's button. To hide a row you cannot fix now, open the launcher (`:`) on it and choose **Dismiss**; it comes back if the trouble changes (for example, a backup fails again). Some rows, such as lost stored data, cannot be dismissed.
 
-**Mouse**: click **Needs attention** in the sidebar, then the button on a row: **Update**, **Retry**, **Open Settings**, **Open Sync conflicts** or **Open Due**.
+**Mouse**: click **Needs attention** in the sidebar, then the button on a row: **Update**, **Retry**, **Open Settings** or **Open Due**.
 
-**Example**: the toolbar icon shows 1. Press `g` then `n`: the Markdown save failed because the disk is full. Free some space and press `Enter` on **Retry**; the row goes away.
+**Example**: the toolbar icon shows 1. Press `g` then `n`: the scheduled backup failed because the disk is full. Free some space and press `Enter` on **Retry**; the row goes away.

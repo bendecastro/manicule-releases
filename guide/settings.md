@@ -3,7 +3,7 @@
 Back to the [guide](README.md).
 
 ## Open Settings
-<!-- guide: commands goTo.settings; places Settings -->
+<!-- guide: commands goTo.settings library.previewJoin library.join library.resumeMirror; places Settings -->
 
 Settings holds the choices that apply everywhere in Manicule. If Settings is already open in a tab, Manicule brings that tab forward instead of opening another.
 
@@ -23,9 +23,26 @@ Settings is in groups:
 - **Search providers**: the websites the launcher can search.
 - **Copies**: whether to keep page text, and sites to never keep it from.
 - **Reading**: how long an unread page stays in the reading queue.
-- **Markdown files and helper**: see [Markdown files and the helper](markdown-files-and-the-helper.md).
+- **Helper**: see [The helper](markdown-files-and-the-helper.md).
+- **Library**: see [Share your library](#share-your-library-with-your-other-browsers) below.
 - **Backup**: see [Back up and import](back-up-and-import.md).
 - **Privacy**: see below.
+
+## Share your library with your other browsers
+
+A library is one copy of your bookmarks, with their folders, tags and notes, kept as files in a library folder on each computer. Every browser you connect to it shows the same bookmarks: a change in one reaches the others once your sync app (such as Syncthing) has copied the folder. A browser you do not connect keeps its own bookmarks.
+
+It needs [the helper](markdown-files-and-the-helper.md). Every browser you connect needs Chrome's own bookmark sync turned off, or Manicule refuses to connect it. In Chrome: open `chrome://settings/account`, then under **In your Google Account** turn off Bookmarks (in older Chrome: Settings › You and Google › Sync and Google services › Manage what you sync › Customize sync, then turn off Bookmarks, or turn sync off). Keep it off afterwards: while it is on, Manicule pauses and says so.
+
+Your phone is not part of this yet: the bookmarks on your phone and the ones in the library stay separate. With Bookmarks off, your phone no longer gets this computer's bookmarks through Google.
+
+**Keys**: none; this is in Settings.
+
+**Mouse**: open Settings, **Library**, and click **Set up**. Check the library folder, then **Preview the join**. The preview counts the bookmarks that match, those added to this browser, those added to the library and possible duplicates. **Keep both** keeps everything from both sides; **Make this browser match exactly** moves this browser's extra bookmarks to Trash. Click **Join** to connect. Manicule saves a copy of this browser's bookmarks first.
+
+**Example**: you use Chrome at work and Helium at home. Set up the helper on both computers and let Syncthing share the library folder. Join from the first browser, which starts the library in the empty folder, then join from the second; both then show the same bookmarks.
+
+If the mirror stops, **Library** says why and what to do. When another tool keeps changing the same bookmarks back and forth, Manicule stops mirroring them; stop that tool, then click **Resume the mirror**, and Manicule reads the library folder again and takes in what arrived meanwhile.
 
 ## Privacy and search learning
 <!-- guide: commands usage.clear -->

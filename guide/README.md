@@ -19,7 +19,8 @@ To install Manicule, see the [README](https://github.com/bendecastro/manicule-re
 - [Get around](get-around.md)
 - [Clean up](clean-up.md)
 - [Keys](keys.md)
-- [Markdown files and the helper](markdown-files-and-the-helper.md)
+- [The helper](markdown-files-and-the-helper.md)
+- [Use Manicule from an AI agent](use-manicule-from-an-ai-agent.md)
 - [Back up and import](back-up-and-import.md)
 - [Settings](settings.md)
 

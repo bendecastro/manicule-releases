@@ -5,7 +5,7 @@ Back to the [guide](README.md).
 ## Back up your library
 <!-- guide: commands state.preview state.replace state.add state.sideFiles -->
 
-Your bookmarks themselves live in the browser, and the browser's own sync carries them. Manicule's extras (tags, notes, favorites, due dates, the reading queue, Trash, smart collections, kept page text and your settings) live in Manicule. A backup file holds all of these, so you can bring them back on this computer or move them to another.
+Your bookmarks themselves live in the browser. Between your computers, the library carries them (see [Share your library](settings.md#share-your-library-with-your-other-browsers)); a browser not connected to a library keeps its own. Manicule's extras (tags, notes, favorites, due dates, the reading queue, Trash, smart collections, kept page text and your settings) live in Manicule. A backup file holds all of these, so you can bring them back on this computer or move them to another.
 
 **Keys**: none; backups are in Settings.
 
@@ -23,7 +23,7 @@ Your bookmarks themselves live in the browser, and the browser's own sync carrie
 A backup file does not hold the bookmarks themselves, your permissions or your shortcuts.
 
 ## Bring bookmarks from another app
-<!-- guide: commands import.preview import.apply import.undo backup.preview backup.import -->
+<!-- guide: commands import.preview import.apply import.undo -->
 
 Import can also read bookmarks from other browsers and bookmark services. It recognises the file by what is in it. Everything goes into a new **Imported** folder in Other bookmarks, and one Undo takes all of it back.
 
@@ -32,10 +32,9 @@ You can import:
 - a bookmarks file (HTML) from Chrome, Firefox, Raindrop, linkding or similar;
 - a Raindrop CSV export: its collections become folders, and its tags, notes, pictures and favorites come too;
 - a Karakeep or Linkwarden export: lists and collections become folders;
-- a Pocket export: every saved page with its tags and the date it was saved;
-- an old Manicule backup zip of Markdown files.
+- a Pocket export: every saved page with its tags and the date it was saved.
 
-Pages you already have are skipped, and your own tags and notes are never overwritten. Unread and archived pages from linkding, Karakeep and Pocket get the tags `unread` and `archived`. Files over 32 MB are refused.
+An old Manicule backup zip of Markdown files is refused; export a Manicule file instead. Pages you already have are skipped, and your own tags and notes are never overwritten. Unread and archived pages from linkding, Karakeep and Pocket get the tags `unread` and `archived`. Files over 32 MB are refused.
 
 **Keys**: none; import is in Settings.
 
