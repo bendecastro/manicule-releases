@@ -7,7 +7,7 @@ Back to the [guide](README.md).
 
 Read later puts a page in your reading queue. It works on bookmarks and on remembered pages. A page you do not read within 30 days drops out of the queue on its own, so the queue never fills up with things you will not read. Dropped pages stay saved.
 
-**Keys**: `r` turns Read later on or off for the bookmark you are on, or for every selected one. In the save form, `Alt+R` does the same. You can also set a browser-wide shortcut for **Read later this page** (see [Keys](keys.md#global-shortcuts)): it saves the page with the mark, with no form, and pressing it again within a few seconds takes it back.
+**Keys**: `r` turns Read later on or off for the bookmark you are on, or for every selected one. In the save form, `Alt+R` does the same. You can also set a browser-wide shortcut for **Read later this page** (see [Keys](keys.md#global-shortcuts)): it marks the page, with no form, and pressing it again within a few seconds takes it back.
 
 **Mouse**: right-click a bookmark and choose **Read later**. In the save form, turn on **Read later** under **Save with**.
 
@@ -33,10 +33,12 @@ Rows marked Read later show an open book and the reading time, for example "Read
 
 Marking a page read takes it out of the queue and Up next. The page stays saved.
 
-**Keys**: in Read later, `c` (Done) marks the page, or every selected page, read. Reading to the end of an article in Manicule's reader marks it read on its own (see [Look closer at a bookmark](look-closer-at-a-bookmark.md#read-watch-or-view-a-bookmark)).
+**Keys**: in Read later, `c` (Done) marks the page, or every selected page, read; elsewhere too, on a page with no due date. Reading to the end of an article in Manicule's reader marks it read on its own (see [Look closer at a bookmark](look-closer-at-a-bookmark.md#read-watch-or-view-a-bookmark)).
 
 **Mouse**: in Read later, tick the pages' checkboxes and click **Done** in the bar above the list.
 
 **Example**: you finish an article in the browser. Back in Read later, press `c` on it. The change bar says "Marked read", with Undo.
 
-Change how long an unread page stays in the queue in Settings, Reading, **Drop unread Read later marks**.
+Read later on a page you have not saved does not make a bookmark. Manicule keeps the page on its own, in Read later and in Remembered, and moves it to Trash 30 days after you last used it. To keep it for good, press **Remember** or **Bookmark this** on it (see [Keep a page without bookmarking it](remember-a-page.md)).
+
+Change how long these last in Settings, For later, **Clean up what you set aside**.

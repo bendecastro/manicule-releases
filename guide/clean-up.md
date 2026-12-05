@@ -37,7 +37,7 @@ When an agent asks for a large or destructive change, it waits at the top of Act
 
 **Keys**: open the launcher, type "activity" and choose **Go to Activity**. There, `j` and `k` move between the buttons and `Enter` presses one.
 
-**Mouse**: click **Activity** in the sidebar, after Broken links.
+**Mouse**: click **Activity** in the sidebar, just above Trash.
 
 ## Remove duplicates
 <!-- guide: commands goTo.duplicates; places Duplicates -->
@@ -90,7 +90,7 @@ To check, Manicule needs access to all sites. It explains why and asks only when
 
 **Needs attention** lists trouble Manicule cannot fix on its own: a helper that needs an update or does not answer, a scheduled backup that failed, stored data the browser may clear or has cleared, and bookmarks that are due. Each row says what happened and has one button to fix it. It shows first in the sidebar, with its count, only while there is something in it, and an entry leaves by itself once the trouble is fixed. The count of trouble entries (not bookmarks due) also shows on Manicule's toolbar icon.
 
-**Keys**: `g` then `n` opens it. Move with `j` and `k` and press `Enter` to run the row's button. To hide a row you cannot fix now, open the launcher (`:`) on it and choose **Dismiss**; it comes back if the trouble changes (for example, a backup fails again). Some rows, such as lost stored data, cannot be dismissed.
+**Keys**: `g` then `n` opens it. Move with `j` and `k` and press `Enter` to run the row's button. To hide a row you cannot fix now, press `d` on it (or click its **Dismiss** button, or choose **Dismiss** in the launcher); it comes back if the trouble changes (for example, a backup fails again). Some rows, such as lost stored data, cannot be dismissed.
 
 **Mouse**: click **Needs attention** in the sidebar, then the button on a row: **Update**, **Retry**, **Open Settings** or **Open Due**.
 

@@ -19,10 +19,10 @@ Settings is in groups:
 
 - **General**: the default save folder, the theme (light or dark, and colour schemes such as Catppuccin Mocha and Tokyo Night, or your own), Manicule as New Tab, the key strip, column widths.
 - **Folder numbers**: which folder has which number.
-- **Keys**: the global shortcuts, with a link to change them (see [Keys](keys.md#global-shortcuts)).
+- **Browser shortcuts**: the global shortcuts, why one has no key, the open-tabs permission Save window as stack needs, and a link to change them (see [Keys](keys.md#global-shortcuts)).
 - **Search providers**: the websites the launcher can search.
 - **Copies**: whether to keep page text, and sites to never keep it from.
-- **Reading**: how long an unread page stays in the reading queue.
+- **Reading**: how long an unread page stays in the reading queue, an unsaved page kept for Read later or Snooze stays before going to Trash, and an overdue due date stays before it clears.
 - **Helper**: see [The helper](markdown-files-and-the-helper.md).
 - **Library**: see [Share your library](#share-your-library-with-your-other-browsers) below.
 - **Backup**: see [Back up and import](back-up-and-import.md).
@@ -38,7 +38,7 @@ Your phone is not part of this yet: the bookmarks on your phone and the ones in 
 
 **Keys**: none; this is in Settings.
 
-**Mouse**: open Settings, **Library**, and click **Set up**. Check the library folder, then **Preview the join**. The preview counts the bookmarks that match, those added to this browser, those added to the library and possible duplicates. **Keep both** keeps everything from both sides; **Make this browser match exactly** moves this browser's extra bookmarks to Trash. Click **Join** to connect. Manicule saves a copy of this browser's bookmarks first.
+**Mouse**: open Settings, **Library**, and click **Set up**. Answer whether your library is already on another computer, then click **Choose folder…** and pick the library folder: an empty one for a new library, or the one your sync app brought. Then click **Preview the join**. The preview counts the bookmarks that match, those added to this browser, those added to the library and possible duplicates. **Keep both** keeps everything from both sides; **Make this browser match exactly** moves this browser's extra bookmarks to Trash. Click **Join** to connect. Manicule saves a copy of this browser's bookmarks first.
 
 **Example**: you use Chrome at work and Helium at home. Set up the helper on both computers and let Syncthing share the library folder. Join from the first browser, which starts the library in the empty folder, then join from the second; both then show the same bookmarks.
 

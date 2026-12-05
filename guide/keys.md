@@ -42,10 +42,10 @@ On a Mac, use `Option` for `Alt`.
 
 **Keys**: there is no key to change shortcuts; the browser keeps them.
 
-**Mouse**: open Settings, **Keys**, and click **Change in browser**. The browser's shortcut page opens, where you can set or change each one.
+**Mouse**: open Settings, **Browser shortcuts**, and click **Open Chrome's shortcuts page**. The browser's shortcut page opens, where you can set or change each one.
 
-**Example**: you use Remember every day. In Settings, Keys, click **Change in browser** and give **Remember this page** the shortcut `Alt+Shift+K`.
+**Example**: you use Remember every day. In Settings, Browser shortcuts, click **Open Chrome's shortcuts page** and give **Remember this page** the shortcut `Alt+Shift+K`.
 
-The browser may skip a shortcut that another extension already uses. Manicule then shows a warning with a link to fix it.
+The browser may skip a shortcut that another extension already uses. Manicule then shows a warning with a link to Settings, **Browser shortcuts**, which says why each shortcut has no key. A shortcut that is set but does nothing may be taken by the system or another extension; Manicule can't tell.
 
 The keys inside Manicule cannot be changed.

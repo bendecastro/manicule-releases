@@ -29,13 +29,19 @@ The helper updates itself when Manicule does. If an update fails, Settings shows
 
 ## The helper's folder
 
-By default the helper uses a Manicule folder in your Documents folder; scheduled backups go beside it.
+By default the helper uses a Manicule folder in your Documents folder. You rarely need it, so it sits in the folded **For the nerds** part of Settings, **Helper**, with version details and the helper's command-line commands, each with **Copy** for bug reports.
 
 **Keys**: none.
 
-**Mouse**: in Settings, **Helper**, click **Choose folder…**. Files already in the old folder stay where they are; you can delete them.
+**Mouse**: in Settings, **Helper**, open **For the nerds** and click **Choose folder…** under **Manicule's folder**. Files already in the old folder stay where they are; you can delete them.
 
-For bug reports, Settings has a folded **For the nerds** part with version details and the helper's command-line commands, each with **Copy**.
+## Where backups go
+
+Scheduled backups stay on this computer, outside your library, in Manicule's own app folder: `~/.local/share/manicule/backups` on Linux, `~/Library/Application Support/Manicule/backups` on a Mac.
+
+**Keys**: none.
+
+**Mouse**: in Settings, **Backup**, click **Choose folder…** next to **Backup folder** to keep them somewhere else. Backups already written stay where they are.
 
 ## Let an AI agent use your bookmarks
 

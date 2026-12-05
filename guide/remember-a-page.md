@@ -5,7 +5,7 @@ Back to the [guide](README.md).
 ## Remember a page
 <!-- guide: commands remember.page remembered.add -->
 
-Remember keeps a page in Manicule without adding it to your browser's bookmarks. Use it for pages you may want again but do not want to file: a product you looked at, an answer you found. You can search for a remembered page like a bookmark. It is kept for a year after you last opened it, then it goes.
+Remember keeps a page in Manicule without adding it to your browser's bookmarks. Use it for pages you may want again but do not want to file: a product you looked at, an answer you found. You can search for a remembered page like a bookmark. It is forgotten a year after you last opened it: it goes to Trash, where you can still restore it. A page you only marked Read later or snoozed, without saving it, is kept the same way but leaves sooner, 30 days after you last used it or after its day; Remember keeps it for the full year.
 
 Manicule only remembers a page when you ask. It never collects pages by itself.
 
@@ -18,14 +18,14 @@ Manicule only remembers a page when you ask. It never collects pages by itself.
 A page is either a bookmark or remembered, never both.
 
 ## See and tidy remembered pages
-<!-- guide: commands goTo.remembered remembered.bookmark remembered.bookmarkPages remembered.edit remembered.trash; places Remembered -->
+<!-- guide: commands goTo.remembered remembered.bookmark remembered.bookmarkPages remembered.edit remembered.expire remembered.trash; places Remembered -->
 
-**Remembered** in the sidebar lists every remembered page, the one that expires soonest first. Each row shows the date it will be removed unless you open it.
+**Remembered** in the sidebar lists every remembered page, the one forgotten soonest first. Every remembered page, wherever it shows, has the Remembered icon and says when it is forgotten unless you open it ("Forgotten in 3 months"; hover for the date), in a warning colour in its last two weeks. When that day comes Manicule moves it to Trash and Activity lists "Forgotten: N remembered pages", with Undo; search `expires:<7d` finds the pages forgotten within a week. A remembered page's details show the same date with **Bookmark this**.
 
-**Keys**: `g` then `m` goes to Remembered. On a remembered page, `b` makes it a real bookmark (**Bookmark this**), `e` edits its tags, and `d` moves it to Trash. With several selected, each key acts on all of them.
+**Keys**: `g` then `m` goes to Remembered. A remembered page takes the bookmark keys: F2 renames it, `f` favorites it, `z` snoozes it, `t` tags it, `e` edits its details and `d` moves it to Trash. `b` makes it a real bookmark (**Bookmark this**), and so does moving it into a folder with `m` or cutting and pasting it (`x`). With several selected, each key acts on all of them.
 
 **Mouse**: click **Remembered** in the sidebar. Right-click a row, or use its menu, for **Bookmark this**.
 
-**Example**: one of the kettles turns out to be the one you want. Go to Remembered with `g` `m`, move to it, and press `b`. It becomes a bookmark in your default save folder and stops expiring.
+**Example**: one of the kettles turns out to be the one you want. Go to Remembered with `g` `m`, move to it, and press `b`. It becomes a bookmark in your default save folder and is not forgotten now.
 
 If you later delete that bookmark in the browser, the page goes back to Remembered rather than to Trash.

@@ -38,8 +38,27 @@ An old Manicule backup zip of Markdown files is refused; export a Manicule file 
 
 **Keys**: none; import is in Settings.
 
-**Mouse**: open Settings, **Backup**, click **Import**, and choose the file. Check the preview, then confirm.
+**Mouse**: open Settings, **Backup**, click **Import**, and choose the file. Check the preview, then confirm. The preview's **Fill in covers and descriptions** box is ticked: confirming then asks the browser for access to all sites and, once the bookmarks are in, [fills them in](#fill-in-your-library). Say no, or untick the box, and the bookmarks are imported as they are.
 
 **Example**: you are moving from Raindrop. Export a CSV from Raindrop, then in Manicule click **Import** and choose it. The preview says how many bookmarks and folders will be added and which are already here. Confirm, and your Raindrop collections appear under Imported.
 
 If your bookmarks change between the preview and confirming, Manicule changes nothing and asks you to preview again.
+
+## Fill in your library
+<!-- guide: commands fillIn.start fillIn.cancel -->
+
+Bookmarks you made before Manicule, or brought in from another app, often have no picture or description. **Fill in your library** visits each of their pages once, without your logins, and adds what a new save would have: a picture, a description, whether it is an article or a video, and facts such as the author or the channel. It only fills blanks: a description, picture or type you set yourself stays as it is, and a value you deliberately cleared stays hidden. It can also keep an article's page text if you have turned that on.
+
+Like the broken-link check, it needs access to all sites, and asks only when you click. It reads a few pages at a time, waits between two visits to the same site, skips addresses on your own network and the sites you listed under "Never keep page text from", and also checks each link as it goes. Cancel stops it, and Resume goes on where it stopped, even after the browser restarts. When it ends, Activity says how many bookmarks it filled in.
+
+**Keys**: none; Fill in your library is in Settings.
+
+**Mouse**: start it in one of three places:
+
+- **Import**: leave **Fill in covers and descriptions** ticked in the preview of a file from another app.
+- **The full app**: while some bookmarks have no picture and no description, a card above the list offers **Fill in**. **Not now** hides the card for good; Settings still has the run.
+- **Settings**: open **Backup**, **Fill in your library**, and click **Start**. The line under it shows how many pages were read, filled in, had nothing to fill, were blocked or failed. **Cancel** stops the run, **Resume** goes on, and **Start** reads every page that still lacks something again.
+
+If you say no to access, nothing is filled in and everything else stays as it was. Rows get their pictures as each page is read, not only at the end. When no picture is available, the row shows a site tile instead. A link check from the run can help you find broken links, but it does not change the bookmark’s saved details.
+
+**Example**: you imported 400 bookmarks from Pocket. Click **Start**, and over the next minutes their rows get pictures and descriptions. Ten sites refused the visit; the progress line counts them as blocked.

@@ -3,29 +3,31 @@
 Back to the [guide](README.md).
 
 ## See and edit a bookmark's details
-<!-- guide: commands move.into item.edit item.note bookmark.update -->
+<!-- guide: commands move.into item.edit item.note bookmark.update bookmark.editFields -->
 
-The details show everything about one bookmark: its folder, tags, note, due date, reading queue, reading time and when you added it. You can change them right there.
+The details show one bookmark the same way whatever it is: its title, a short line of facts (who made it, when, how long), its address, one main button, what it is (the text, the video, the picture), your note and tags, and the copies Manicule kept. Its folder, type, due date, reading queue, reading time and when you added it are folded under **Details**. You can change them right there.
 
-**Keys**: `l` (or `→`) shows the details of the bookmark you are on. `e` starts editing at the title; `Tab` moves on to the address, type, folder, tags and note. `F2` goes to the title, `t` to the tags, `n` to the note, and `m` opens Move to. `Enter` or moving away saves, `Esc` cancels, and `Ctrl+Z` takes back the last edit.
+**Keys**: `l` (or `→`) shows the details of the bookmark you are on. `e` starts editing at the title; `Tab` moves on to the address, note, tags, folder and type. `F2` goes to the title, `t` to the tags, `n` to the note, and `m` opens Move to. `Enter` or moving away saves, `Esc` cancels, and `Ctrl+Z` takes back the last edit.
 
-**Mouse**: click a bookmark, then click any field in the details to change it. A row's edit button, or **Edit in details…** in its menu, does the same.
+**Mouse**: click a bookmark, then click any field in the details to change it; click **Details** to unfold the rest. A row's edit button, or **Edit in details…** in its menu, does the same.
 
 **Example**: press `l` on a bookmark, then `n`, and type "Ask Sam about this". Press `Tab` to leave the field; the note is saved.
 
 ## Read, watch or view a bookmark
-<!-- guide: commands pageText.delete pageText.restore -->
+<!-- guide: commands pageText.delete pageText.restore video.fillChannel -->
 
 Manicule shows each bookmark as what it is, from what it kept when you saved it. The live website only opens when you ask.
 
 - **Article**: the page's text in a calm reading view (the reader), with the author and reading time. Your reading position is kept on this computer. Reaching the end marks it read. The **Text** menu changes the font, size and line width.
-- **Video**: the thumbnail, length and chapters. **Play here** plays it inside Manicule; for YouTube this needs your permission once. **Copy for yt-dlp** copies a command that downloads the video.
+- **Video**: the thumbnail, length and chapters. **Play here** plays it inside Manicule; for YouTube this needs your permission once. **Copy for yt-dlp** copies a command that downloads the video. Once you have allowed Play here, Manicule fills in a missing channel from YouTube or Vimeo, once.
 - **Image**: the picture fitted to the column, with its size, source page and main colours.
-- **Link**: the page's picture or a plain card.
+- **Link**: the page's summary, with its picture beside it when there is one.
+
+When the page is gone, a notice above the main button says so and links to the Wayback Machine.
 
 **Keys**: `l` on a bookmark shows its panel. In the reader, `j` and `k` move by paragraph, `Enter` opens the original page, and `Esc` goes back to the list.
 
-**Mouse**: click a bookmark. Use **Open** in the panel to go to the live site. **Delete page text** in an article's panel removes the text Manicule kept, and can be undone; the bookmark stays.
+**Mouse**: click a bookmark. Use **Open** to go to the live site; an article's main button is **Read**, **Resume at N%** or **Read again**, which opens it in focus view at the place you stopped, marked "You stopped here, N% in", with Open in its menu. **Delete page text** beside the Text copy under **Kept copies** removes the text Manicule kept, and can be undone; the bookmark stays.
 
 **Example**: on a train with no signal, open a saved article with `l`. The text is there to read, because Manicule kept it when you saved it.
 

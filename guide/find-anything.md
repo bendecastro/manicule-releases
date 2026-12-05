@@ -5,7 +5,7 @@ Back to the [guide](README.md).
 ## Search your bookmarks
 <!-- guide: commands goTo.search usage.open usage.read -->
 
-The search box looks through every bookmark's title, address, tags and note, in every folder. While a search is on, it shows as its own entry at the top of the sidebar, so you can look at a result and come back to the list.
+The search box looks through every bookmark's title, address, tags and note, in every folder. While a search is on, it shows as its own entry at the top of the sidebar. Going to another place clears the search. When nothing matches a search of plain words, a **Search the web** button opens the launcher with your words, ready to send to a website. Results show the first line of each bookmark's note, so two pages with the same title can be told apart.
 
 ![A search for bookmarks tagged cooking that mention bread, with the filter buttons under the search box](images/search.png)
 
@@ -43,11 +43,11 @@ You can narrow a search with these words. Each one turns into a labelled chip in
 `opened:` needs access to your browser history (Settings, Privacy).
 
 ## Use the launcher
-<!-- guide: commands palette.open -->
+<!-- guide: commands palette.open; places Commands, Open tabs, History, Search with… -->
 
 The launcher is one box that finds bookmarks, open tabs and pages from your history, sends a search to a website, and runs any of Manicule's actions by name. Use it when you do not remember a key.
 
-**Keys**: `:` opens it in the full app and the side panel. Type a few words; the rows are grouped into **Commands**, **Bookmarks**, **Open tabs**, **History** and **Search with…**. `↑` and `↓` move, `Tab` jumps to the next group, `Enter` runs the row, `Esc` closes. The first row, "Search bookmarks for …", moves what you typed into the main search.
+**Keys**: `:` opens it in the full app and the side panel. Type a few words; the rows are grouped into **Commands**, **Bookmarks**, **Remembered**, **Open tabs**, **History** and **Search with…**. `↑` and `↓` move, `Tab` jumps to the next group, `Enter` runs the row, `Esc` closes. The first row, "Search bookmarks for …", moves what you typed into the main search.
 
 **Mouse**: click **Commands** in the sidebar. In the toolbar popup the launcher is already open; you can also right-click Manicule's icon and choose **Open launcher**.
 
@@ -82,12 +82,12 @@ A smart collection is a saved search with a name. It sits in the sidebar under *
 ## Start from New Tab
 <!-- guide: places Frequently used, Recent, Bookmarks -->
 
-When Manicule is your New Tab page, a new tab shows what is due and what to read next, then **Frequently used** (the nine bookmarks you open most), **Recent** and **Favorites**. Typing searches your bookmarks; the results show under **Bookmarks**.
+Manicule is your New Tab page. A new tab shows what is due and what to read next, then **Frequently used** (the nine bookmarks you open most), **Recent** and **Favorites**. Its box is the launcher: typing finds bookmarks, remembered pages, open tabs, history and commands, and a trigger such as `yt` searches that site. `Enter` opens the top bookmark, or searches the web when nothing matches.
 
-**Keys**: with the box empty, `1` to `9` open the frequently used bookmark in that slot. Start typing to search, or press `/` or `Space` first to search for a number. Arrow keys move between rows and `Enter` opens one.
+**Keys**: with the box empty, `1` to `9` open the frequently used bookmark in that slot. Start typing to search, or press `/` or `Space` first to search for a number. Arrow keys move between rows and `Enter` opens one. `Esc` clears the box.
 
 **Mouse**: click any row. Type in the box to search.
 
 **Example**: open a new tab and press `1` to go straight to the site you use most.
 
-To use it, turn on **Use Manicule as New Tab** in Settings, General. The browser then adds a bar at the bottom of the page; to hide it, right-click it and choose "Hide footer on New Tab page".
+To keep the browser's own New Tab instead, turn off **Use Manicule as New Tab** in Settings, General. While Manicule is the New Tab, the browser adds a bar at the bottom of the page; to hide it, right-click it and choose "Hide footer on New Tab page".
