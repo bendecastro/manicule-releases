@@ -40,15 +40,13 @@ When an agent asks for a large or destructive change, it waits at the top of Act
 **Mouse**: click **Activity** in the sidebar, just above Trash.
 
 ## Remove duplicates
-<!-- guide: commands goTo.duplicates; places Duplicates -->
+<!-- guide: commands goTo.duplicates duplicates.preview duplicates.apply; places Duplicates -->
 
-**Duplicates** lists pages you saved more than once, with the folder each copy is in. Each copy is its own bookmark with its own tags and note.
+Open **Duplicates** under **Tidy up**, or type `duplicates` in the launcher. Each copy shows its own folder, date added and details. Sort by **Largest group**, **Folder** or **Date added** (`s` focuses the control). Press `d` on a copy or click **Remove** to send just that copy to Trash.
 
-**Keys**: open it from the launcher (`:` then `duplicates`). On a copy you do not need, `d` deletes that copy. It goes to Trash with its own tags and note, so you can still restore it; the other copies keep theirs.
-
-**Mouse**: click **Duplicates** in the sidebar, then the delete button on the extra copy.
-
-**Example**: the same news site is in Bookmarks bar and in Unsorted. In Duplicates, delete the one in Unsorted. If you had tagged that one, restore it from Trash, copy the tags, and delete it again.
+1. Click **Clean up** to see which copies would go to Trash. The safe pile proposes a keeper for copies in one folder or where at most one copy carries anything of its own.
+2. In **Review**, choose one keeper per group you want to clean up. Groups you skip are left alone. Leave carry-over on to add tags, notes, Favorite and Read later to the keeper, or turn it off to leave the keeper's fields alone.
+3. Click **Confirm**. Every removed copy keeps its own data in Trash. **Undo** on the result or in Activity takes back the whole clean-up in one step if it is still safe to undo.
 
 ## Find broken links
 <!-- guide: commands goTo.broken linkCheck.start linkCheck.cancel; places Broken links -->

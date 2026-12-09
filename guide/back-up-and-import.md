@@ -45,20 +45,18 @@ An old Manicule backup zip of Markdown files is refused; export a Manicule file 
 If your bookmarks change between the preview and confirming, Manicule changes nothing and asks you to preview again.
 
 ## Fill in your library
-<!-- guide: commands fillIn.start fillIn.cancel -->
+<!-- guide: commands goTo.missingDetails fillIn.start fillIn.cancel; places Missing details -->
 
 Bookmarks you made before Manicule, or brought in from another app, often have no picture or description. **Fill in your library** visits each of their pages once, without your logins, and adds what a new save would have: a picture, a description, whether it is an article or a video, and facts such as the author or the channel. It only fills blanks: a description, picture or type you set yourself stays as it is, and a value you deliberately cleared stays hidden. It can also keep an article's page text if you have turned that on.
 
 Like the broken-link check, it needs access to all sites, and asks only when you click. It reads a few pages at a time, waits between two visits to the same site, skips addresses on your own network and the sites you listed under "Never keep page text from", and also checks each link as it goes. Cancel stops it, and Resume goes on where it stopped, even after the browser restarts. When it ends, Activity says how many bookmarks it filled in.
 
-**Keys**: none; Fill in your library is in Settings.
+**Keys**: in the full app or side panel, open **Missing details** under **Tidy up**, press `l` to enter the place, then Tab to **Fill in**. The launcher can also go to Missing details while it has a count.
 
-**Mouse**: start it in one of three places:
+**Mouse**: click **Missing details** under **Tidy up** while bookmarks are missing a cover or description. In the full app, the invitation's **Fill in** leads there too; **Not now** closes just the invitation. In Settings, **Copies**, **Open Missing details** opens the place even when there's nothing missing. To fill in as part of importing, leave **Fill in covers and descriptions** ticked in the import preview.
 
-- **Import**: leave **Fill in covers and descriptions** ticked in the preview of a file from another app.
-- **The full app**: while some bookmarks have no picture and no description, a card above the list offers **Fill in**. **Not now** hides the card for good; Settings still has the run.
-- **Settings**: open **Backup**, **Fill in your library**, and click **Start**. The line under it shows how many pages were read, filled in, had nothing to fill, were blocked or failed. **Cancel** stops the run, **Resume** goes on, and **Start** reads every page that still lacks something again.
+The place shows how many pages were read, filled in, had nothing to fill, were blocked or failed. It lists the addresses the current or most recent run could not read under **Blocked** or **Failed**. **Cancel** stops the run, **Resume** goes on, and **Fill in** starts a fresh run.
 
 If you say no to access, nothing is filled in and everything else stays as it was. Rows get their pictures as each page is read, not only at the end. When no picture is available, the row shows a site tile instead. A link check from the run can help you find broken links, but it does not change the bookmark’s saved details.
 
-**Example**: you imported 400 bookmarks from Pocket. Click **Start**, and over the next minutes their rows get pictures and descriptions. Ten sites refused the visit; the progress line counts them as blocked.
+**Example**: you imported 400 bookmarks from Pocket. Click **Fill in**, and over the next minutes their rows get pictures and descriptions. Ten sites refused the visit; the progress line counts them as blocked.
