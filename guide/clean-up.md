@@ -3,7 +3,7 @@
 Back to the [guide](README.md).
 
 ## Delete and restore
-<!-- guide: commands item.delete bookmark.delete trash.restoreBookmark trash.restoreBookmarksInto goTo.trash trash.empty trash.previewPurge trash.purge; places Trash -->
+<!-- guide: commands item.delete bookmark.delete trash.restoreBookmark trash.restoreBookmarksInto trash.listStacks trash.restoreStack goTo.trash trash.empty trash.previewPurge trash.purge; places Trash -->
 
 Deleting a bookmark removes it from the browser. Its tags and note wait in **Trash**, in case you want it back. Deleting a folder deletes everything in it.
 
@@ -15,7 +15,9 @@ Deleting a bookmark removes it from the browser. Its tags and note wait in **Tra
 
 Nothing leaves Trash on its own. Saving the same page again brings back its old tags and note.
 
-To delete for good, press `d` on a row in Trash, or use **Empty Trash…** at the top of Trash (or `:` then `empty trash`). Manicule first lists every bookmark it would delete, with the count, and deletes only that list once you confirm. Bookmarks deleted for good leave the Trash on every computer and cannot be restored. If the Trash changed in the meantime, for example another computer brought a bookmark back, nothing is deleted and the list is shown again.
+Use **Restore** on a forgotten stack to bring back its folders and remaining bookmarks. This works only in the browser that forgot it, even after its Undo is no longer available in Activity. Bookmarks you already restored or deleted for good are not copied again.
+
+To delete for good, press `d` on a row in Trash, or use **Empty Trash…** at the top of Trash (or `:` then `empty trash`). Manicule first lists every bookmark or stack it would delete, with the count, and deletes only that list once you confirm. Bookmarks deleted for good leave the Trash on every computer and cannot be restored. If the Trash changed in the meantime, for example another computer brought a bookmark back, nothing is deleted and the list is shown again.
 
 ## Undo a change
 <!-- guide: commands undo redo changeset.undo -->
@@ -49,13 +51,17 @@ Open **Duplicates** under **Tidy up**, or type `duplicates` in the launcher. Eac
 3. Click **Confirm**. Every removed copy keeps its own data in Trash. **Undo** on the result or in Activity takes back the whole clean-up in one step if it is still safe to undo.
 
 ## Find broken links
-<!-- guide: commands goTo.broken linkCheck.start linkCheck.cancel; places Broken links -->
+<!-- guide: commands goTo.broken linkCheck.start linkCheck.cancel linkCheck.recheck linkCheck.recheckProgress linkCheck.cancelRecheck; places Broken links -->
 
-**Broken links** checks whether your bookmarked pages still work, and lists the ones that are broken, unreachable or too slow to answer. It also finds a picture for bookmarks that have none.
+**Broken links** checks whether your bookmarked pages still work, and lists the ones that are broken, unreachable or too slow to answer. **Page gone** lists broken or unreachable pages. **Could not check** lists pages that took too long to answer; they may still work. Each row shows the last result and when it was checked. The check also finds a picture for bookmarks that have none.
+
+Use **Sort** to order each group by **Check date** (newest first), **Site**, or **Folder**. Press `s` to focus Sort and `Enter` to open it.
 
 To check, Manicule needs access to all sites. It explains why and asks only when you click. If you say no, nothing else changes. The check visits each page without your logins, a few at a time, and skips addresses on your own network. It does not follow a page that moved, so a moved page is not counted as broken.
 
-**Keys**: open it from the launcher (`:` then `broken`). Select the broken bookmarks with the usual keys and delete or move them.
+Use **Recheck** in a row’s menu (Shift+F10 or right-click), or select rows and choose **Recheck** in the bulk bar. Only the chosen addresses are checked. While Recheck runs, rows keep their last result until a new one is stored; they may move to another group or leave the list. Use **Cancel Recheck** to stop. Recheck does not edit your bookmarks and has no Undo.
+
+**Keys**: open Broken links from the launcher (`:` then `broken`). Select the broken bookmarks with the usual keys and delete or move them.
 
 **Mouse**: click **Broken links** in the sidebar, then **Allow access to all sites** the first time. The check can be cancelled and resumed later.
 

@@ -60,3 +60,9 @@ The place shows how many pages were read, filled in, had nothing to fill, were b
 If you say no to access, nothing is filled in and everything else stays as it was. Rows get their pictures as each page is read, not only at the end. When no picture is available, the row shows a site tile instead. A link check from the run can help you find broken links, but it does not change the bookmark’s saved details.
 
 **Example**: you imported 400 bookmarks from Pocket. Click **Fill in**, and over the next minutes their rows get pictures and descriptions. Ten sites refused the visit; the progress line counts them as blocked.
+
+### Fill while visiting
+
+In **Missing details**, turn on **Also fill in as I visit** to fill missing card details when you visit a bookmarked page. Chrome asks for access to all sites if Manicule does not already have it. Manicule reads the page you already opened, even if you're signed in: it doesn't fetch it again, keep its text, or read sites on your never-keep list. The switch starts off. Turning it off stops visit fill without changing details already found. Removing access turns it off too; giving access back doesn't turn it on again.
+
+Opening the toolbar popup on a bookmarked page can fill its card even with the switch off. The toolbar click gives Manicule temporary access to that tab.
