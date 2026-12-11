@@ -51,15 +51,15 @@ Bookmarks you made before Manicule, or brought in from another app, often have n
 
 Like the broken-link check, it needs access to all sites, and asks only when you click. It reads a few pages at a time, waits between two visits to the same site, skips addresses on your own network and the sites you listed under "Never keep page text from", and also checks each link as it goes. Cancel stops it, and Resume goes on where it stopped, even after the browser restarts. When it ends, Activity says how many bookmarks it filled in.
 
-**Keys**: in the full app or side panel, open **Missing details** under **Tidy up**, press `l` to enter the place, then Tab to **Fill in**. The launcher can also go to Missing details while it has a count.
+**Keys**: in the full app or side panel, open **Missing details** under **Tidy up**, press `l` to enter the place, then Tab to **Fill in**. In the launcher, type **Go to Missing details** to open it even when the sidebar row has gone.
 
-**Mouse**: click **Missing details** under **Tidy up** while bookmarks are missing a cover or description. In the full app, the invitation's **Fill in** leads there too; **Not now** closes just the invitation. In Settings, **Copies**, **Open Missing details** opens the place even when there's nothing missing. To fill in as part of importing, leave **Fill in covers and descriptions** ticked in the import preview.
+**Mouse**: click **Missing details** under **Tidy up**. A check mark means a run finished with no bookmarks left to try; it stays until you've seen the results and moved on. The row stays while you look at the results, then leaves when you go somewhere else. Unseen results leave the sidebar after seven days. The count includes only bookmarks missing a cover or description that Fill in can visit and has not tried at their current address. In the full app, the invitation's **Fill in** leads there too; **Not now** closes just the invitation. In Settings, **Copies**, **Open Missing details** opens the place even when there’s nothing left to try. To fill in as part of importing, leave **Fill in covers and descriptions** ticked in the import preview.
 
-The place shows how many pages were read, filled in, had nothing to fill, were blocked or failed. It lists the addresses the current or most recent run could not read under **Blocked** or **Failed**. **Cancel** stops the run, **Resume** goes on, and **Fill in** starts a fresh run.
+The progress bar counts pages as Fill in reads them. The finished summary counts bookmarks that got a cover or description and bookmarks that could not be filled automatically. Below it, expand the groups to see the bookmarks and what you can do about them. **Cancel** stops the run, **Resume** goes on, and **Fill in** starts a fresh run. In **Worth another try**, **Try again** reads just the bookmarks in that group.
 
 If you say no to access, nothing is filled in and everything else stays as it was. Rows get their pictures as each page is read, not only at the end. When no picture is available, the row shows a site tile instead. A link check from the run can help you find broken links, but it does not change the bookmark’s saved details.
 
-**Example**: you imported 400 bookmarks from Pocket. Click **Fill in**, and over the next minutes their rows get pictures and descriptions. Ten sites refused the visit; the progress line counts them as blocked.
+**Example**: you imported 400 bookmarks from Pocket. Click **Fill in**, and over the next minutes their rows get pictures and descriptions. Ten sites refused the visit; open **Turned away** to see those bookmarks.
 
 ### Fill while visiting
 
