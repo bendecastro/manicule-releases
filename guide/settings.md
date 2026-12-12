@@ -3,7 +3,7 @@
 Back to the [guide](README.md).
 
 ## Open Settings
-<!-- guide: commands goTo.settings library.previewJoin library.join library.resumeMirror; places Settings -->
+<!-- guide: commands goTo.settings library.previewJoin library.join library.resumeMirror library.themeCutover; places Settings -->
 
 Settings holds the choices that apply everywhere in Manicule. If Settings is already open in a tab, Manicule brings that tab forward instead of opening another.
 
@@ -29,6 +29,7 @@ Settings is in groups:
 - **Privacy**: see below.
 
 ## Share your library with your other browsers
+<!-- guide: commands library.previewRememberedOffer library.confirmRememberedOffer -->
 
 A library is one copy of your bookmarks, with their folders, tags and notes, kept as files in a library folder on each computer. Every browser you connect to it shows the same bookmarks: a change in one reaches the others once your sync app (such as Syncthing) has copied the folder. A browser you do not connect keeps its own bookmarks.
 
@@ -42,7 +43,11 @@ Your phone is not part of this yet: the bookmarks on your phone and the ones in 
 
 **Example**: you use Chrome at work and Helium at home. Set up the helper on both computers and let Syncthing share the library folder. Join from the first browser, which starts the library in the empty folder, then join from the second; both then show the same bookmarks.
 
+After joining or upgrading, open **Library** and choose **Preview local items**. The preview lists eligible stacks and remembered pages, including items in Trash. A stack shows how many of its remembered pages have yet to be shared. **Share all** offers everything listed to your other browsers. **Keep on this browser** leaves it here and ends the offer. **Cancel** leaves the offer for later. If the preview changes, review it again before sharing.
+
 If the mirror stops, **Library** says why and what to do. When another tool keeps changing the same bookmarks back and forth, Manicule stops mirroring them; stop that tool, then click **Resume the mirror**, and Manicule reads the library folder again and takes in what arrived meanwhile.
+
+When the joined browsers and their helpers support theme sharing, choose **Share this browser’s theme** in **General** on just one browser. The theme choice travels with its imported palette, if any. Light and dark mode and colours from each computer stay local. If an arriving library theme would replace a choice already on this browser, **Theme** explains the pause; choose **Use the library theme** to accept it.
 
 ## Privacy and search learning
 <!-- guide: commands usage.clear -->
@@ -51,6 +56,6 @@ Manicule keeps everything on your computer. It learns which bookmarks you open, 
 
 **Keys**: none; these are in Settings.
 
-**Mouse**: open Settings, **Privacy**. **Browser history** lets Manicule count every visit to a bookmarked page, not just the ones you open from Manicule. **Open tabs** lets the launcher list your tabs. Under **Search learning**, **Clear what search has learned** wipes what Manicule has learned.
+**Mouse**: open Settings, **Privacy**. **Browser history** lets Manicule count every visit to a bookmarked page, not just the ones you open from Manicule. **Open tabs** lets the launcher list your tabs. Under **Search learning**, **Clear what search has learned** wipes learning here; other joined profiles still contribute to Best. Use **Forget learning from** to retire a named contribution from shared ranking. Match its ID against the ID shown in **More about this** on that profile.
 
-**Example**: you share your computer and would rather Manicule forgot what you opened. Click **Clear what search has learned**; Best then starts again from scratch.
+**Example**: you share your computer and would rather Manicule forgot what you opened. Click **Clear what search has learned**; Best then starts without this profile’s old learning.

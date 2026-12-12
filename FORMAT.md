@@ -12,24 +12,42 @@ The library folder holds the master copy: one file per bookmark, keyed by a perm
 
 | Path | Holds |
 | --- | --- |
-| `.manicule/library.md` | The library marker: front matter with `manicule_library`, the format version (`1`). Manicule reads and writes nothing in a folder without it, and refuses a folder whose marker has a newer version. |
+| `.manicule/library.md` | The library marker: front matter with `manicule_library`, the compatibility floor (`1`–`5`). Floor 1 has no `cutover`; floors 2–5 carry the same `cutover` identity. See [join and writer authority](../ARCHITECTURE.md#join-and-writer-authority) for upgrade rules. |
 | `<readable part>-<id>.md` | One bookmark. The readable part comes from the title when the file is first written and never changes. The name is only a label: the bookmark is the `id` in the front matter. |
 | `.manicule/folders/<id>.md` | One folder. |
-| `.manicule/deletes/<id>.md` | A delete record: what stays of a bookmark or folder you emptied from the Trash. Kept for good. |
+| `.manicule/deletes/<id>.md` | A delete record: what stays of a bookmark or folder you emptied from the Trash. A terminal remembered-page purge also uses this path, at floor 4. |
+| `.manicule/settings/settings.md` | Floor 2: `settings`, with the reserved id `settings`. |
+| `.manicule/smart-collections/<key>.md`, `.manicule/search-providers/<key>.md` | Floor 2: `smart-collection` or `search-provider`, with the lowercase SHA-256 of the UTF-8 envelope id as `<key>`. |
+| `.manicule/remembered-pages/<id>.md` | Floor 4: `remembered-page`, with the exact permanent id in the name. |
+| `.manicule/machines/<writer>.md` | Floor 2: `machine`, with the exact writer in the name. |
+| `.manicule/stacks/<id>.md` | Floor 5: `stack` at record version 2, with the exact stack id in the name. |
+| `.manicule/activity/<key>.md` | Floor 3: `activity-entry`, with lowercase SHA-256 of the UTF-8 JSON pair `[origin, id]` as `<key>`. Activity has a separate listing; it does not count toward the tree listing limit. |
 
-A bookmark in the Trash keeps its file: the delete is a stamped entry in it (`deleted`). Delete a bookmark through Manicule: a file you delete by hand is not a delete, and Manicule writes it back the next time it writes that bookmark. A sync app's conflict copy names the same `id` as the file it copies and is read as a second version of that bookmark.
+Tree files stay version 1 without a rewrite when the floor is raised. A bookmark is written at version 3 only when its file carries `readingPosition`; it keeps its existing path. Version 2 and 3 files must match their kind’s path and have a checked digest. Writing a version-3 bookmark requires an exact checked marker at floor 3 or later and a helper session with a live local enrollment. The helper reports conflicting marker siblings without treating them as records. A recognized Syncthing suffix is accepted for record reads and hash-checked conflict removal, not for writes.
+
+The Settings `seed` binds the designated writer to the original floor-2 marker hash, even when no theme was chosen. The `theme` field holds one stamped pair: `choice`, and the complete theme palette only for `imported`. An explicit reset is `{"choice":"desktop"}`. The designated profile’s `listSeed` maps each initial list file path to its checked field and delete stamps (an empty map covers an empty seed). Each stored list entry has its own record; a shipped smart collection’s default record uses the reserved `0.0.seed` stamp. A shipped search provider override or Use it is one atomic value. Order and built-in sort fields are separate from list entry files; see [shared list settings](PRD.md#88-settings-synced-and-machine-decision-100). The canonical Settings fields `rememberedSeed` and `rememberedActive` bind the designated writer to the original floor-4 marker hash, including in a floor-5 library. The durations `rememberedExpiryDays` and `readLaterLapseDays` each store a positive integer in days or `never`. See [join and writer authority](../ARCHITECTURE.md#join-and-writer-authority) for activation and write rules.
+
+A checked Remembered body uses record version 2, or version 3 with a reading position. A terminal receipt uses record version 3, names `target_kind: remembered-page`, carries a purge covering its delete, and has no tree parent chain. A terminal receipt for a combined page carries `coveredSources` as checked at confirmation. It bars those ids even before their bodies arrive, not other ids at the same address. A promoted source’s receipt keeps `promotedTo` so copy cleanup waits for the paired bookmark even if the retirement body has not arrived. The helper compares the marker, canonical Settings and receipt hashes at cleanup; ambiguous copies are kept. Other disabled record kinds, their delete records and their conflict copies stay held without being applied or cleaned up.
+
+Activity records contain the six stamped fields `origin`, `createdAt` (milliseconds since the Unix epoch), `sequence`, `summary`, `targets` (permanent ids) and `status` (`applied`, `undone` or `redone`). A status change advances the counter without changing creation time or references. The 30-day window uses creation time, even if a copy arrives late. Undo, Redo and browser node ids stay in the local Activity database. Only a helper session holding the origin's local enrollment may publish or remove its canonical files. If the saved claim is refused, an explicit rejoin enrolls a new origin for future entries without rewriting rows from the previous origin. Only a different checked helper installation causes local copied inverses to be discarded on rejoin. Activity continuations are independent of tree files and saved-copy continuations.
+
+Each shared stack uses its permanent id as its file name. A stamped `member:<page-id>` field stores a position key, or `null` for a removed member. A pointer to a page that has not arrived is still a member in the file. A declined offer does not write a stack file.
+
+The library listing ignores the helper's staging files for the marker, records and saved copies; they are neither records nor evidence that a sync delivery is underway. Join and its Trash step stop on an incomplete snapshot. If a record cannot be read, Manicule names the path so you can restore a readable copy rather than wait for syncing.
+
+A bookmark in the Trash keeps its file: the delete is a stamped entry in it (`deleted`). Delete a bookmark through Manicule: a file you delete by hand is not a delete, and Manicule writes it back the next time it writes that bookmark. A recognized Syncthing conflict copy can supply a second version of the same permanent id; see [conflict handling](PRD.md#86-sync-and-conflicts).
 
 ### Stamps
 
 Every field carries the stamp of its last write, written as `<time>.<counter>.<writer>`: the time in milliseconds since 1970 (UTC), a counter, and the id of the browser profile that wrote it. For one field the higher stamp wins; time first, then the counter, then the writer id.
 
-### Front matter
+### Tree front matter
 
 | Key | Type | Meaning |
 | --- | --- | --- |
-| `manicule_library` | number, required | The library format version, `1`. A file with a higher one is not read. |
+| `manicule_library` | number, required | Tree envelope version, `1`, independent of the marker floor. |
 | `kind` | `bookmark`, `folder` or `delete`, required | What the file holds. |
-| `id` | string, required | The permanent id. Identity comes from here, never from the file name. |
+| `id` | string, required | The permanent id. Bookmark names are labels; folder and delete filenames must match the id. |
 | `fields` | list of maps, required | One entry per field, sorted by name. Each entry has `name`, `stamp`, and the value as one of `value`, `json` or `body`. |
 | `name` | string | Inside a `fields` entry: the field's name. Fields Manicule does not know are kept with their stamps and merged like the others. |
 | `stamp` | stamp | The stamp of the field's last write; inside `deleted`, of the delete; inside `purges`, of the purge. |
@@ -73,7 +91,7 @@ Page text and image copies sit beside the bookmark files, each written once and 
 
 ### Editing by hand
 
-Every hand edit is shown in **Sync conflicts**, never taken in: a file whose bytes do not match its `digest` is shown beside the library's values, where you keep the file's text or the library's. Until you choose, Manicule does not write over that file. A file whose front matter does not parse or is not closed (a sync still in progress) is left alone until it can be read; it never deletes anything.
+Every hand edit is shown in **Sync conflicts**, never taken in: a file whose bytes do not match its `digest` is shown beside the library's values, where you keep the file's text or the library's. Until you choose, Manicule does not write over that file. Manicule treats malformed or unclosed front matter as unreadable and leaves the file alone until it can be read. Incomplete intake cannot establish absence or move or release an existing checked path claim; an incomplete join snapshot is refused.
 
 ### Library file example
 
@@ -123,7 +141,7 @@ This section is the one home for every field Manicule will store per page, built
 Rules:
 
 1. **Names.** A field has one `camelCase` name, its name in the library file's `fields` list. A reserved name is never used for anything else, and a field is never renamed.
-2. **Adding a field never changes the version.** Adding a field or a value to a list of values is not a format change.
+2. **Adding a field never changes the version.** Adding an ordinary field or a value to a list of values is not a format change. The non-reviving `readingPosition` is an exception: a bookmark carrying it uses format 3, so a format-2 reader cannot mistake it for an owner edit if bytes arrive before the marker. Bookmark files without it keep format 1.
 3. **Every version keeps what it does not know.** A field Manicule does not know (a newer Manicule's, or one of your own) is kept with its stamp and merged like the others.
 4. **Reading never needs a field that was added later.** A missing field reads as its empty value (none, `false`, `[]`).
 5. **Only Manicule's own fields decide anything.** Unknown fields are shown nowhere in the app; search does not read them.
@@ -155,13 +173,21 @@ Status: **built** = written today. **reserved (item)** = not written yet; the wo
 | `upNext` | number | Place in Up next, 1 first; absent when not in Up next. Readers tolerate gaps and ties, ordering by place, then `later`, then normalized URL. | built |
 | `dropped` | time | When the read-later mark lapsed unread (Dropped from queue); cleared when marked again. | built |
 | `read` | time | When the page was last marked read. | built |
-| `readingPosition` | number from 0 to 1 | How far through the page text the reader was left, to resume there. A video's place is `facts.position`. | reserved (064-read-later) |
+| `readingPosition` | `{ addressRevision: { time, counter, writer }, value: number }`; value 0 to 1 | Bookmark article progress at the exact stamped address revision. A newer revision wins before field stamps are compared. It neither revives Trash nor marks a page Read. A video's place is `facts.position`. | built (bookmarks from floor 3; remembered pages at floor 4) |
 | `due` | time | When it is due. Snooze sets a later `due`; Done removes it. There is no separate snooze field: `is:snoozed` is a `due` in the future. Snooze writes the start of the chosen day in local time, as a UTC time. | built |
-| `remembered` | time | A remembered page, remembered at this time (decision 405). | built |
+| `remembered` | boolean on a shared remembered-page record; time on bookmark records | Shared Remembered eligibility. Its stamp starts or restarts the shared clock after an owner action. | built |
+| `lastUse` | `{ at: number, revision: Stamp }` | Shared remembered-page use in milliseconds. Only the exact address revision counts, and the latest eligible use wins. A closed local day contributes at most one automatic-use write per writer and permanent id. It cannot revive a deleted page. | built |
+| `rememberedOrigin` | `{ writer, epoch, revision: Stamp, preJoin: boolean }` | Origin record-store writer and join epoch of a checked Remembered source, bound to its address revision. The epoch contains no local path. | built |
+| `combinedInto`, `combinedAt`, `retiredFromTrash` | id, `[sourceRevision, survivorRevision]`, boolean | Non-terminal retirement on the source's own body, with its `deleted` mark. Its original content stays in that body, separate from the survivor. | built |
+| `rememberedSource:<id>` | `[sourceRevision, survivorRevision, fieldStamps]` | Survivor's checked association with the source and the versions seen when it was combined. A combined forget records seen source stamps in `deleted.seen`. | built |
+| `coveredSources` | list of permanent ids | Terminal Remembered receipt only: exact associated ids named by the confirmed purge. | built |
+| `promotedTo` | bookmark permanent id or null on a remembered page; bookmark id on a terminal receipt | The retirement names the destination by id; Undo clears the retirement. No address match supplies this proof. | built |
+| `promotionSeen` | source field stamps on a retired remembered page | Keeps the promotion’s observed edits separate from a concurrent Forget’s. | built |
+| `promotionSource` | remembered permanent id on a bookmark | Pairs the destination with the checked retirement. | built |
 | `lastUsed` | time | When a remembered page was last used by an explicit action (Remember, re-Remember, restore, a note or tag edit). Opens and visits never write it; the expiry date on a machine is the latest of this field, `updated` and local last use, plus the expiry period (decision 405). | built |
 | `purposePage` | `true` / absent | A purpose page: a remembered page made by Read later or Snooze on an unsaved page, on the short clock (decision 608). | built (204-purpose-pages-and-overdue) |
 | `ai` | map | AI metadata with its own `schema` version ([PRD §8.2](PRD.md#82-records-and-fields)). | reserved (010-ai) |
 | `note` | Markdown | The note, written as the file's body. | built |
 | `highlights` | list | Highlights and clips. | reserved (065-highlights) |
 
-Not stored per page, on purpose: **stacks** (a stack is a folder: a stack is a synced setting, decision 357), **opens and other usage** (per computer, in the browser only), embeddings and the search index (rebuilt on each computer), and Chrome's ids. Taking a copy writes `pageText`, `imageCopy`, `copies`, `fullCopy` and `facts` without changing `updated`, as a link check does; the other fields change `updated` like any edit.
+Not stored per page, on purpose: **stacks** (each has its own [library record](#the-library-folder)), **opens and other usage** (per computer, in the browser only), embeddings and the search index (rebuilt on each computer), and Chrome's ids. Taking a copy writes `pageText`, `imageCopy`, `copies`, `fullCopy` and `facts` without changing `updated`, as a link check does; the other fields change `updated` like any edit.

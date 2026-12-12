@@ -33,7 +33,7 @@ Almost every change in Manicule can be taken back: a delete, a move, a tag, a sn
 ## See every change in Activity
 <!-- guide: commands goTo.activity; places Activity -->
 
-**Activity** lists every change from the last 30 days, newest first: who made it (you, Manicule, or an agent by the name it gave, which Manicule cannot check), what changed and when. Each change has **Undo**, or **Redo** once undone; when neither is possible, the row says why. This is where you undo a change an agent made.
+**Activity** lists every change from the last 30 days, newest first: who made it (you, Manicule, or an agent by the name it gave, which Manicule cannot check), what changed and when. Each change has **Undo**, or **Redo** once undone; when neither is possible, the row says why. This is where you undo a change an agent made. In a joined library at compatibility level 3, Activity also shows shared summaries labelled **Another browser**. A shared summary can link to an item when it arrives here, but only the browser that made the change can Undo or Redo it. This includes summaries of automatic changes. Local Undo and Redo work without the helper. A detected profile copy must rejoin and cannot use the original browser’s Undo data. A local change carries a warning until its shared summary has been checked in the library.
 
 When an agent asks for a large or destructive change, it waits at the top of Activity as a plan. **Discard** cancels it, so the agent cannot apply it. A plan that needs your click (by default, changes that cannot be undone, such as emptying the trash; Settings, Agents, **Require a click in Manicule** picks which) also has **Apply**: it runs only when you click it. The number beside Activity in the sidebar counts the plans waiting.
 
