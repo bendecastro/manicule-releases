@@ -34,26 +34,6 @@ The helper takes scheduled backups, follows your desktop theme and lets AI agent
 
 The files the helper writes are described in [FORMAT.md](FORMAT.md). How to use Manicule, job by job, is in the [user guide](guide/README.md).
 
-## Main keyboard shortcuts
-
-| Shortcut | Action |
-| --- | --- |
-| Alt+Shift+M | Open the full app |
-| Alt+Shift+O | Open or close the side panel |
-| Alt+Shift+S | Save the current page (or click the toolbar button) |
-| `:` | Command palette and search |
-| `/` | Search bookmarks |
-| `s` | Sort the list: then `m` Manual, `d` Date added, `n` Name, `b` Best |
-| `?` | Show keyboard shortcuts, every key by task |
-| `j` / `k` | Move down / up |
-| `g` then `0` / `f` / `t` | Go to Unsorted, Favorites, Trash |
-| `g` then `,` | Settings |
-| `Space` | Select the focused row (keys such as `d` and `f` then act on the selection) |
-| `f` / `e` / `d` | Favorite / edit tags and note / delete |
-| `u` / `Ctrl+Z` | Undo the last change |
-
-Change the global shortcuts from the extensions page: open **Keyboard shortcuts** there.
-
 ## Backup
 
 Open Settings, **Backup**. **Export** saves one file with your tags, notes, favorites, smart collections and settings; keep it as your backup. **Import** reads that file back, and also imports from other bookmark managers and browsers. It shows what will change before changing anything. Your bookmarks themselves stay in the browser and its own sync.
