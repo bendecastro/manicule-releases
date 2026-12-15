@@ -3,13 +3,15 @@
 Back to the [guide](README.md).
 
 ## Let an AI agent use your bookmarks
-<!-- guide: commands bookmark.search bookmark.list setting.get setting.set plan.discard -->
+<!-- guide: commands bookmark.search bookmark.list searchProvider.list setting.get setting.set plan.discard -->
 
 With the [helper](markdown-files-and-the-helper.md#set-up-the-helper) set up, an AI agent on your computer (such as Claude Code or Codex) can search your bookmarks, list a folder, a smart collection or a place such as Read later, and change your bookmarks for you. It can also read your settings and change most of them; it never sees your AI key and never changes the **Agents** part of Settings. These commands are for agents, so they have no keys and no button.
 
 **Keys**: none.
 
 **Mouse**: none.
+
+Before adding a search website, an agent can run `manicule search-provider list` (MCP: `search_provider_list`) to see your websites and groups, including presets you have turned off.
 
 An agent reaches Manicule in one of three ways, all through the helper:
 

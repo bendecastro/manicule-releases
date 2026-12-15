@@ -20,7 +20,7 @@ A page is either a bookmark or remembered, never both.
 ## See and tidy remembered pages
 <!-- guide: commands goTo.remembered remembered.bookmark remembered.bookmarkPages remembered.edit remembered.expire remembered.trash; places Remembered -->
 
-**Remembered** in the sidebar lists every remembered page, the one forgotten soonest first. Every remembered page, wherever it shows, has the Remembered icon and says when it is forgotten unless you open it ("Forgotten in 3 months"; hover for the date), in a warning colour in its last two weeks. When that day comes Manicule moves it to Trash and Activity lists "Forgotten: N remembered pages", with Undo; search `expires:<7d` finds the pages forgotten within a week. A remembered page's details show the same date with **Bookmark this**.
+**Remembered** in the sidebar lists every remembered page, the one forgotten soonest first. Every remembered page, wherever it shows, has a brain icon. Look for “Forgotten in 3 months” beside it, or hover over the countdown for the date. The countdown changes to a warning colour in the last two weeks. When that day comes Manicule moves it to Trash and Activity lists "Forgotten: N remembered pages", with Undo; search `expires:<7d` finds the pages forgotten within a week. A remembered page's details show the same date with **Bookmark this**.
 
 **Keys**: `g` then `m` goes to Remembered. A remembered page takes the bookmark keys: F2 renames it, `f` favorites it, `z` snoozes it, `t` tags it, `e` edits its details and `d` moves it to Trash. `b` makes it a real bookmark (**Bookmark this**), and so does moving it into a folder with `m` or cutting and pasting it (`x`). With several selected, each key acts on all of them.
 

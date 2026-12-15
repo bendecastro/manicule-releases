@@ -17,7 +17,9 @@ Results come in the order Manicule calls **Best**: the closest matches first, th
 
 **Example**: press `/` and type `pasta #recipe`. You see only bookmarks with the tag `recipe` that mention pasta.
 
-You can narrow a search with these words. Each one turns into a labelled chip in the box.
+**Edit a filter**: click its chip and choose **Edit as text**. To edit the last chip with the keyboard, put the cursor at the start of the text after it and press `Backspace`. The chip turns back into text, with the cursor just after it. A phrase before the chip comes back too, including its quotes and any minus sign. For example, in `#a -"web dev" #b grid`, press `Backspace` just before `grid`. The `#a` chip stays in place and the cursor lands just after `#b`.
+
+Use these words to narrow a search. Filters such as `#tag` become chips when you press `Space`. Quoted phrases stay in quotes.
 
 | Type | Finds |
 | --- | --- |
@@ -32,6 +34,7 @@ You can narrow a search with these words. Each one turns into a labelled chip in
 | `is:due`, `is:snoozed`, `due:today` | due now, due on a later day, due today |
 | `is:later`, `is:upnext`, `is:dropped`, `is:read` | in the reading queue, in Up next, dropped from the queue, read |
 | `length:<10m` | pages you can read in under 10 minutes |
+| `is:reading` | unfinished articles in bookmarks and remembered pages, as in [Continue reading](read-it-later.md#pick-up-an-unfinished-article) |
 | `is:remembered` | remembered pages instead of bookmarks |
 | `is:stack`, `is:putaway` | stacks; stacks that are put away |
 | `is:broken`, `is:duplicate` | broken links; pages saved more than once |
@@ -49,6 +52,10 @@ The launcher is one box that finds bookmarks, open tabs and pages from your hist
 
 **Keys**: `:` opens it in the full app and the side panel. Type a few words; the rows are grouped into **Commands**, **Bookmarks**, **Remembered**, **Open tabs**, **History** and **Search with…**. `↑` and `↓` move, `Tab` jumps to the next group, `Enter` runs the row, `Esc` closes. The first row, "Search bookmarks for …", moves what you typed into the main search.
 
+In the full app and on New Tab, website chips wrap to leave room to type. In a narrow New Tab window, **Open Manicule** moves below the launcher.
+
+In the full app, `Shift+Tab` jumps back one group. When **Guide ↗** appears, click it or press `Alt+G` (`Control+Option+G` on Mac) for help with the selected command. The toolbar popup shows your browser’s assigned shortcuts beside the commands they run.
+
 **Mouse**: click **Commands** in the sidebar. In the toolbar popup the launcher is already open; you can also right-click Manicule's icon and choose **Open launcher**.
 
 **Example**: you want to sort a folder by name for good but do not know a key for it. Press `:`, type `sort folder`, and press `Enter` on **Sort folder by name**.
@@ -62,6 +69,10 @@ The launcher can send what you type to a website's own search, such as YouTube, 
 
 **Keys**: in the launcher, type a trigger and a space, such as `yt ` for YouTube, or `!yt`. A chip shows the website; the rest of what you type goes to it. `Backspace` in an empty box removes the chip.
 
+Type `gp` then `Space` for Grokipedia, or `gpt` then `Space` for ChatGPT. You can also use `!gp` for Grokipedia and `!gpt` or `!chatgpt` for ChatGPT. For `!grok`, first open **Search providers** in Settings, expand **providers switched off** and turn on Grok. Turn on **Button** too if you want to click it in the launcher.
+
+If another website or group already uses one of these new triggers, it keeps it while active. If you already search Grokipedia or Grok through a website you added or edited, the built-in version stays off while yours is on.
+
 **Your default search engine**: type `?` first in the launcher. A chip shows your default search engine, and the rest of what you type goes to it. `?` searches with your default search engine, the one your browser uses for its address bar. `Backspace` in an empty box removes the chip.
 
 **Mouse**: click a website's button in the launcher. To add, change or turn off websites, open Settings, **Search providers**. You can also make a group that searches several websites at once.
@@ -71,7 +82,7 @@ The launcher can send what you type to a website's own search, such as YouTube, 
 ## Save a search as a smart collection
 <!-- guide: commands search.save smartCollection.save smartCollection.rename smartCollection.update smartCollection.sort smartCollection.reorder smartCollection.resetToDefault smartCollection.delete smartCollection.undo smartCollection.reset smartCollection.restore smartCollection.move; places Smart collections -->
 
-A smart collection is a saved search with a name. It sits in the sidebar under **Smart collections** and shows every bookmark that matches, including ones you save later. It is not a folder: a bookmark can be in many smart collections at once. Manicule starts you with a few, such as Recently added, Untagged, Videos and Quick reads.
+A smart collection is a saved search with a name. It sits in the sidebar under **Smart collections** and shows every bookmark that matches, including ones you save later. It is not a folder: a bookmark can be in many smart collections at once. Manicule starts you with a few, such as Recently added, Untagged, Videos and Quick reads. Look for the hourglass next to **Quick reads**: it shows pages in Read later that take less than ten minutes. The clock marks **Last opened** and browser history.
 
 **Keys**: with the search box focused, `Ctrl+S` saves the search as a smart collection. In the sidebar, `J` and `K` move a smart collection down or up. `u` takes back any change.
 

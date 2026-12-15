@@ -28,6 +28,16 @@ Rows marked Read later show an open book and the reading time, for example "Read
 
 **Example**: five articles sit in your queue. Press `R` on the two you want first; they move to Up next. Use `J` to put the shorter one second.
 
+## Pick up an unfinished article
+
+**Continue reading** under **Smart collections** lists articles marked **Resume at N%**, most recently read first. It includes bookmarks and remembered pages, even if you never put them in Read later. Finish an article and it leaves the list. Stop partway through a reread and it comes back.
+
+**Keys**: press `/` and type `is:reading` to find the same articles. Move into the results with `↓`, then press `s` followed by `p` for **Reading position**, the most recently saved place first.
+
+**Mouse**: click **Continue reading** in the sidebar. If you changed the order, choose **Sort** then **Reading position**. Choose an article and click **Resume at N%** to return to the passage marked “You stopped here”. If this computer doesn’t have the page text, **Open** takes you to the website instead.
+
+**Example**: you stopped halfway through a bookmarked essay yesterday. Even if you delete the smart collection, `is:reading` still finds the essay. Deleting the collection doesn’t clear your place.
+
 ## Mark a page read
 <!-- guide: commands readLater.markRead -->
 

@@ -64,7 +64,7 @@ Cut and paste moves bookmarks and folders to an exact place in a folder. Copy pu
 
 Each list can be shown in a different order, and a folder keeps your own order (Manual) too.
 
-**Keys**: `J` and `K` (or `Alt+↓` and `Alt+↑`) move the bookmark you are on one place down or up. `s` then a letter sorts the list: `m` Manual, `d` Date added, `n` Name, `b` Best, `u` Due date, `r` Reading time, `q` Queue order. Manicule remembers each list's order on this computer.
+**Keys**: `J` and `K` (or `Alt+↓` and `Alt+↑`) move the bookmark you are on one place down or up. `s` then a letter sorts the list: `m` Manual, `d` Date added, `n` Name, `b` Best, `u` Due date, `r` Reading time, `q` Queue order, `p` Reading position (most recently saved place first). Manicule remembers each list’s order on this computer; a smart collection’s order travels with it to your other computers.
 
 **Mouse**: use the **Sort** menu above the list. Right-click a row for **Move up one place** and **Move down one place**. To sort a folder by name for good, open the launcher and choose **Sort folder by name**: folders come first, then bookmarks, A to Z, and the browser's own order changes too.
 

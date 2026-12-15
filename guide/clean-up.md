@@ -96,6 +96,6 @@ Use **Recheck** in a row’s menu (Shift+F10 or right-click), or select rows and
 
 **Keys**: `g` then `n` opens it. Move with `j` and `k` and press `Enter` to run the row's button. To hide a row you cannot fix now, press `d` on it (or click its **Dismiss** button, or choose **Dismiss** in the launcher); it comes back if the trouble changes (for example, a backup fails again). Some rows, such as lost stored data, cannot be dismissed.
 
-**Mouse**: click **Needs attention** in the sidebar, then the button on a row: **Update**, **Retry**, **Open Settings** or **Open Due**.
+**Mouse**: click **Needs attention** in the sidebar, then the button on a row: **Update**, **Retry**, **Open Settings** or **Open Reminders**.
 
 **Example**: the toolbar icon shows 1. Press `g` then `n`: the scheduled backup failed because the disk is full. Free some space and press `Enter` on **Retry**; the row goes away.

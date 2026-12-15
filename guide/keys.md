@@ -27,16 +27,16 @@ Turn the key strip off in Settings, General, **Show key strip**.
 ## Global shortcuts
 <!-- guide: commands app.open sidePanel.open -->
 
-Global shortcuts work in any tab while the browser is in front.
+Global shortcuts work in any tab while the browser is in front. The table shows suggested defaults. Open the toolbar popup to see the keys your browser actually assigned. The key beside **Open toolbar popup** opens the popup itself.
 
 | Shortcut | What it does |
 | --- | --- |
 | `Alt+Shift+M` | Open Manicule |
 | `Alt+Shift+O` | Open or close the side panel |
-| `Alt+Shift+S` | Save the current page |
+| `Alt+Shift+S` | Open the save form for the current page |
 | not set | Remember this page |
 | not set | Read later this page |
-| not set | Save window as stack |
+| `Alt+Shift+K` | Save window as stack |
 
 On a Mac, use `Option` for `Alt`.
 
@@ -44,7 +44,7 @@ On a Mac, use `Option` for `Alt`.
 
 **Mouse**: open Settings, **Browser shortcuts**, and click **Open Chrome's shortcuts page**. The browser's shortcut page opens, where you can set or change each one.
 
-**Example**: you use Remember every day. In Settings, Browser shortcuts, click **Open Chrome's shortcuts page** and give **Remember this page** the shortcut `Alt+Shift+K`.
+**Example**: on an unsaved page, open the toolbar popup and click **+ Set shortcut** beside **Remember**. On the browser’s shortcuts page, find Manicule and assign a key to **Remember this page**. Next time, press that key without opening the popup. Inside the popup, `Alt+B` still works.
 
 The browser may skip a shortcut that another extension already uses. Manicule then shows a warning with a link to Settings, **Browser shortcuts**, which says why each shortcut has no key. A shortcut that is set but does nothing may be taken by the system or another extension; Manicule can't tell.
 
