@@ -16,17 +16,17 @@ Snooze on a page you have not saved does not make a bookmark: Manicule keeps the
 **Example**: a concert's tickets go on sale next Friday. Bookmark the ticket page, press `z` then `p`, and pick Friday. On Friday morning the page is in Reminders and at the top of New Tab.
 
 ## See what is due and mark it done
-<!-- guide: commands goTo.due item.done due.clear due.expire; places Reminders, Overdue -->
+<!-- guide: commands goTo.due item.done due.clear due.expire; places Reminders -->
 
-The plain bell marks **Reminders**. The bell with an exclamation mark identifies the **Overdue** list.
+Open **Reminders** (the bell) with `g` then `z`. The number in the sidebar counts only **Due now**, the same bookmarks and remembered pages you see on New Tab. **Upcoming** lists future dates, starting with times later today.
 
-**Reminders** groups bookmarks and remembered pages by due date, including upcoming dates. The sidebar count and New Tab show only what’s due now. When nothing is due, the sidebar still shows Reminders but New Tab hides the section.
+More than three days late? Look at the top of Reminders for **Overdue** and its count. Click it or press `Enter` or `Space` on it to show or hide those rows. Press `j` to reach the first one. You can also search for `is:overdue`.
 
-A bookmark more than 3 days past its day moves to **Overdue**, under Reminders in the sidebar. Overdue shows only when it has something in it, and it is not counted anywhere else. `c` and `z` work there as in Reminders. If you leave it, 30 days after its day the due date clears on its own (Activity says so, with Undo).
+By default a bookmark’s due date clears 30 days after its due day. You can undo that in Activity.
 
-![Reminders in the full app, listing two overdue bookmarks](images/due.png)
+![Reminders shows one folded Overdue item, two Due now and one due tomorrow. The sidebar counts only the two due now.](images/due.png)
 
-**Keys**: `g` then `z` opens Reminders. If you miss `g`, `z` opens Snooze instead. Press `Esc` to cancel. On a due bookmark, `c` (Done) clears its due date, `z` snoozes it again and `d` deletes it. These keys work on New Tab's Reminders rows too, and `u` takes the change back. To sort any list by due date, press `s` then `u`.
+**Keys**: If you miss `g`, `z` opens Snooze instead. Press `Esc` to cancel. On a due bookmark, `c` (Done) clears its due date, `z` snoozes it again and `d` deletes it. These keys work on New Tab's Reminders rows too, and `u` takes the change back. To sort any list by due date, press `s` then `u`.
 
 **Mouse**: click **Reminders** in the sidebar or pick it from the **Go to** menu. Right-click a bookmark and choose **Done**, or select several and click **Done** in the bar above the list.
 
