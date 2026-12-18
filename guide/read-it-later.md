@@ -28,6 +28,12 @@ Rows marked Read later show an open book and the reading time, for example "Read
 
 **Example**: five articles sit in your queue. Press `R` on the two you want first; they move to Up next. Use `J` to put the shorter one second.
 
+## Continue from another browser
+
+If you stopped partway through an article in another browser joined to this library, look for [Continue](get-around.md#continue-from-another-browser) on New Tab with the box empty or in the full app’s list heading. Click **Resume at N%** or focus it and press `Enter` to open the saved passage in a new Manicule tab. The suggestion appears only when this browser has both the reading position and the article text. It can also offer a [stack](group-tabs-into-a-stack.md#continue-with-a-stack).
+
+Click **Dismiss** or press `:` on the suggestion and choose **Dismiss Continue**. This hides just this suggestion in this browser profile, even after a restart. It leaves your reading position and other browsers alone. Read further in the other browser and the article can appear again. Removing **Continue reading** doesn’t turn off **Continue**.
+
 ## Pick up an unfinished article
 
 **Continue reading** under **Smart collections** lists articles marked **Resume at N%**, most recently read first. It includes bookmarks and remembered pages, even if you never put them in Read later. Finish an article and it leaves the list. Stop partway through a reread and it comes back.

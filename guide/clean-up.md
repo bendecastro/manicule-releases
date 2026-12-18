@@ -35,6 +35,17 @@ Almost every change in Manicule can be taken back: a delete, a move, a tag, a sn
 
 **Activity** lists every change from the last 30 days, newest first: who made it (you, Manicule, or an agent by the name it gave, which Manicule cannot check), what changed and when. Each change has **Undo**, or **Redo** once undone; when neither is possible, the row says why. This is where you undo a change an agent made. In a joined library at compatibility level 3, Activity also shows shared summaries labelled **Another browser**. A shared summary can link to an item when it arrives here, but only the browser that made the change can Undo or Redo it. This includes summaries of automatic changes. Local Undo and Redo work without the helper. A detected profile copy must rejoin and cannot use the original browser’s Undo data. A local change carries a warning until its shared summary has been checked in the library.
 
+To check a change you made here, open **Delivery** or **Note** under it in the full app or side panel. Press `Enter` to open it, `j` to reach **Refresh** or the suggested action, and `Esc` to close it. Opening the list only reads the result. The shared Activity summary travels separately. Its arrival alone doesn’t confirm the edit.
+
+For automatic changes, settings and changes no longer in Activity, open **Settings › Library › Recent changes**. Choose the change by its time and what changed. A change can have several parts, such as a note and tags. Each has its own result. A profile confirms the whole change only after verifying all its parts. The last part’s time tells you when it finished.
+
+- **Saved here** means the change was saved in this browser. **Waiting to share** means it is safe here but still queued. **Written to library** means the edit reached the folder.
+- **Applied by** names a profile that verified the edit and gives its verification time. Match the ID with **Settings › Library › This profile’s delivery ID** there, not the contribution ID in Privacy. The last successful check is when this browser checked the library.
+- **Not confirmed** means there is no confirmation yet, even if the other profile is online. **Refresh** checks again. If a check fails, earlier results are **Historical**. Use **Retry** or follow the review button to resolve the hold.
+- **Superseded** means a newer change replaced that part. **No longer tracked** means the evidence expired or was removed. **Unknown** means Manicule cannot identify the result with certainty.
+
+If you wiped a browser profile, Manicule can’t tell whether it’s gone or just quiet. In **Settings › Library › Other profiles**, check the delivery ID and when it was last seen. Choose **Forget this profile**, then **Forget** (`Enter` to confirm, `Esc` to cancel). This stops waiting for that ID in this browser profile only. It doesn’t delete anything or disconnect another browser. Repeat in each profile that still lists the old ID. If the profile sends new evidence it can appear again, but its old confirmations stay historical.
+
 When an agent asks for a large or destructive change, it waits at the top of Activity as a plan. **Discard** cancels it, so the agent cannot apply it. A plan that needs your click (by default, changes that cannot be undone, such as emptying the trash; Settings, Agents, **Require a click in Manicule** picks which) also has **Apply**: it runs only when you click it. The number beside Activity in the sidebar counts the plans waiting.
 
 **Keys**: open the launcher, type "activity" and choose **Go to Activity**. There, `j` and `k` move between the buttons and `Enter` presses one.
@@ -95,6 +106,8 @@ Use **Recheck** in a row’s menu (Shift+F10 or right-click), or select rows and
 **Needs attention** lists trouble Manicule cannot fix on its own: a helper that needs an update or does not answer, a scheduled backup that failed, stored data the browser may clear or has cleared, and bookmarks that are due. Each row says what happened and has one button to fix it. It shows first in the sidebar, with its count, only while there is something in it, and an entry leaves by itself once the trouble is fixed. The count of trouble entries (not bookmarks due) also shows on Manicule's toolbar icon.
 
 **Keys**: `g` then `n` opens it. Move with `j` and `k` and press `Enter` to run the row's button. To hide a row you cannot fix now, press `d` on it (or click its **Dismiss** button, or choose **Dismiss** in the launcher); it comes back if the trouble changes (for example, a backup fails again). Some rows, such as lost stored data, cannot be dismissed.
+
+The separate [Continue](get-around.md#continue-from-another-browser) suggestion uses **Dismiss Continue** in the launcher, not `d`.
 
 **Mouse**: click **Needs attention** in the sidebar, then the button on a row: **Update**, **Retry**, **Open Settings** or **Open Reminders**.
 

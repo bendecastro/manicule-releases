@@ -13,6 +13,15 @@ The full app has three columns: the sidebar of places, the list, and the details
 
 **Example**: in the sidebar, press `j` until Unsorted shows in the list, then `l` to move into it, and `j` to step through its bookmarks.
 
+## Continue from another browser
+<!-- guide: places Continue -->
+
+Look for **Continue** in the full app’s list heading or on New Tab with the search box empty, just after **Needs attention** if it’s there. The row shows the latest available [article](read-it-later.md#continue-from-another-browser) or [stack](group-tabs-into-a-stack.md#continue-with-a-stack), when you used it and which browser it came from. Match the ID in **Settings › Library**.
+
+**Keys**: use `Tab` or `Shift+Tab` to focus the suggestion. Press `Enter` to open it in a new Manicule tab. To hide it here instead, press `:`, type `Dismiss Continue`, select that command with the arrow keys and press `Enter`. `Esc` cancels.
+
+**Mouse**: click **Resume at N%** or **View stack**, or click **Dismiss** to hide just this suggestion here. Viewing a stack opens its list, not its pages.
+
 ## Go to a place
 <!-- guide: commands goTo.prefix place.backForward place.backForwardArrows item.reveal -->
 

@@ -24,6 +24,12 @@ To refresh a stack from a window or tab group, type the existing stack’s name 
 
 A page’s **Stacks** line in Details links to each stack it appears in. The remove button beside a name takes it out of that stack only.
 
+## Continue with a stack
+
+After you open a stack or one of its pages in another joined browser, **Continue** can offer that stack here. Choose it to see the list in a new Manicule tab. It doesn’t open the pages or replace the tabs you’re using.
+
+**Dismiss** hides this suggestion in this browser profile only. The stack stays where it is. Using it again in the other browser can bring back the suggestion. [Continue can also return you to an article](read-it-later.md#continue-from-another-browser).
+
 ## Open, put away or delete a stack
 <!-- guide: commands goTo.stacks stack.open stack.useList stack.changeList stack.removeMember item.deleteFromLibrary stack.expire stack.putAwayOrTakeOut; places Stacks, Put away -->
 
