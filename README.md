@@ -1,5 +1,9 @@
 # Manicule
 
+[![Built with Agent Concepts](https://img.shields.io/badge/built%20with-Agent%20Concepts-cba6f7?style=flat-square&labelColor=1e1e2e)](https://github.com/bendecastro/agent-concepts)
+[![License: MIT](https://img.shields.io/badge/license-MIT-313244?style=flat-square&labelColor=1e1e2e)](LICENSE)<br>
+<sub>Built with <a href="https://github.com/bendecastro/agent-concepts"><strong>Agent Concepts</strong></a> — pressure-tested skills for coding agents.</sub>
+
 A keyboard-driven bookmark manager for Chromium browsers (Chrome, Brave, Edge and others), built on the browser's own bookmarks. It adds tags, notes, favorites, and search operators. With the optional helper, your tags and notes are also saved as plain Markdown files that a sync tool such as Google Drive, Dropbox or Syncthing can carry between machines. A manicule (☞) is the pointing hand readers drew in book margins to mark a passage in the good old days.
 
 ## Install with your AI
