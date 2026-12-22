@@ -34,7 +34,7 @@ The helper takes scheduled backups, follows your desktop theme and lets AI agent
    curl -fsSL https://github.com/bendecastro/manicule-releases/releases/latest/download/install.sh | sh -s -- --extension-id cihgdfpcmbllmmefmdimhppjapoioiaa
    ```
 
-4. Check: within a few seconds Settings shows **Connected ✓** with the helper's version, and `manicule-helper status` in a terminal lists your browser and the helper's folder. If `manicule-helper` is not found, the installer printed the line to add to your shell's startup file.
+4. Check: within a few seconds Settings shows **Connected ✓** with the helper's version, and `manicule-helper status` in a terminal opens with "✓ The helper is installed for" your number of browsers, then names them. If `manicule-helper` is not found, the installer printed the line to add to your shell's startup file.
 
 The files the helper writes are described in [FORMAT.md](FORMAT.md). How to use Manicule, job by job, is in the [user guide](guide/README.md).
 

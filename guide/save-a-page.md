@@ -20,7 +20,7 @@ The form has these parts:
 - **Save with**: Page text (keeps the page's readable text so you can read and search it later), Read later, and Snooze.
 - **Undo** after saving takes the bookmark back.
 
-If you open the form on a page you already saved, it shows the bookmark's folder, tags and note, and saving updates them. Undo then puts back what was there before. Manicule checks the type each time you save, but never changes a type you chose yourself.
+If you open the form on a page you already saved, it shows the bookmark's folder, tags and note, and saving updates them. Undo then puts back what was there before. Manicule checks the type each time you save, but never changes a type you chose yourself. If Manicule cannot read a page, it keeps the type the page already has, or saves it with none so that Fill in can find it later.
 
 If the bookmark was saved but part of it could not be kept (for example its page text), the popup says what was not kept and stays open.
 

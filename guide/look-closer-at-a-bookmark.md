@@ -14,7 +14,7 @@ The details show one bookmark the same way whatever it is: its title, a short li
 **Example**: press `n` on a bookmark and type "Ask Sam about this". Press `Esc` to save the note.
 
 ## Read, watch or view a bookmark
-<!-- guide: commands pageText.delete pageText.restore video.fillChannel -->
+<!-- guide: commands pageText.delete pageText.restore video.fillChannel item.deletePageText -->
 
 Manicule shows each bookmark as what it is, from what it kept when you saved it. The live website only opens when you ask.
 

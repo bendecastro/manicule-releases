@@ -9,7 +9,8 @@ Manicule is built to be used from the keyboard, and it shows you the keys where 
 
 ![The keyboard shortcuts dialog, opened with ?](images/keys.png)
 
-- The **key strip** at the bottom of the full app and the side panel shows the keys for where you are. Each key in it is also a button.
+- The row you are on shows its everyday actions, each with its key: on a bookmark, Favorite `f`, Tags `t`, Move to… `m` and Delete `d`. Point at a row to see the same buttons. Click **⋯** on the row, or right-click it, for every action it has, with its key.
+- When you select rows, the bar above the list shows what you can do to them, each with its key. In a narrow window, such as the side panel, the bar leaves the keys out: hold the pointer on a button to see its key.
 - Some keys wait for a second key: `g` then a place, `m` then a folder, `s` then an order, `z` then a day, `=` then a digit, `A` then what goes into a new stack. Press the first key and a small panel lists what can follow. Nothing times out. `Backspace` steps back and `Esc` cancels.
 - Buttons name their key when you point at them, for example "Favorite (f)".
 - The launcher (`:`) finds any action by name and shows its key (see [Find anything](find-anything.md#use-the-launcher)).
@@ -18,11 +19,9 @@ Single-letter keys work only when you are not typing in a box.
 
 **Keys**: `?` shows every key, grouped by task. Type in its filter box to find a key by what it does. `Esc` closes it, and closes or cancels anything else that is open.
 
-**Mouse**: click `?` in the key strip.
+**Mouse**: click **Commands** in the sidebar and choose **Keyboard shortcuts**. In the list, click what a key does to open its part of this guide.
 
 **Example**: you forgot how to move a bookmark up. Press `?` and type `up`; the list shows `J` / `K` and `Alt+↓` / `Alt+↑`.
-
-Turn the key strip off in Settings, General, **Show key strip**.
 
 ## Global shortcuts
 <!-- guide: commands app.open sidePanel.open -->

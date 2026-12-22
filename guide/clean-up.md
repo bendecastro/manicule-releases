@@ -3,7 +3,7 @@
 Back to the [guide](README.md).
 
 ## Delete and restore
-<!-- guide: commands item.delete bookmark.delete trash.restoreBookmark trash.restoreBookmarksInto trash.listStacks trash.restoreStack goTo.trash trash.empty trash.previewPurge trash.purge; places Trash -->
+<!-- guide: commands item.delete bookmark.delete trash.restoreBookmark trash.restoreBookmarksInto item.restoreTo trash.listStacks trash.restoreStack goTo.trash trash.empty trash.previewPurge trash.purge; places Trash -->
 
 Deleting a bookmark removes it from the browser. Its tags and note wait in **Trash**, in case you want it back. Deleting a folder deletes everything in it.
 
@@ -62,7 +62,7 @@ Open **Duplicates** under **Tidy up**, or type `duplicates` in the launcher. Eac
 3. Click **Confirm**. Every removed copy keeps its own data in Trash. **Undo** on the result or in Activity takes back the whole clean-up in one step if it is still safe to undo.
 
 ## Find broken links
-<!-- guide: commands goTo.broken linkCheck.start linkCheck.cancel linkCheck.recheck linkCheck.recheckProgress linkCheck.cancelRecheck; places Broken links -->
+<!-- guide: commands goTo.broken linkCheck.start linkCheck.cancel linkCheck.recheck linkCheck.recheckProgress linkCheck.cancelRecheck item.recheck item.useFinalAddress; places Broken links -->
 
 **Broken links** checks whether your bookmarked pages still work, and lists the ones that are broken, unreachable or too slow to answer. **Page gone** lists broken or unreachable pages. **Could not check** lists pages that took too long to answer; they may still work. Each row shows the last result and when it was checked. The check also finds a picture for bookmarks that have none.
 

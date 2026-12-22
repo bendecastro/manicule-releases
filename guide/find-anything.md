@@ -54,7 +54,7 @@ The launcher is one box that finds bookmarks, open tabs and pages from your hist
 
 In the full app and on New Tab, website chips wrap to leave room to type. In a narrow New Tab window, **Open Manicule** moves below the launcher.
 
-In the full app, `Shift+Tab` jumps back one group. When **Guide ↗** appears, click it or press `Alt+G` (`Control+Option+G` on Mac) for help with the selected command. The toolbar popup shows your browser’s assigned shortcuts beside the commands they run.
+In the full app, `Shift+Tab` jumps back one group, and `Alt+G` (`Control+Option+G` on Mac) opens help for the selected command. The toolbar popup shows your browser’s assigned shortcuts beside the commands they run.
 
 **Mouse**: click **Commands** in the sidebar. In the toolbar popup the launcher is already open; you can also right-click Manicule's icon and choose **Open launcher**.
 
@@ -80,7 +80,7 @@ If another website or group already uses one of these new triggers, it keeps it 
 **Example**: press `:`, type `yt bread starter`, and press `Enter`. YouTube opens in a new tab with the results for "bread starter". Type `?bread starter` instead to search with your default search engine.
 
 ## Save a search as a smart collection
-<!-- guide: commands search.save smartCollection.save smartCollection.rename smartCollection.update smartCollection.sort smartCollection.reorder smartCollection.resetToDefault smartCollection.delete smartCollection.undo smartCollection.reset smartCollection.restore smartCollection.move; places Smart collections -->
+<!-- guide: commands search.save smartCollection.save smartCollection.rename smartCollection.update smartCollection.sort smartCollection.reorder smartCollection.resetToDefault smartCollection.delete smartCollection.undo smartCollection.reset smartCollection.restore place.renameSmartCollection place.deleteSmartCollection smartCollection.move; places Smart collections -->
 
 A smart collection is a saved search with a name. It sits in the sidebar under **Smart collections** and shows every bookmark that matches, including ones you save later. It is not a folder: a bookmark can be in many smart collections at once. Manicule starts you with a few, such as Recently added, Untagged, Videos and Quick reads. Look for the hourglass next to **Quick reads**: it shows pages in Read later that take less than ten minutes. The clock marks **Last opened** and browser history.
 
@@ -91,7 +91,7 @@ A smart collection is a saved search with a name. It sits in the sidebar under *
 **Example**: you often look for short articles. Search `type:article length:<10m`, press `Ctrl+S`, and name it `Short reads`. It is now in the sidebar, and new short articles show up in it on their own.
 
 ## Start from New Tab
-<!-- guide: places Frequently used, Recent, Bookmarks -->
+<!-- guide: places Frequently used, Bookmarks -->
 
 Manicule is your New Tab page. A new tab shows what is due and what to read next, then **Frequently used** (the nine bookmarks you open most), **Recent** and **Favorites**. Its box is the launcher: typing finds bookmarks, remembered pages, open tabs, history and commands, and a trigger such as `yt` searches that site. `Enter` opens the top bookmark, or searches the web when nothing matches.
 

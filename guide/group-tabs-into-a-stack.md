@@ -31,7 +31,7 @@ After you open a stack or one of its pages in another joined browser, **Continue
 **Dismiss** hides this suggestion in this browser profile only. The stack stays where it is. Using it again in the other browser can bring back the suggestion. [Continue can also return you to an article](read-it-later.md#continue-from-another-browser).
 
 ## Open, put away or delete a stack
-<!-- guide: commands goTo.stacks stack.open stack.useList stack.changeList stack.removeMember item.deleteFromLibrary stack.expire stack.putAwayOrTakeOut; places Stacks, Put away -->
+<!-- guide: commands goTo.stacks stack.open stack.useList stack.changeList stack.removeMember item.deleteFromLibrary stack.expire stack.putAwayOrTakeOut stack.rename stack.keepOrForget stack.delete; places Stacks, Put away -->
 
 **Stacks** in the sidebar lists your stacks, A to Z. A stack you are done with for now can be put away: it leaves the list but stays searchable, in a folded **Put away** list below. The count shows how many pages are live. The list shows each page in stack order and names its folder or **Remembered**. Use `is:stack` to find stacks or `is:putaway` for just the ones put away.
 
@@ -43,7 +43,7 @@ Inside a stack, `d` removes the page from that list. Undo puts it back. Use **De
 
 **Mouse**: open a stack and use **Open stack** or **Put away** beside its heading. In the sidebar, a stack’s **⋯** menu also offers **Rename** and **Delete stack**. Deleting a stack sends the list to Trash and leaves its pages alone.
 
-A stack saved from tabs starts a forgetting clock. Its row and heading show the deadline, even when it is in **Put away**. Opening or working on the stack moves its deadline. Choose **Keep** to turn off forgetting for that stack. A stack made from a selection, an empty stack or a folder starts without a clock; choose **Enable forgetting** to start one. **Settings → For later** sets the interval (30 days by default).
+A stack saved from tabs starts a forgetting clock. Its row and heading show the deadline, even when it is in **Put away**. Opening or working on the stack moves its deadline. **Keep or enable forgetting**, in the stack's menu and on its heading, turns forgetting off for that stack (it shows as checked or pressed while the stack is kept) and on again. A stack made from a selection, an empty stack or a folder starts without a clock; choose it to start one. **Settings → For later** sets the interval (30 days by default).
 
 When the deadline passes, Manicule sends the stack to **Trash**. Only the list goes to Trash, not its pages. Use **Undo forgetting** in Activity or **Restore** in Trash on the browser that forgot it.
 

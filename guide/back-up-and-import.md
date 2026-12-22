@@ -45,7 +45,7 @@ An old Manicule backup zip of Markdown files is refused; export a Manicule file 
 If your bookmarks change between the preview and confirming, Manicule changes nothing and asks you to preview again.
 
 ## Fill in your library
-<!-- guide: commands goTo.missingDetails fillIn.start fillIn.cancel; places Missing details -->
+<!-- guide: commands goTo.missingDetails fillIn.start fillIn.cancel fetchPage.start fetchPage.progress fetchPage.cancel; places Missing details -->
 
 Bookmarks you made before Manicule, or brought in from another app, often have no picture or description. **Fill in your library** visits each of their pages once, without your logins, and adds what a new save would have: a picture, a description, whether it is an article or a video, and facts such as the author or the channel. It only fills blanks: a description, picture or type you set yourself stays as it is, and a value you deliberately cleared stays hidden. It can also keep an article's page text if you have turned that on.
 

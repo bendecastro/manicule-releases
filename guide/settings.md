@@ -17,7 +17,7 @@ Settings holds the choices that apply everywhere in Manicule. If Settings is alr
 
 Settings is in groups:
 
-- **General**: the default save folder, the theme (light or dark, and colour schemes such as Catppuccin Mocha and Tokyo Night, or your own), Manicule as New Tab, the key strip, column widths.
+- **General**: the default save folder, the theme (light or dark, and colour schemes such as Catppuccin Mocha and Tokyo Night, or your own), Manicule as New Tab, column widths.
 - **Folder numbers**: which folder has which number.
 - **Browser shortcuts**: the global shortcuts, why one has no key, the open-tabs permission Save window as stack needs, and a link to change them (see [Keys](keys.md#global-shortcuts)).
 - **Search providers**: the websites the launcher can search.

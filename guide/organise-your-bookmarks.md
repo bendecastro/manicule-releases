@@ -25,7 +25,7 @@ Mark the bookmarks you care about most as favorites. **Favorites**, first under 
 **Example**: press `f` on your bank's login page. It now shows in Favorites and on New Tab.
 
 ## Tags
-<!-- guide: commands item.tag tag.rename tag.delete sidecar.edit; places Tags -->
+<!-- guide: commands item.tag tag.rename tag.delete place.renameTag place.deleteTag sidecar.edit; places Tags -->
 
 Tags are labels you add to bookmarks. A bookmark can have many tags, and a tag can be on bookmarks in any folder. **Tags** at the bottom of the sidebar lists every tag; click one to see its bookmarks.
 

@@ -29,7 +29,7 @@ Every place in the sidebar has a short key. Press `g`, and a small panel shows e
 
 **Keys**: `g` then `a` All bookmarks, `r` Read later, `z` Reminders, `m` Remembered, `f` Favorites, `s` Stacks, `t` Trash, `,` Settings, or a digit for a numbered folder (`0` is Unsorted). `g` then `w` shows the bookmark you are on in its own folder. `H` and `L` (or `Alt+←` and `Alt+→`) go back and forward through the places you visited. `Backspace` or `Esc` closes the panel.
 
-**Mouse**: click a place in the sidebar, or click `g` in the key strip at the bottom (under **…** if hidden) and pick from the panel. Right-click a search result and choose **Reveal in collection** to see it in its folder. The browser's Back and Forward buttons step through places.
+**Mouse**: click a place in the sidebar. Right-click a search result and choose **Reveal in collection** to see it in its folder. The browser's Back and Forward buttons step through places.
 
 **Example**: you are reading your Recipes folder and want to check Trash. Press `g` then `t`. Press `H` to come straight back to Recipes.
 
