@@ -51,8 +51,8 @@ Some changes wait for your own click in Manicule even after the agent sends the 
 
 Every change an agent makes shows in **Activity** with the agent's name, and you undo it there. `u` and `Ctrl+Z` undo only your own changes, so they never undo an agent's by surprise. Agents themselves cannot undo or redo. See [See every change in Activity](clean-up.md#see-every-change-in-activity).
 
-**Keys**: open the launcher, type "activity" and choose **Go to Activity**; there `j` and `k` move between the buttons and `Enter` presses one.
+**Keys**: `g` then `u` opens Activity; there `j` and `k` move between the buttons and `Enter` presses one.
 
-**Mouse**: click **Activity** in the sidebar, then **Undo** beside the change. An undone change shows **Redo**.
+**Mouse**: open **Places**, then **Tidy up**, and click **Activity**. Point at the change and click **Undo** beside it. An undone change shows **Redo**.
 
 **Example**: an agent renamed a bookmark you liked as it was. Open Activity and click **Undo** on that change.

@@ -33,7 +33,7 @@ A checked Remembered body uses record version 2, or version 3 with a reading pos
 
 Activity records contain the six stamped fields `origin`, `createdAt` (milliseconds since the Unix epoch), `sequence`, `summary`, `targets` (permanent ids) and `status` (`applied`, `undone` or `redone`). A status change advances the counter without changing creation time or references. The 30-day window uses creation time, even if a copy arrives late. Undo, Redo and browser node ids stay in the local Activity database. Only a helper session holding the origin's local enrollment may publish or remove its canonical files. If the saved claim is refused, an explicit rejoin enrolls a new origin for future entries without rewriting rows from the previous origin. Only a different checked helper installation causes local copied inverses to be discarded on rejoin. Activity continuations are independent of tree files and saved-copy continuations.
 
-Each shared stack uses its permanent id as its file name. A stamped `member:<page-id>` field stores a position key, or `null` for a removed member. A pointer to a page that has not arrived is still a member in the file. A declined offer does not write a stack file.
+Each shared stack uses its permanent id as its file name. A stamped `member:<page-id>` field stores a position key, or `null` for a removed member. A pointer to a page that has not arrived is still a member in the file. A declined offer does not write a stack file. Deleting a stack file by hand does not delete the stack: the next pass that lists the whole folder writes the missing file back.
 
 The library listing ignores the helper's staging files for the marker, records and saved copies; they are neither records nor evidence that a sync delivery is underway. Join and its Trash step stop on an incomplete snapshot. If a record cannot be read, Manicule names the path so you can restore a readable copy rather than wait for syncing.
 
@@ -41,7 +41,7 @@ A bookmark in the Trash keeps its file: the delete is a stamped entry in it (`de
 
 ### Stamps
 
-Every field carries the stamp of its last write, written as `<time>.<counter>.<writer>`: the time in milliseconds since 1970 (UTC), a counter, and the id of the browser profile that wrote it. For one field the higher stamp wins; time first, then the counter, then the writer id.
+Every field carries the stamp of its last write, written as `<time>.<counter>.<writer>`: the time in milliseconds since 1970 (UTC), a counter, and the id of the browser profile that wrote it. For one field the higher stamp wins; time first, then the counter, then the writer id. `type` differs: the `typeChosen` stamps are compared before its own (see [its row](#every-field)).
 
 ### Tree front matter
 
@@ -56,8 +56,8 @@ Every field carries the stamp of its last write, written as `<time>.<counter>.<w
 | `value` | value | Inside a `fields` entry: the value, on its line or as a map below it. |
 | `json` | string | Inside a `fields` entry: the value as JSON, for a value the plain form cannot hold (a list of maps, an empty map). |
 | `body` | `true` | Inside the `note` field's entry: the note is the body, below the front matter. |
-| `deleted` | map | Only when the bookmark or folder is deleted: the delete's `stamp`, `seen` (a list of `name` and `stamp`: the stamp of each field the delete had seen; an edit the delete had not seen keeps the bookmark) and `live_twins`. |
-| `live_twins` | list of ids | Inside `deleted`: the bookmarks with the same address still live when this one was deleted. |
+| `deleted` | map | Only when the bookmark or folder is deleted: the delete's `stamp`, `seen` (a list of `name` and `stamp`: the stamp of each field the delete had seen; an edit the delete had not seen keeps the bookmark; the name `deleted` is no field: its stamp is that of the last delete a restore or an edit had undone before this one) and `live_twins`. A new delete keeps what the deletes before it had seen. |
+| `live_twins` | list of ids | Inside `deleted`: the bookmarks with the same address still live when this one was deleted or, for a copy removed in Duplicates that leaves none of those, the page's copies at other spellings. Of several deletes, only those made since the last undone one count, and only the ids they all name. |
 | `purges` | list of maps | Your purges of this delete from the Trash: each `stamp`, and `purged_delete`, the stamp of the delete it purged. |
 | `purged_delete` | stamp | Inside a `purges` entry. |
 | `settled` | list of strings | The content hashes of hand-edited versions of this file you have already chosen on in Sync conflicts. |
@@ -93,7 +93,7 @@ Page text and image copies sit beside the bookmark files, each written once and 
 
 ### Editing by hand
 
-Every hand edit is shown in **Sync conflicts**, never taken in: a file whose bytes do not match its `digest` is shown beside the library's values, where you keep the file's text or the library's. Until you choose, Manicule does not write over that file. Manicule treats malformed or unclosed front matter as unreadable and leaves the file alone until it can be read. Incomplete intake cannot establish absence or move or release an existing checked path claim; an incomplete join snapshot is refused.
+Every hand edit is shown in **Sync conflicts**, never taken in: a file whose bytes do not match its `digest` is shown beside the library's values, where you keep the file's text or the library's. Until you choose, Manicule does not write over that file. To clear a field, keep its entry and `stamp` and set its value to `null`: an entry you delete counts as cleared only when the file shows that its writer had the value held in the library, and otherwise that value stays. If no field left in the file has a readable `stamp`, every entry you deleted counts as cleared, except its kind, place, position, reading position and discoveries, which stay. Manicule treats malformed or unclosed front matter as unreadable and leaves the file alone until it can be read. Incomplete intake cannot establish absence or move or release an existing checked path claim; an incomplete join snapshot is refused.
 
 ### Library file example
 
@@ -164,9 +164,9 @@ Status: **built** = written today. **reserved (item)** = not written yet; the wo
 | `updated` | time | When a field you set last changed. | built |
 | `restoreKeys` | list of maps | Where a deleted bookmark was, so Restore puts it back. | built |
 | `linkCheck` | map | The last broken-link check: `status` (`ok`, `redirect`, `blocked`, `broken`, `unreachable`, `timeout` or `local`), `httpStatus` (a number or `null`) and `checkedAt` (time). `redirect` with no `httpStatus`: the checker did not follow the redirect; `blocked`: the site refused the checker (401, 403 or 429); `local`: an address on the local network, not checked. A check does not change `updated`. | built |
-| `type` | `article`, `video`, `image` or `link` | The media type (decision 244); more values may be added. A record without it gets its type from the address alone. | built |
-| `typeChosen` | `true` / `false` | The user chose the type, so detection never changes it. | built |
-| `facts` | map | Typed facts saved with the page. Article: `author`, `site`, `published` (time), `word_count`. Video: `channel`, `duration` (seconds), `uploaded` (time), `chapters` (list of `{ at, title }`, `at` in seconds), `position` (seconds watched). Image: `width`, `height`, `source_page`, `image_url`, `colors` (list of `#rrggbb`). | built |
+| `type` | `article`, `video`, `image` or `link` | The media type (decision 244); more values may be added. A record without it gets its type from the address alone. When two versions of a record merge, the higher `typeChosen` stamp decides first (a version without the field counts as lowest): that version's `type` is kept, or none when it has none. Only under equal `typeChosen` stamps does the higher `type` stamp win. | built |
+| `typeChosen` | `true` or `null` | `true`: the user chose the type, so detection never changes it. `null`: the choice was taken back, for example by undoing a first choice. Detection does not write this field. An older file can hold `false`, which reads as not chosen. | built |
+| `facts` | map | Typed facts saved with the page; a write that changes `url` without setting them writes `null`. Article: `author`, `site`, `published` (time), `word_count`. Video: `channel`, `duration` (seconds), `uploaded` (time), `chapters` (list of `{ at, title }`, `at` in seconds), `position` (seconds watched). Image: `width`, `height`, `source_page`, `image_url`, `colors` (list of `#rrggbb`). | built |
 | `pageText` | time | When the current page text was taken; absent when there is none. | built |
 | `imageCopy` | time | When the current image copy or screenshot was taken. | built |
 | `copies` | map | Per kind (`text`, `image`), which copy file is current: a `reference` (`file`, `taken`, `stated`) and a `cleared` time; a reference stated up to `cleared` no longer counts ([Copy files](#copy-files)). | built |

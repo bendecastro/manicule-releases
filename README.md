@@ -4,11 +4,15 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-313244?style=flat-square&labelColor=1e1e2e)](LICENSE)<br>
 <sub>Built with <a href="https://github.com/bendecastro/agent-concepts"><strong>Agent Concepts</strong></a> — pressure-tested skills for coding agents.</sub>
 
-A keyboard-driven bookmark manager for Chromium browsers (Chrome, Brave, Edge and others), built on the browser's own bookmarks. It adds tags, notes, favorites, and search operators. With the optional helper, your tags and notes are also saved as plain Markdown files that a sync tool such as Google Drive, Dropbox or Syncthing can carry between machines. A manicule (☞) is the pointing hand readers drew in book margins to mark a passage in the good old days.
+**Manicule is a bookmark manager for people who prefer the keyboard.**
+
+Save pages, organize them with tags and notes, and find them again without leaving your Chromium browser. Keep your bookmarks in one browser or share a library across computers.
+
+This page is for people installing Manicule in Chrome, Brave, Edge or another Chromium browser, and for the AI agents they ask to do it. The [user guide](guide/README.md) explains how to use it, job by job.
 
 ## Install with your AI
 
-Give your AI coding agent the link to this page, https://github.com/bendecastro/manicule-releases, and ask it to install Manicule and the helper for you. The steps below are written so it can follow them exactly. Two steps need you: clicking in the browser, and allowing the helper connection.
+Give your AI coding agent the link to this page, https://github.com/bendecastro/manicule-releases, and ask it to install Manicule and the helper for you. The steps below are written so it can follow them exactly. Three things need you: clicking in the browser, allowing the helper connection, and choosing how to set up a library if you want one.
 
 ## 1. Install the extension
 
@@ -18,15 +22,15 @@ Manicule is not in the Chrome Web Store yet. You load it into the browser from a
 2. Unzip it into a folder you keep, for example `Manicule-extension` in your home folder's Documents. The browser loads the extension from that folder, so do not delete it.
 3. Open your browser's extensions page (in the browser menu, under **Extensions**) and turn on **Developer mode**.
 4. Click **Load unpacked** and choose that folder (the one containing `manifest.json`).
-5. Check: Manicule appears in the list with the ID `cihgdfpcmbllmmefmdimhppjapoioiaa`, and Alt+Shift+M opens it.
+5. Check: Manicule appears in the list with the ID `cihgdfpcmbllmmefmdimhppjapoioiaa`, and Alt+Shift+M (Option+Shift+M on a Mac) opens it.
 
 To update: download the zip again, replace the folder's contents with the new files, then click the reload button on Manicule's card on the extensions page.
 
 ## 2. Install the helper (optional)
 
-The helper takes scheduled backups, follows your desktop theme and lets AI agents reach Manicule. It runs on Linux (x64 and arm64) and on Macs with Apple silicon, and needs nothing else installed.
+The helper is a small program that keeps your library folder (section 3), takes scheduled backups and lets AI agents on your computer reach Manicule. On Omarchy, it also lets Manicule follow your desktop theme. It runs on Linux (x64 and arm64) and on Macs with Apple silicon. Without it, Manicule keeps everything in the browser. The installer sets it up for Chrome, Chromium, Brave, Edge, Vivaldi and Helium.
 
-1. Open Manicule's Settings (press `g` then `,` in the app) and go to **Helper**.
+1. In Manicule, press `g` then `,` to open Settings, and go to **Settings › Setup › Helper**.
 2. Click **Set up the helper**, then **Allow helper connection**, and accept the browser's prompt. If Settings asks you to reload Manicule, do so.
 3. Run the one-line installer in a terminal. Settings shows it with a **Copy** button; it is:
 
@@ -34,32 +38,27 @@ The helper takes scheduled backups, follows your desktop theme and lets AI agent
    curl -fsSL https://github.com/bendecastro/manicule-releases/releases/latest/download/install.sh | sh -s -- --extension-id cihgdfpcmbllmmefmdimhppjapoioiaa
    ```
 
-4. Check: within a few seconds Settings shows **Connected ✓** with the helper's version, and `manicule-helper status` in a terminal opens with "✓ The helper is installed for" your number of browsers, then names them. If `manicule-helper` is not found, the installer printed the line to add to your shell's startup file.
+4. Check: within a few seconds Settings shows **Connected ✓** with the helper's version, and `manicule-helper status` in a terminal opens with "✓ The helper is installed for" your number of browsers, then names them. If `manicule-helper` is not found, the installer printed the line to add to your shell's startup file. If Settings says it stopped watching, click **Check again**.
 
-The files the helper writes are described in [FORMAT.md](FORMAT.md). How to use Manicule, job by job, is in the [user guide](guide/README.md).
+## 3. Share a library (optional)
 
-## Main keyboard shortcuts
+A library is one copy of your bookmarks, with their folders, tags and notes, kept as files in a library folder. A sync app carries that folder between your computers, so every browser you connect shows the same bookmarks. A browser you do not connect keeps its own.
 
-| Shortcut | Action |
-| --- | --- |
-| Alt+Shift+M | Open the full app |
-| Alt+Shift+O | Open or close the side panel |
-| Alt+Shift+S | Save the current page (or click the toolbar button) |
-| `:` | Command palette and search |
-| `/` | Search bookmarks |
-| `s` | Sort the list: then `m` Manual, `d` Date added, `n` Name, `b` Best |
-| `?` | Show keyboard shortcuts, every key by task |
-| `j` / `k` | Move down / up |
-| `g` then `0` / `f` / `t` | Go to Unsorted, Favorites, Trash |
-| `g` then `,` | Settings |
-| `Space` | Select the focused row (keys such as `d` and `f` then act on the selection) |
-| `f` / `e` / `d` | Favorite / edit tags and note / delete |
-| `u` / `Ctrl+Z` | Undo the last change |
+Before you start:
+- Install the helper (section 2) on each computer.
+- Turn off Chrome's own bookmark sync in every browser you connect, or Manicule refuses to connect it. Your phone is not part of the library yet, and with that sync off it no longer gets this computer's bookmarks through Google.
+- Between computers, we recommend Syncthing in Send & Receive mode, between Linux and macOS only, with every file kept on both computers (hidden files too) and Max Conflicts not set to 0. Other setups are unverified: files may stay online, or conflicting edits may be lost.
 
-Change the global shortcuts from the extensions page: open **Keyboard shortcuts** there.
+Then open **Settings › Setup › Library** and follow [Share your library with your other browsers](guide/settings.md#share-your-library-with-your-other-browsers). [FORMAT.md](FORMAT.md) describes the files in the folder.
+
+## Keys
+
+Press `?` in Manicule to see every key, or read [Keys](guide/keys.md). To change the shortcuts that work in any tab, open **Settings › Setup › Browser shortcuts**; it links to the browser's own page for them.
 
 ## Backup
 
-Open Settings, **Backup**. **Export** saves one file with your tags, notes, favorites, smart collections and settings; keep it as your backup. **Import** reads that file back, and also imports from other bookmark managers and browsers. It shows what will change before changing anything. Your bookmarks themselves stay in the browser and its own sync.
+- **Export**, in **Settings › Setup › Backup**, saves one file. It holds the address, title, folder, tags and notes of each bookmark Manicule has data for (a tag or a note, for example), plus the pages you remembered without bookmarking them and your settings. In a browser connected to a library, that is normally every bookmark; elsewhere, bookmarks without such data are not in the file.
+- **Import** reads that file back. It shows what will change first, and puts bookmarks this browser lacks into **Unsorted**. It also reads files from other browsers and bookmark apps.
+- **Scheduled backup** needs the helper. It saves a backup every day unless you change it. See [Back up and import](guide/back-up-and-import.md).
 
 License: MIT.

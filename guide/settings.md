@@ -11,20 +11,23 @@ Settings holds the choices that apply everywhere in Manicule. If Settings is alr
 
 **Keys**: `g` then `,` opens Settings. In the launcher, type `settings` and a group's name, for example "Settings: Backup", to go straight to it.
 
-**Mouse**: click **Settings** at the bottom of the sidebar, or in the toolbar popup.
+**Mouse**: click **Settings** at the bottom of the places panel, or in the toolbar popup.
 
-**Example**: press `g` `,`, then type `theme` in **Filter settings** at the top to find the theme setting.
+**Example**: open the launcher, type `settings general` and press `Enter`. Settings opens at **General**, where you can choose a **Theme**.
 
-Settings is in groups:
+**Preferences** holds the choices about everyday use:
 
-- **General**: the default save folder, the theme (light or dark, and colour schemes such as Catppuccin Mocha and Tokyo Night, or your own), Manicule as New Tab, column widths.
-- **Folder numbers**: which folder has which number.
-- **Browser shortcuts**: the global shortcuts, why one has no key, the open-tabs permission Save window as stack needs, and a link to change them (see [Keys](keys.md#global-shortcuts)).
-- **Search providers**: the websites the launcher can search.
-- **Copies**: whether to keep page text, and sites to never keep it from.
-- **Reading**: how long an unread page stays in the reading queue, an unsaved page kept for Read later or Snooze stays before going to Trash, and an overdue due date stays before it clears.
+- **General**: the default save folder, the theme (light or dark, and colour schemes such as Catppuccin Mocha and Tokyo Night, or your own palette), and what a new tab opens.
+- **Saving and keeping**: whether to keep page text, sites to never keep it from, when unused stacks are forgotten, and when things you set aside, such as unread pages and overdue due dates, are cleaned up.
+- **Search providers**: the websites the launcher can search. Type in **Filter by name or trigger** to find one, including those switched off. Point at a website or Tab to it to see **Edit**.
+- **Folder numbers**: which folder, stack or smart collection has which number. **Set a number…** adds one. Point at a number or Tab to it to see **Change** and **Clear**.
+
+**Setup** connects Manicule to the rest of your computer:
+
+- **Browser shortcuts**: the global shortcuts, why one has no key, and **Set shortcut** beside each one without a key (see [Keys](keys.md#global-shortcuts)). It also shows when Save window as stack needs permission to read your tabs.
 - **Helper**: see [The helper](markdown-files-and-the-helper.md).
 - **Library**: see [Share your library](#share-your-library-with-your-other-browsers) below.
+- **Agents**: whether AI tools on this computer can reach this browser, the name they see, and which of their changes wait for your click.
 - **Backup**: see [Back up and import](back-up-and-import.md).
 - **Privacy**: see below.
 
@@ -37,7 +40,7 @@ It needs [the helper](markdown-files-and-the-helper.md). Every browser you conne
 
 Your phone is not part of this yet: the bookmarks on your phone and the ones in the library stay separate. With Bookmarks off, your phone no longer gets this computer's bookmarks through Google.
 
-Open **Settings › Library**. If the helper already has a library on this computer, choose **Join your library** to review setup, or **Stay independent** to keep this profile separate. Nothing is shared. To see the invitation again, choose **Change choice** in the same place.
+Once the helper is connected, **Needs attention** shows **Library setup** until you choose; its **Open Settings** button brings you here. You can also open **Settings › Library** yourself. If the helper already has a library on this computer, choose **Join your library** to review setup; if not, choose **Set up**. With or without a library on this computer, you can instead choose **Stay independent** to keep this profile separate. Nothing is shared. The line goes when you join or stay independent. To see the offer again, choose **Change choice** in the same place.
 
 **Keys**: Tab to a button and press Enter. Before joining, press Esc or choose **Cancel** to discard your preview, even while it refreshes. The next preview starts over with current counts.
 
@@ -59,17 +62,17 @@ For the recommended setup, press **Confirm this setup**. For **Other or unknown 
 
 The helper runs on Linux and Macs with Apple silicon. Share the entire folder, including the hidden `.manicule` folder, and keep it available locally on both computers. If you already have a library, wait for the files to arrive and choose **Check again**. Don’t create a new library in a folder that’s still downloading. While the folder is editable in setup, use **Choose folder…** in the Library folder row or **Choose another folder** in the preview. Both open the same folder picker and discard the preview, even if you cancel. Once the helper holds a library, you can’t change its folder here. Every browser on this computer shares it.
 
-**Check another computer** after both browsers join. No bookmark or note is needed. Anyone with access to the folder can see the test files in `.manicule/checks`, including profile IDs, times and random codes. The check expires 24 hours after the invitation.
+To test the connection between two computers, use **Check another computer** after both browsers join. No bookmark or note is needed. Anyone with access to the folder can see the test files in `.manicule/checks`, including profile IDs, times and random codes. The check expires 24 hours after the invitation.
 
-1. On the other computer, open **Settings › Library › Check another computer** and choose **Ready to check**. Note this profile’s delivery ID.
-2. Here, open **Check another computer**. Select that delivery ID, comparing the full ID if needed, then choose **Start check**. Use Tab and Enter or click the buttons.
+1. On the other computer, open **Settings › Library › Another computer**, choose **Check another computer**, then **Ready to check**. Note this profile’s delivery ID.
+2. Here, open **Another computer** and choose **Check another computer**. Select that delivery ID, comparing the full ID if needed, then choose **Start check**. Use Tab and Enter or click the buttons.
 3. Choose **Check again** on each computer to look for progress. The invited browser replies automatically. Each shows **Last round trip** with the other profile and the time it saw the return. This tests that exchange only, not a particular edit, future delivery or the sync app’s reliability.
 
 If you’re waiting, check both computers’ folder settings and local files. Two profiles using the same helper can’t test each other. Keep all conflict copies if a file can’t be read. **Start over** ends this attempt; use a fresh invitation after expiry. `Esc` or **Cancel** closes the controls without stopping the exchange.
 
-After an upgrade, eligible items share automatically, including items in Trash. Imported or restored stacks and remembered pages stay here. In **Library**, choose **Review imported items** to share them or **Keep on this browser** to leave them out of future reviews. To reconsider a choice you made at Join, use **Review excluded items** instead. Each list includes stacks that depend on the pages shown. Check the list, then choose **Share all** to share everything listed or press Esc to leave it for later. If the list changes or cannot open, check the message and review it again.
+After an upgrade, eligible items share automatically, including items in Trash. Imported or restored stacks and remembered pages stay here. In **Library**, open **Items kept here** and choose **Review imported items** to share them or **Keep on this browser** to leave them out of future reviews. To reconsider a choice you made at Join, use **Review excluded items** instead. Each list includes stacks that depend on the pages shown. Check the list, then choose **Share all** to share everything listed or press Esc to leave it for later. If the list changes or cannot open, check the message and review it again.
 
-If the mirror stops, **Library** says why and what to do. When another tool keeps changing the same bookmarks back and forth, Manicule stops mirroring them; stop that tool, then click **Resume the mirror**, and Manicule reads the library folder again and takes in what arrived meanwhile.
+If the mirror stops, **Library** says why and what to do. When two browsers keep undoing each other's changes, or a tool keeps changing the same bookmarks back and forth, Manicule stops mirroring those bookmarks; stop the tool, then click **Resume the mirror**, and Manicule reads the library folder again and takes in what arrived meanwhile.
 
 If you see **Library marker conflict**, pause folder sync and stop editing on both computers. Manicule won’t repair files for you.
 
@@ -80,7 +83,7 @@ If you see **Library marker conflict**, pause folder sync and stop editing on bo
 
 You can reopen **Review recovery** after sync resumes. **Active work** shows what this browser is still doing. Compare changes set aside at each Join with the selected library, including moves, deletions and theme choices. Opening the review won’t send those changes. Use **Sync conflicts** for changes still waiting for your answer. Press Esc to close the review.
 
-A new library takes its first theme from the browser that creates it. For an older library without a shared theme, choose **Share this browser’s theme** in **Library** or **Needs attention** on just one browser. Both show how many remembered pages and stacks are waiting. The theme choice travels with its imported palette, if any. Light and dark mode and colours from each computer stay local. If you haven’t already confirmed that change in the join preview and an arriving library theme would replace a choice here, **Theme** explains the pause; choose **Use the library theme** to accept it.
+A new library takes its first theme from the browser that creates it. For an older library without a shared theme, choose **Share this browser’s theme** in **Library** or **Needs attention** on just one browser. Both show how many remembered pages and stacks are waiting. The theme choice travels with its imported palette, if any. Light and dark mode and colours from each computer stay local. If you haven’t already confirmed that change in the join preview and an arriving library theme would replace a choice here, **Library** explains the pause; choose **Use the library theme** there to accept it.
 
 ## Privacy and search learning
 <!-- guide: commands usage.clear -->
@@ -89,6 +92,6 @@ Manicule keeps everything on your computer. It learns which bookmarks you open, 
 
 **Keys**: none; these are in Settings.
 
-**Mouse**: open Settings, **Privacy**. **Browser history** lets Manicule count every visit to a bookmarked page, not just the ones you open from Manicule. **Open tabs** lets the launcher list your tabs. Under **Search learning**, **Clear what search has learned** wipes learning here; other joined profiles still contribute to Best. Use **Forget learning from** to retire a named contribution from shared ranking. Match its ID against the ID shown in **More about this** on that profile.
+**Mouse**: open Settings, **Privacy**. **Browser history** lets Manicule count every visit to a bookmarked page, not just the ones you open from Manicule. **Open tabs** lets the launcher list your tabs. Under **Search learning**, **Clear what search has learned** wipes learning here; other joined profiles still contribute to Best. Point at that row or Tab to it to see **Forget learning from**, which retires a named contribution from shared ranking. Match its ID against the ID shown in **More about this** on that profile.
 
 **Example**: you share your computer and would rather Manicule forgot what you opened. Click **Clear what search has learned**; Best then starts without this profile’s old learning.

@@ -23,17 +23,17 @@ The helper runs on Linux and on Macs with Apple silicon.
 
 3. Settings turns to "Connected ✓" by itself. If it does not within 10 minutes, click **Check again**.
 
-**Example**: you want a backup every day. Set up the helper, then turn on scheduled backups under **Backup**.
+**Example**: you want a backup every day. Set up the helper; Manicule then saves one every day unless you change **Scheduled backup** under **Backup**.
 
 The helper updates itself when Manicule does. If an update fails, Settings shows **Update helper**.
 
-## The helper's folder
+## Details for a bug report
 
-By default the helper uses a Manicule folder in your Documents folder. You rarely need it, so it sits in the folded **For the nerds** part of Settings, **Helper**, with version details and the helper's command-line commands, each with **Copy** for bug reports.
+The folded **For the nerds** part of Settings, **Helper** shows version details, what Manicule did in the background in the last hour, and the helper's command-line commands.
 
 **Keys**: none.
 
-**Mouse**: in Settings, **Helper**, open **For the nerds** and click **Choose folder…** under **Manicule's folder**. Files already in the old folder stay where they are; you can delete them.
+**Mouse**: in Settings, **Helper**, open **For the nerds** and click **Copy all** beside **Details**.
 
 ## Where backups go
 
@@ -59,6 +59,6 @@ To remove the helper's program from your computer, run this in a terminal:
 manicule-helper uninstall
 ```
 
-It lists what it will remove and asks before removing anything. It keeps the files in the helper's folder.
+It lists what it will remove and asks before removing anything. It keeps your folder settings and the files in those folders.
 
 **Example**: you no longer want scheduled backups. Click **Turn off**, then run the line above.

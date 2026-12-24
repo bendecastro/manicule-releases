@@ -5,55 +5,52 @@ Back to the [guide](README.md).
 ## See and edit a bookmark's details
 <!-- guide: commands move.into item.edit item.note bookmark.update bookmark.editFields -->
 
-The details show one bookmark the same way whatever it is: its title, a short line of facts (who made it, when, how long), its address, one main button, what it is (the text, the video, the picture), your note and tags, and the copies Manicule kept. Its folder, type, due date, reading queue, reading time and when you added it are folded under **Details**. You can change them right there.
+The details show one bookmark the same way whatever it is: its title, a short line of facts (who made it, when, how long), its address, one button that opens or reads it, what it is (the summary, the video, the picture), your note and tags, and the copies Manicule kept. A filled heart before the facts marks a favorite. Its folder, stacks, type, due date, reading queue, reading time and when you added it are folded under **Details**. You can change the title, address, note, tags, favorite, folder, type and due date right there. Everything else you can do with a bookmark is in its row's menu (right-click the row), with its key beside it.
 
 **Keys**: `l` (or `→`) shows the details of the bookmark you are on. `e` starts editing at the title; `Tab` moves on to the address, note, tags, folder and type without saving. `F2` goes to the title, `t` to the tags, `n` to the note, and `m` opens Move to. `Esc` saves and leaves edit mode. `Enter` in the title, address or note also saves. `Ctrl+Z` takes back the last edit.
 
-**Mouse**: click a bookmark, then click any field in the details to change it; click **Details** to unfold the rest. A row's edit button, or **Edit in details…** in its menu, does the same.
+**Mouse**: click a bookmark, then click any field in the details to change it; click **Details** to unfold the rest. A row's edit button, or **Edit** in its menu, does the same.
 
 **Example**: press `n` on a bookmark and type "Ask Sam about this". Press `Esc` to save the note.
 
 ## Read, watch or view a bookmark
-<!-- guide: commands pageText.delete pageText.restore video.fillChannel item.deletePageText -->
+<!-- guide: commands pageText.delete pageText.restore video.fillChannel item.deletePageText wayback.open image.openSourcePage image.copy video.openAtSavedTime video.copyForYtDlp -->
 
 Manicule shows each bookmark as what it is, from what it kept when you saved it. The live website only opens when you ask.
 
-- **Article**: the page's text in a calm reading view (the reader), with the author and reading time. Your reading position is kept on this computer. Reaching the end marks it read.
-- **Video**: the thumbnail, length and chapters. **Play here** plays it inside Manicule; for YouTube this needs your permission once. **Copy for yt-dlp** copies a command that downloads the video. Once you have allowed Play here, Manicule fills in a missing channel from YouTube or Vimeo, once.
-- **Image**: the picture fitted to the column, with its size, source page and main colours.
+- **Article**: its summary, author and reading time. **Read** opens the page's text in a calm reading view that fills the tab (the reader). Your reading position is kept on this computer. Reaching the end marks it read.
+- **Video**: the thumbnail, length and chapters. The play button on the thumbnail plays it inside Manicule; for YouTube this needs your permission once. **Open at** the saved time, in the row's menu, opens the site where you stopped. **Copy for yt-dlp**, there too, copies a command that downloads the video. Once you have allowed playing here, Manicule fills in a missing channel from YouTube or Vimeo, once.
+- **Image**: the picture fitted to the column, with its size, source page and main colours. Click a colour to copy it. **Copy image** and **Open source page** are in the row's menu.
 - **Link**: the page's summary, with its picture beside it when there is one.
 
-When the page is gone, a notice above the main button says so and links to the Wayback Machine.
+When the page is gone, a notice above the button says so; in the reader the notice is above the text. **Open saved copy** in the row's menu and in the launcher goes straight to the kept text of a gone article, when it is on this machine. **Look on the Wayback Machine** in the row's menu and in the launcher opens archived copies of it, for a page that timed out too. If you change a bookmark's address, the text it already kept stays, and the reader says which address it is from; to keep the present page's text instead, open that page and save it again with **Page text** on.
 
-**Keys**: `l` on a bookmark shows its panel. In the reader, `j` and `k` move by paragraph, `Enter` opens the original page, and `Esc` steps back.
+**Keys**: `l` on a bookmark shows its details, and `l` again opens an article in the reader. There, `j` and `k` move by paragraph, `Enter` opens the original page, and `Esc` steps back to the details.
 
-**Mouse**: click a bookmark. For an article, **Read** and **Read again** open focus view at the beginning. **Resume at N%** takes you to your saved place, marked "You stopped here, N% in". To visit the live site, choose **Open** from the button's menu. **Delete page text** beside the Text copy under **Kept copies** removes the text Manicule kept, and can be undone; the bookmark stays.
+**Mouse**: click a bookmark. For an article, **Read** and **Read again** open the reader at the beginning. **Resume at N%** takes you to your saved place, marked "You stopped here, N% in". To visit the live site, right-click the row and choose **Open**. **Delete page text** in the same menu removes the text Manicule kept, and can be undone; the bookmark stays.
 
-In focus view, an article with saved text shows its title, source and reading time when available. To see the address, author, date and other fields, click **Details** or `Tab` to it and press `Enter`. Close **Details** the same way to return to your place. The edit keys also reveal the fields: for example, press `n` to add a note, then `Esc` to save and return to reading.
+The reader starts with the article's title, source and reading time when available. To see the address, author, date and other fields, click **Details** or `Tab` to it and press `Enter`. Close **Details** the same way to return to your place. The edit keys also reveal the fields: for example, press `n` to add a note, then `Esc` to save and return to reading.
 
 To change how articles look, click **Text** above the article, or `Tab` to it and press `Enter`. The panel stays open so you can compare changes. Click a choice, or use `Tab` and `Shift+Tab` to move between controls and `Space` to choose. `Esc` closes the panel and returns to **Text**. Your choices apply immediately and carry over to other articles.
 
 - **Font**: choose **Theme font**, **Serif** or **Mono**.
 - **Size**: use **−** and **+** to move between four sizes. The number between them shows the current size in pixels.
-- **Line spacing**: choose **Compact**, **Normal** or **Relaxed** without changing the text size.
 - **Line width**: choose **Narrow**, **Normal**, **Wide** or **Full**. Full uses all the space between the margins. In a narrow window several choices may look the same.
-- **Alignment**: **Left** is the default. **Justified** lines up both edges of a paragraph except on its last line.
-- **Page theme** (only in focus view): **App** follows Manicule’s current colours. **Paper**, **Light** and **Dark** change the reading page without changing the rest of Manicule. To follow the app again without resetting the font or spacing, choose **App**.
 
-**Reset** in either Text panel restores all six reader defaults, including **App**. It leaves the app theme alone. Changing the text, resizing the window or switching to **Focus view** keeps your place without marking more of the article read.
+**Reset** restores all three. Changing the text or resizing the window keeps your place without marking more of the article read.
 
-**Example**: on a train with no signal, open a saved article with `l`. The text is there to read, because Manicule kept it when you saved it.
+**Example**: on a train with no signal, press `l` twice on a saved article. The text is there to read, because Manicule kept it when you saved it.
 
-Manicule keeps page text only when **Page text** is on in the save form. Choose the default in Settings, **Copies**.
+Manicule keeps page text only when **Page text** is on in the [filing panel](save-a-page.md). Choose the default in Settings, **Saving and keeping**.
 
 ## Focus on one bookmark
 <!-- guide: commands focusView.nextPrevious focusView.imageSize -->
 
 Focus view fills the tab with one bookmark's panel, for reading or looking at a picture without the sidebar and list.
 
-**Keys**: press `l` on a bookmark to open wide details, then `l` again for focus view. On a video, image or link, `]` and `[` go to the next and previous bookmark. On an image, `Space` switches between actual size and fitted; at actual size, `h` `j` `k` `l` and the arrows move around the picture. `h` or `Esc` steps back out.
+**Keys**: press `l` on a bookmark to open its details, then `l` again for focus view. On a video, image or link, `]` and `[` go to the next and previous bookmark. On an image, `Space` switches between actual size and fitted; at actual size, `h` `j` `k` `l` and the arrows move around the picture. `h` or `Esc` steps back out. The bookmark stays on the screen until you leave, even when it drops out of the list behind it, as a finished article does from Continue reading.
 
-**Mouse**: click **Focus view** above wide details. On a video, image or link, use the **Previous** and **Next** buttons above the view. Click an image, or its **Actual size** / **Fit** button, to zoom.
+**Mouse**: click **Focus view** above the title in the details. On a video, image or link, use the **Previous** and **Next** buttons above the view. Click an image, or its **Actual size** / **Fit** button, to zoom.
 
 **Example**: go to the Images smart collection, press `l` twice on the first picture, and press `]` to look through them one by one.
 
@@ -62,9 +59,9 @@ Focus view fills the tab with one bookmark's panel, for reading or looking at a 
 
 Save as stores a copy of a bookmark as a file on your computer: an article's text, an image's original picture, or the page's screenshot. A video has **Copy for yt-dlp** instead.
 
-**Keys**: `Ctrl+S` (`Cmd+S` on a Mac) on a bookmark row opens the browser's Save as window.
+**Keys**: `Ctrl+S` (`Cmd+S` on a Mac) on a bookmark or a remembered page opens the browser's Save as window.
 
-**Mouse**: right-click a row and choose **Save as…**, or click **Save as…** in the details.
+**Mouse**: right-click a row and choose **Save as…**.
 
 **Example**: you want to keep a diagram. Press `Ctrl+S` on the image bookmark and save the picture to your Downloads folder.
 
