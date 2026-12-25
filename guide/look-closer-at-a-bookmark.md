@@ -23,11 +23,11 @@ Manicule shows each bookmark as what it is, from what it kept when you saved it.
 - **Image**: the picture fitted to the column, with its size, source page and main colours. Click a colour to copy it. **Copy image** and **Open source page** are in the row's menu.
 - **Link**: the page's summary, with its picture beside it when there is one.
 
-When the page is gone, a notice above the button says so; in the reader the notice is above the text. **Open saved copy** in the row's menu and in the launcher goes straight to the kept text of a gone article, when it is on this machine. **Look on the Wayback Machine** in the row's menu and in the launcher opens archived copies of it, for a page that timed out too. If you change a bookmark's address, the text it already kept stays, and the reader says which address it is from; to keep the present page's text instead, open that page and save it again with **Page text** on.
+When the page is gone, a notice above the button says so; in the reader the notice is above the text. **Open saved copy** in the row's menu and in the launcher goes straight to what Manicule kept of the gone page, when it is on this machine: the [full copy](#keep-a-whole-page), or else the text of an article. **Look on the Wayback Machine** in the row's menu and in the launcher opens archived copies of it, for a page that timed out too. If you change a bookmark's address, the text it already kept stays, and the reader says which address it is from; to keep the present page's text instead, open that page and save it again with **Page text** on.
 
 **Keys**: `l` on a bookmark shows its details, and `l` again opens an article in the reader. There, `j` and `k` move by paragraph, `Enter` opens the original page, and `Esc` steps back to the details.
 
-**Mouse**: click a bookmark. For an article, **Read** and **Read again** open the reader at the beginning. **Resume at N%** takes you to your saved place, marked "You stopped here, N% in". To visit the live site, right-click the row and choose **Open**. **Delete page text** in the same menu removes the text Manicule kept, and can be undone; the bookmark stays.
+**Mouse**: click a bookmark. For an article, **Read** and **Read again** open the reader at the beginning. **Resume at N%** takes you to your saved place, marked "You stopped here, N% in". To visit the live site, right-click the row and choose **Open**. **Delete page text** in the same menu removes the text Manicule kept, and can be undone; the bookmark stays. Searches stop finding the page by those words at once. This browser keeps the deleted text for Undo, for up to 30 days.
 
 The reader starts with the article's title, source and reading time when available. To see the address, author, date and other fields, click **Details** or `Tab` to it and press `Enter`. Close **Details** the same way to return to your place. The edit keys also reveal the fields: for example, press `n` to add a note, then `Esc` to save and return to reading.
 
@@ -46,13 +46,42 @@ Manicule keeps page text only when **Page text** is on in the [filing panel](sav
 ## Focus on one bookmark
 <!-- guide: commands focusView.nextPrevious focusView.imageSize -->
 
-Focus view fills the tab with one bookmark's panel, for reading or looking at a picture without the sidebar and list.
+Focus view fills the tab with one bookmark's panel, for reading or looking at a picture without the places panel and list.
 
 **Keys**: press `l` on a bookmark to open its details, then `l` again for focus view. On a video, image or link, `]` and `[` go to the next and previous bookmark. On an image, `Space` switches between actual size and fitted; at actual size, `h` `j` `k` `l` and the arrows move around the picture. `h` or `Esc` steps back out. The bookmark stays on the screen until you leave, even when it drops out of the list behind it, as a finished article does from Continue reading.
 
 **Mouse**: click **Focus view** above the title in the details. On a video, image or link, use the **Previous** and **Next** buttons above the view. Click an image, or its **Actual size** / **Fit** button, to zoom.
 
 **Example**: go to the Images smart collection, press `l` twice on the first picture, and press `]` to look through them one by one.
+
+## Keep a whole page
+<!-- guide: commands fullCopy.keep fullCopy.open fullCopy.name -->
+
+A full copy is the whole page as you see it, with its layout and pictures, in one file of at most 30 MB. You can open it again when the website has changed or is gone.
+
+Open the page in a tab first and scroll to its end, so that all its pictures load.
+
+**Keys**: none of its own. Type `:` and then `full copy` on a bookmark or a remembered page, and choose **Keep full copy** or **Open full copy**. On a page found gone, type `saved copy` and choose **Open saved copy**.
+
+**Mouse**: go to its row in Manicule, right-click it and choose **Keep full copy**. **Open full copy**, in the same menu, shows the copy in a new tab without asking the website for anything. Once a link check has found the page gone, **Open saved copy** takes its place, there and in the launcher.
+
+The first time, a bar gives the reason and **Allow** opens the browser's question, which calls this access to all websites. The same permission lets the launcher list your open tabs. You can take both back in Settings, **Privacy**, with **Read open pages** and **Open tabs**.
+
+**Example**: a recipe you love is on a small website. Open it, scroll to the end, and choose **Keep full copy** on its row. Search for `has:copy` to find every page you kept this way.
+
+What a full copy cannot do:
+
+- Videos and sound are left out, and buttons and menus on the page may do nothing.
+- A PDF, a picture or another file opened in a tab cannot be kept this way; use **Save as…** below for a picture.
+- If the page's address leads to another one, save the page under that one first. Manicule looks for a tab at the bookmark's own address, in an ordinary window of this browser profile.
+
+No backup and no export holds full copies. In a library, each copy is a file in the library folder and travels to your other browsers; a large one can take a few minutes. Without a library it is in this browser only, and is lost when you remove Manicule or the browser profile. The details show a full copy with its date and size under **Kept copies**, or say that it is not on this machine.
+
+A copy you replaced, or whose **Keep full copy** you undid, stays, so that Undo and Redo can bring it back. It goes when you delete the page for good.
+
+If you repair a **Library marker conflict** by joining the other library, **Delete for good** no longer passes between this browser and the others for remembered pages they shared before. The page stays on the other side, and full copies of it can stay in your browsers and in the library folder.
+
+If Manicule stops answering after you open a full copy, close that tab and wait, or restart the browser; nothing is lost.
 
 ## Save a copy to your computer
 <!-- guide: commands item.saveAs -->

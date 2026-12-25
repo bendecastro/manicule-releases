@@ -11,7 +11,7 @@ Manicule only remembers a page when you ask. It never collects pages by itself.
 
 **Keys**: in the toolbar popup, `Alt+B` remembers the page. You can also set your own browser-wide shortcut for **Remember this page** (see [Keys](keys.md#global-shortcuts)); it remembers the page at once, shows a ✓ on Manicule's icon, and pressing it again within a few seconds takes it back.
 
-**Mouse**: click Manicule's icon in the toolbar, then **Remember**. The card then says how long the page is kept, with **Undo**, and the popup closes by itself after five seconds. If you already opened **Save to…**, **Remember** is beside **Save**.
+**Mouse**: click Manicule's icon in the toolbar, then **Remember**. The card then says how long the page is kept, with **Undo**, and the popup closes by itself after five seconds. If you already opened **Save to…**, **Remember** is beside **Save**. Closing the popup or pressing `Esc` after **Remember** does not cancel it. Use **Undo** or `Ctrl+Z` to take it back.
 
 **Example**: you compare three kettles in three tabs. On each, click Manicule's icon, then **Remember**. A month later, search for `kettle` and all three come up, without three bookmarks cluttering your folders.
 

@@ -20,11 +20,13 @@ The filing panel has these parts:
 - **Read later**: adds the page to your reading queue.
 - **Save with…**: click it for Snooze and Page text (keeps the page's readable text so you can read and search it later).
 
-After you save, the top card says where the bookmark went, with **Undo**, and the popup closes by itself after two seconds. It stays open while you point at **Undo**.
+Closing the popup after you press **Save** does not cancel the save. The top card says where the bookmark went, with **Undo**, and the popup closes by itself after two seconds. It stays open while you point at **Undo**.
 
 Manicule works out the type when you save: Article, Video, Image or Link. An Article is one piece meant to be read, such as a news story or tutorial. A long list of search results is still a Link. When in doubt, Manicule chooses Link. To correct it, change the type in the bookmark's [details](look-closer-at-a-bookmark.md); the **Articles** collection follows your choice.
 
 If you open the panel on a page you already saved, it shows the bookmark's folder, tags and note, and saving updates them. Undo then puts back what was there before. Manicule checks the type each time you save, but never changes a type you chose yourself. If Manicule cannot read a page, it keeps the type the page already has, or saves it with none so that Fill in can find it later.
+
+If someone bookmarks the page in another window while you are filling in the panel, your changes go on a separate bookmark. If you have not changed anything, Manicule shows the new bookmark and asks you to press **Save** again to edit it. You may also see this after a failed save if Manicule could not check whether it made a bookmark.
 
 If the bookmark was saved but part of it could not be kept (for example its page text), the card says what was not kept and the popup stays open.
 

@@ -28,6 +28,8 @@ Almost every change in Manicule can be taken back: a delete, a move, a tag, a sn
 
 **Mouse**: click **Undo** in the bar at the bottom.
 
+If you renamed a bookmark or folder after saving, importing, pasting, restoring or creating it, and undoing that change would remove it, the whole Undo is refused and names it by its title now. Put the original title back to undo the change from **Activity**. A title you emptied does not stop the Undo.
+
 **Example**: you moved twenty bookmarks into the wrong folder. Press `u`; all twenty go back where they were. Press `U` and they move again.
 
 ## See every change in Activity
@@ -48,7 +50,7 @@ For automatic changes, settings and changes no longer in Activity, open **Settin
 
 If you wiped a browser profile, Manicule can’t tell whether it’s gone or just quiet. In **Settings › Library › Other profiles**, check the delivery ID and when it was last seen. Choose **Forget this profile**, then **Forget** (`Enter` to confirm, `Esc` to cancel). This stops waiting for that ID in this browser profile only. It doesn’t delete anything or disconnect another browser. Repeat in each profile that still lists the old ID. If the profile sends new evidence it can appear again, but its old confirmations stay historical.
 
-When an agent asks for a large or destructive change, it waits at the top of Activity as a plan. **Discard** cancels it, so the agent cannot apply it. A plan that needs your click (by default, changes that cannot be undone, such as emptying the trash; Settings, Agents, **Require a click in Manicule** picks which) also has **Apply**: it runs only when you click it. The number beside Activity in the places panel counts the plans waiting.
+When an agent asks for a large or destructive change, it waits at the top of Activity as a plan. **Discard** cancels it, so the agent cannot apply it. A plan that needs your click (by default, replacing your whole library from a file or clearing search learning; Settings, Agents, **Require a click in Manicule** picks which) also has **Apply**: it runs only when you click it. The number beside Activity in the places panel counts the plans waiting.
 
 **Keys**: `g` then `u` goes to Activity. There, `j` and `k` move between the buttons and `Enter` presses one.
 
@@ -68,7 +70,7 @@ To change the order, press `s`, or click **⋯** beside the heading, and choose 
 ## Find broken links
 <!-- guide: commands goTo.broken linkCheck.start linkCheck.cancel linkCheck.recheck linkCheck.recheckProgress linkCheck.cancelRecheck item.recheck item.useFinalAddress savedCopy.open; places Broken links -->
 
-**Broken links** checks whether your bookmarked pages still work, and lists the ones that are broken, unreachable or too slow to answer. **Page gone** lists broken or unreachable pages. **Could not check** lists pages that took too long to answer; they may still work. **Redirected** lists pages that moved. Each row shows the last result and, for a page that is gone, which copy Manicule keeps: **no copy**, **image copy only**, **text copy only**, or **text copy elsewhere** when the text is not on this machine. In your other bookmark lists such a bookmark says **Page gone** (**Video gone** for a video); point at those words to read the result and the copy (New Tab does not say whether the text is on this machine). In Broken links the row you are on, or point at, adds when it was checked and, for a moved page, the address it leads to. The check also finds a picture for bookmarks that have none.
+**Broken links** checks whether your bookmarked pages still work, and lists the ones that are broken, unreachable or too slow to answer. **Page gone** lists broken or unreachable pages. **Could not check** lists pages that took too long to answer; they may still work. **Redirected** lists pages that moved. Each row shows the last result and, for a page that is gone, which copy Manicule keeps: **no copy**, **image copy only**, **text copy only**, or **text copy elsewhere** when the text is not on this machine. With a [full copy](look-closer-at-a-bookmark.md#keep-a-whole-page) on this machine the row says nothing more after the result; with one on another machine it says **full copy elsewhere**. In your other bookmark lists such a bookmark says **Page gone** (**Video gone** for a video); point at those words to read the result and the copy (New Tab does not say whether the copy is on this machine). In Broken links the row you are on, or point at, adds when it was checked and, for a moved page, the address it leads to. The check also finds a picture for bookmarks that have none.
 
 To order each group by **Check date** (newest first), **Site** or **Folder**, press `s`, or click **⋯** beside the heading, and choose one.
 
@@ -78,7 +80,7 @@ To check a page again, point at its row and click **Recheck**, or choose it in t
 
 **Use final address**, on the row of a moved page, changes the bookmark to the address it leads to.
 
-**Open saved copy**, on the row of a gone article, opens the text Manicule kept of it. The button is there only when the text is on this machine. In your other lists the same command is in the row’s menu and in the launcher. `Enter` still opens the address, in case the page is back.
+**Open saved copy**, on the row of a gone page, opens its full copy, or else the text Manicule kept of an article. The button is there only when that copy is on this machine. In your other lists the same command is in the row’s menu and in the launcher. `Enter` still opens the address, in case the page is back.
 
 **Keys**: open Broken links from the launcher (`:` then `broken`). Select the broken bookmarks with the usual keys and delete or move them.
 

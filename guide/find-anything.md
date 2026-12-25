@@ -5,7 +5,7 @@ Back to the [guide](README.md).
 ## Search your bookmarks
 <!-- guide: commands goTo.search usage.open usage.read -->
 
-The search box looks through every bookmark's title, address, tags and note, in every folder. Going to another place clears the search. When nothing matches a search of plain words, a **Search the web** button opens the launcher with your words, ready to send to a website. Each result shows its folder, and the first line of its note when you are on it, so two pages with the same title can be told apart.
+The search box looks through every bookmark's title, address, tags and note, in every folder, and through the page text Manicule keeps (see **Words inside a page** below). Going to another place clears the search. When nothing matches a search of plain words, a **Search the web** button opens the launcher with your words, ready to send to a website. Each result shows its folder, or the part of the text with your word, and the first line of its note when you are on it, so two pages with the same title can be told apart.
 
 ![A search for bookmarks tagged cooking that mention bread](images/search.png)
 
@@ -40,18 +40,28 @@ Use these words to narrow a search. Filters such as `#tag` become chips when you
 | `is:broken`, `is:duplicate` | broken links; pages saved more than once |
 | `has:note`, `has:tag`, `has:cover`, `notag:true` | with a note, with a tag, with a picture, with no tags |
 | `has:text`, `has:description` | with page text kept, with a description; `-has:text` and `-has:description` find pages still missing them |
+| `has:copy` | with a [full copy](look-closer-at-a-bookmark.md#keep-a-whole-page) kept, on this machine or not |
 | `created:2024-05`, `created:<30d` | added in May 2024; added in the last 30 days |
 | `updated:`, `opened:`, `read:` | changed, last opened, or read on a date, written like `created:` |
 | `match:OR` | any of the words instead of all of them |
 
 `opened:` needs access to your browser history (Settings, Privacy).
 
+**Words inside a page**: when Manicule keeps a page's [text](look-closer-at-a-bookmark.md), the search also finds the page by a word in that text, from three letters on. With the **Best** sort, these pages come after all others. Each shows the part of the text with your word in place of its folder. A few things to know:
+
+- `-word` looks at the title, address, tags and note only. A page that mentions the word somewhere in its text stays in the results.
+- Smart collections do not look inside pages. If you save a search as one, it can hold fewer pages than the search did.
+- For remembered pages, add `is:remembered`, or use the launcher, which finds both.
+- Spell words as the page does: `cafe` does not find "café", and a typing error finds nothing.
+
 ## Use the launcher
-<!-- guide: commands palette.open; places Commands, Open tabs, History, Search with… -->
+<!-- guide: commands palette.open; places Commands, Pages, Search with… -->
 
 The launcher is one box that finds bookmarks, open tabs and pages from your history, sends a search to a website, and runs any of Manicule's actions by name. Use it when you do not remember a key.
 
-**Keys**: `:` opens it in the full app and the side panel. Type a few words; the rows are grouped into **Commands**, **Bookmarks**, **Remembered**, **Open tabs**, **History**, **Address** and **Web**. `↑` and `↓` move, `Tab` jumps to the next group, `Enter` runs the row, `Esc` closes. "Search bookmarks for …", at the top everywhere but New Tab, moves what you typed into the main search.
+**Keys**: `:` opens it in the full app and the side panel. Type a few words; the rows are grouped into **Commands**, **Pages**, **Address** and **Web** ([New Tab](#start-from-new-tab) has its own order). `↑` and `↓` move, `Tab` jumps to the next group, `Enter` runs the row, `Esc` closes. "Search bookmarks for …", at the top everywhere but New Tab, moves what you typed into the main search.
+
+**Pages** holds your bookmarks, open tabs, remembered pages and history in one list, with the best match first. A page you chose before for the same words comes first, and each page is listed once. Last come up to five pages that have your words only in their kept text. If a page is already open, its row says **Switch to tab** and `Enter` takes you to that tab. To open another copy, press `Shift+Enter`, or `Ctrl+Enter` (`Cmd+Enter` on Mac) to open it in the background.
 
 Website chips wrap to leave room to type. On New Tab, **Open Manicule** is the link in the top corner, above the box.
 
@@ -61,7 +71,7 @@ In the full app, `Shift+Tab` jumps back one group, and `Alt+G` (`Control+Option+
 
 **Example**: you want to sort a folder by name for good but do not know a key for it. Press `:`, type `sort folder`, and press `Enter` on **Sort folder by name**.
 
-Open tabs need the browser's permission to read your tabs, and History needs access to your history. Turn on each one in Settings, **Privacy**.
+Open tabs and history are listed only if you allow it. Turn on each one in Settings, **Privacy**.
 
 ## Go to an address
 <!-- guide: places Address -->
@@ -82,7 +92,7 @@ Type an address in the launcher or in New Tab's box, as you would in the browser
 
 Text with a space in it is always a search.
 
-**One word**, such as `printer`, could be a device on your own network. `Enter` does what it does for any other word, and **Go to http://printer/** is further down the list. Type `http://printer` to make it the first row.
+**One word**, such as `printer`, could be a device on your own network. `Enter` does what it does for any other word, and **Go to http://printer/** is also in the list. Type `http://printer` to make it the first row.
 
 If you leave out `https://`, Manicule adds it. It adds `http://` instead for `localhost`, for number addresses such as `192.168.1.1`, for names ending in `.local`, and for addresses with a port such as `nas:8080`. Type `http://` or `https://` yourself to choose.
 
@@ -121,11 +131,13 @@ A smart collection is a saved search with a name. It sits in the places panel un
 **Example**: you often look for short articles. Search `type:article length:<10m`, press `Ctrl+S`, and name it `Short reads`. It is now under Smart collections in the places panel, and new short articles show up in it on their own.
 
 ## Start from New Tab
-<!-- guide: places Frequently used, Bookmarks -->
+<!-- guide: places Frequently used -->
 
-Manicule is your New Tab page. A new tab shows what needs your attention, the reminders that are due and the pages in Up next, each only when there is something to show. Below them is **Frequently used**, the nine bookmarks you open most. Its box is the launcher: typing finds bookmarks, remembered pages, open tabs, history and commands, and a trigger such as `yt` searches that site. `Enter` goes to the address you typed, if it is one ([Go to an address](#go-to-an-address)). Otherwise it opens the top bookmark, or searches the web when nothing matches.
+Manicule is your New Tab page. A new tab shows what needs your attention, the reminders that are due and the pages in Up next, each only when there is something to show. Below them is **Frequently used**, the nine bookmarks you open most. Its box is the launcher: typing finds bookmarks, remembered pages, open tabs, history and commands, and a trigger such as `yt` searches that site. `Enter` goes to the address you typed, if it is one ([Go to an address](#go-to-an-address)). Otherwise it opens the first row: a page you chose before for the same words, or one you use often whose title or site has the words you typed. If there is no such page, the first row is **Search the web for …**.
 
-**Keys**: with the box empty, `1` to `9` open the frequently used bookmark in that slot. Start typing to search. A number that has no bookmark is typed; to search for one that has, press `/` or `Space` first. Arrow keys move between rows and `Enter` opens one. `Esc` clears the box.
+Your other matching pages are listed below the web search, and up to three commands below them. Choose a page there once with `↓` and `Enter`, and the next time you type the same words it comes first. `Alt+Enter` (`Option+Enter` on Mac) always searches the web.
+
+**Keys**: with the box empty, `1` to `9` open the frequently used bookmark in that slot. Start typing to search. A number that has no bookmark is typed; to search for one that has, press `/` or `Space` first. Arrow keys move between rows and `Enter` opens one. `Esc` clears the box, and from a row goes back to it.
 
 **Mouse**: click any row. Type in the box to search.
 

@@ -41,7 +41,7 @@ Scheduled backups stay on this computer, outside your library, in Manicule's own
 
 **Keys**: none.
 
-**Mouse**: in Settings, **Backup**, click **Choose folder…** next to **Backup folder** to keep them somewhere else. Backups already written stay where they are.
+**Mouse**: in Settings, **Backup**, click **Choose folder…** next to **Backup folder** to keep them somewhere else. The backup folder cannot be inside your library folder. Backups already written stay where they are.
 
 ## Let an AI agent use your bookmarks
 

@@ -5,7 +5,7 @@ Back to the [guide](README.md).
 ## Back up your library
 <!-- guide: commands state.preview state.replace state.add state.sideFiles -->
 
-Your bookmarks themselves live in the browser. Between your computers, the library carries them (see [Share your library](settings.md#share-your-library-with-your-other-browsers)); a browser not connected to a library keeps its own. Manicule's extras (tags, notes, favorites, due dates, the reading queue, Trash, smart collections, kept page text and your settings) live in Manicule. A backup file holds all of these, so you can bring them back on this computer or move them to another.
+Your bookmarks themselves live in the browser. Between your computers, the library carries them (see [Share your library](settings.md#share-your-library-with-your-other-browsers)); a browser not connected to a library keeps its own. Manicule's extras (tags, notes, favorites, due dates, the reading queue, Trash, smart collections, kept page text and your settings) live in Manicule. A backup file holds all of these, so you can bring them back on this computer or move them to another. It holds no full copies.
 
 **Keys**: none; backups are in Settings.
 
@@ -18,9 +18,9 @@ Your bookmarks themselves live in the browser. Between your computers, the libra
   - **Replace everything**: this browser's Manicule data becomes the file's, and bookmarks you have deleted since come back too, even ones deleted for good. A browser connected to a library cannot do this. If there is data here, Manicule first offers to save a copy of it.
 - With the helper set up, **Scheduled backup** saves a backup file every day or every week on its own, and keeps the last 14 copies.
 
-**Example**: before reinstalling your computer, click **Export**. Afterwards, install Manicule, then **Import** the file and choose **Add to what is here**: bookmarks this browser lacks come back in Unsorted. If the browser uses Chrome's own bookmark sync, sign in first so those bookmarks come back in their folders; a browser connected to a library has that sync turned off.
+**Example**: before reinstalling your computer, click **Export**. Afterwards, install Manicule, then **Import** the file and choose **Add to what is here**: bookmarks this browser lacks come back in Unsorted. If the browser uses Chrome's own bookmark sync, sign in first so those bookmarks come back in their folders; a browser connected to a library has that sync turned off. Full copies are not in that file: they survive only in a library folder that is also on another computer or drive.
 
-A backup file holds the address, title and folder of each bookmark Manicule has data for (in a browser connected to a library, normally every bookmark); Import puts the ones this browser lacks into Unsorted. Bookmarks Manicule holds nothing about, your permissions and your shortcuts are not in it.
+A backup file holds the address, title and folder of each bookmark Manicule has data for (in a browser connected to a library, normally every bookmark); Import puts the ones this browser lacks into Unsorted. Bookmarks Manicule holds nothing about, your permissions and your shortcuts are not in it. Full copies are not in it either: without a library, those in this browser are lost when you remove Manicule or the browser profile (see [Keep a whole page](look-closer-at-a-bookmark.md#keep-a-whole-page)).
 
 ## Bring bookmarks from another app
 <!-- guide: commands import.preview import.apply import.undo -->

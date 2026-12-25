@@ -24,7 +24,7 @@ Manicule is not in the Chrome Web Store yet. You load it into the browser from a
 4. Click **Load unpacked** and choose that folder (the one containing `manifest.json`).
 5. Check: Manicule appears in the list with the ID `cihgdfpcmbllmmefmdimhppjapoioiaa`, and Alt+Shift+M (Option+Shift+M on a Mac) opens it.
 
-To update: download the zip again, replace the folder's contents with the new files, then click the reload button on Manicule's card on the extensions page.
+To update: download the zip again, replace the folder's contents with the new files, then restart the browser. To update without a restart, click the reload button on Manicule's card on the extensions page.
 
 ## 2. Install the helper (optional)
 
