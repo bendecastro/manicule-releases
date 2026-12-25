@@ -55,7 +55,7 @@ Focus view fills the tab with one bookmark's panel, for reading or looking at a 
 **Example**: go to the Images smart collection, press `l` twice on the first picture, and press `]` to look through them one by one.
 
 ## Keep a whole page
-<!-- guide: commands fullCopy.keep fullCopy.open fullCopy.name -->
+<!-- guide: commands fullCopy.keep fullCopy.open fullCopy.name fullCopy.remove fullCopy.delete -->
 
 A full copy is the whole page as you see it, with its layout and pictures, in one file of at most 30 MB. You can open it again when the website has changed or is gone.
 
@@ -77,7 +77,9 @@ What a full copy cannot do:
 
 No backup and no export holds full copies. In a library, each copy is a file in the library folder and travels to your other browsers; a large one can take a few minutes. Without a library it is in this browser only, and is lost when you remove Manicule or the browser profile. The details show a full copy with its date and size under **Kept copies**, or say that it is not on this machine.
 
-A copy you replaced, or whose **Keep full copy** you undid, stays, so that Undo and Redo can bring it back. It goes when you delete the page for good.
+To remove the full copy but keep the page, choose **Delete full copy…** in the row menu or the Launcher. This deletes earlier full copies too, on every computer. It cannot be undone. Wait for the library to catch up on every computer before keeping another copy or choosing **Bookmark this**. Otherwise an earlier copy can stay behind, or turning the page into a bookmark can delete a newer copy kept on another computer.
+
+A copy whose **Keep full copy** you undid stays for Redo. If the page then has no full copy, the undone one is deleted when you delete the page for good, or when you keep another full copy and delete that.
 
 If you repair a **Library marker conflict** by joining the other library, **Delete for good** no longer passes between this browser and the others for remembered pages they shared before. The page stays on the other side, and full copies of it can stay in your browsers and in the library folder.
 
