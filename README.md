@@ -10,6 +10,26 @@ Save pages, organize them with tags and notes, and find them again without leavi
 
 This page is for people installing Manicule in Chrome, Brave, Edge or another Chromium browser, and for the AI agents they ask to do it. The [user guide](guide/README.md) explains how to use it, job by job.
 
+## Put your bookmarks to work
+
+You save pages to use later, then forget they're there. Connect your AI assistant to Manicule and it can go through them for you. Ask it things like:
+
+- "My bookmarks are a mess. Sort them out."
+- "Plan me a week in Japan from the pages I've kept."
+- "What have I been meaning to do and never got around to?"
+
+It can use your bookmarks, tags and notes, and the pages you asked Manicule to remember without bookmarking.
+
+Or let it surprise you. The more you keep, the more it can find.
+
+![A chat in the Claude app. Asked to find something useful in someone's Manicule bookmarks, Claude suggests checking old crypto platforms for forgotten money and lists the steps it would take.](guide/images/ask-your-assistant.png)
+
+*Example conversation, taken from a real one.*
+
+Deletions and changes to more than 25 bookmarks start as a plan for you to approve, and you can undo most changes in Manicule.
+
+This works with AI apps on your computer that support MCP. You need the helper (section 2), and what the assistant reads may be sent to its AI service. **[Connect your assistant](guide/use-manicule-from-an-ai-agent.md)**
+
 ## Install with your AI
 
 Give your AI coding agent the link to this page, https://github.com/bendecastro/manicule-releases, and ask it to install Manicule and the helper for you. The steps below are written so it can follow them exactly. Three things need you: clicking in the browser, allowing the helper connection, and choosing how to set up a library if you want one.

@@ -25,13 +25,15 @@ Mark the bookmarks you care about most as favorites. **Favorites**, first under 
 **Example**: press `f` on your bank's login page. It now shows in Favorites.
 
 ## Tags
-<!-- guide: commands item.tag tag.rename tag.delete place.renameTag place.deleteTag sidecar.edit; places Tags -->
+<!-- guide: commands item.tag item.tagFromChat tag.rename tag.delete place.renameTag place.deleteTag sidecar.edit; places Tags -->
 
 Tags are labels you add to bookmarks. A bookmark can have many tags, and a tag can be on bookmarks in any folder. **Tags**, near the bottom of the places panel, opens to a list of every tag; click one to see its bookmarks.
 
 **Keys**: `t` opens the bookmark's tags field. With several selected, `t` opens a tag picker that adds or removes a tag on all of them.
 
 **Mouse**: click Tags in a bookmark's details. With several selected, click **Tags** in the bar above the list. To rename or delete a tag everywhere, open the tag and use the **⋯** menu beside the list's heading: **Rename tag** or **Delete tag**.
+
+**Tags from an AI chat…**: select up to 50 bookmarks and choose this command in **More** or the Launcher. **Copy for the chat** copies their titles, addresses and tags, plus your most used tags. Nothing is sent until you paste that text into a chat; the company behind the chat then has it, so use one you trust. Paste the chat’s reply back into the dialog. Untick any bookmarks you want to leave alone and choose **Add tags**. This only adds tags. One **Undo** in Activity takes them all back. You do not need the helper.
 
 **Example**: select five bookmarks about Italy, press `t`, type `italy`, and press `Enter`. All five now have the tag.
 
@@ -81,6 +83,6 @@ Select several bookmarks, then one key or button acts on all of them: favorite, 
 
 **Mouse**: point at a row and tick its box, or Shift-click to select a range. To select everything, click **⋯** beside the list's title and choose **Select all**. The bar above the list then offers what suits the place, such as **Favorite**, **Tags**, **Move to…** and **Delete** in a folder. **⋯** (More) has the rest, such as **Open all** and **Snooze…**. **Clear** clears the selection. **Invert selection** is in the launcher.
 
-**Example**: in Unsorted, select the six bookmarks about your new job with `Space`, press `m`, type `work`, and press `Enter`. All six move to Work, and `u` takes the whole move back in one step.
+**Example**: in Unsorted, select the six bookmarks about your new job with `Space`, press `m`, type `work`, and press `Enter`. Check the changes and press `Enter` again for **Apply**. All six move to Work, and `u` takes the whole move back in one step.
 
 Opening more than 20 bookmarks at once asks first.

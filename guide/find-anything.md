@@ -31,7 +31,7 @@ Use these words to narrow a search. Filters such as `#tag` become chips when you
 | `in:Work` | bookmarks in a folder called Work or its subfolders; `in:3` for folder number 3 |
 | `type:article`, `type:video`, `type:image`, `type:link` | bookmarks of this type |
 | `is:favorite` | favorites |
-| `is:due`, `is:snoozed`, `due:today` | due now, due on a later day, due today |
+| `is:due`, `is:overdue`, `is:snoozed`, `due:today` | due now, more than three days late, due on a later day, due today |
 | `is:later`, `is:upnext`, `is:dropped`, `is:read` | in the reading queue, in Up next, dropped from the queue, read |
 | `length:<10m` | pages you can read in under 10 minutes |
 | `is:reading` | unfinished articles in bookmarks and remembered pages, as in [Continue reading](read-it-later.md#pick-up-an-unfinished-article) |
