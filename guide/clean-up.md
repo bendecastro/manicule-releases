@@ -28,7 +28,7 @@ Almost every change in Manicule can be taken back: a delete, a move, a tag, a sn
 
 **Mouse**: click **Undo** in the bar at the bottom.
 
-If you renamed a bookmark or folder after saving, importing, pasting, restoring or creating it, and undoing that change would remove it, the whole Undo is refused and names it by its title now. Put the original title back to undo the change from **Activity**. A title you emptied does not stop the Undo.
+If you renamed a bookmark or folder or changed a bookmark’s address after saving, importing, pasting, restoring or creating it, Undo refuses to remove it. The whole Undo stops and names the current title, or the address if untitled. Put the original title or address back to undo the change from **Activity**. A title you emptied does not stop the Undo.
 
 **Example**: you moved twenty bookmarks into the wrong folder. Press `u`; all twenty go back where they were. Press `U` and they move again.
 
