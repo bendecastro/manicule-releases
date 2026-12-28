@@ -4,11 +4,11 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-313244?style=flat-square&labelColor=1e1e2e)](LICENSE)<br>
 <sub>Built with <a href="https://github.com/bendecastro/agent-concepts"><strong>Agent Concepts</strong></a> — pressure-tested skills for coding agents.</sub>
 
-**Manicule is a bookmark manager for people who prefer the keyboard.**
+**Manicule helps you find and use the pages you've saved, starting with the bookmarks already in your browser.**
 
-Save pages, organize them with tags and notes, and find them again without leaving your Chromium browser. Keep your bookmarks in one browser or share a library across computers.
+Search for a word you remember from the page, have it come back on the day you need it, or ask your AI assistant to go through your bookmarks for you. There's no account to create, and you can do everything from the keyboard.
 
-This page is for people installing Manicule in Chrome, Brave, Edge or another Chromium browser, and for the AI agents they ask to do it. The [user guide](guide/README.md) explains how to use it, job by job.
+See everything it can do in the **[user guide](guide/README.md)**.
 
 ## Put your bookmarks to work
 
@@ -36,7 +36,7 @@ Give your AI coding agent the link to this page, https://github.com/bendecastro/
 
 ## 1. Install the extension
 
-Manicule is not in the Chrome Web Store yet. You load it into the browser from a folder.
+Manicule works in Chrome, Brave, Edge and other Chromium browsers. It is not in the Chrome Web Store yet, so you load it into the browser from a folder.
 
 1. Download https://github.com/bendecastro/manicule-releases/releases/latest/download/manicule-extension.zip.
 2. Unzip it into a folder you keep, for example `Manicule-extension` in your home folder's Documents. The browser loads the extension from that folder, so do not delete it.

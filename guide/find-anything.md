@@ -5,13 +5,15 @@ Back to the [guide](README.md).
 ## Search your bookmarks
 <!-- guide: commands goTo.search usage.open usage.read -->
 
-The search box looks through every bookmark's title, address, tags and note, in every folder, and through the page text Manicule keeps (see **Words inside a page** below). Going to another place clears the search. When nothing matches a search of plain words, a **Search the web** button opens the launcher with your words, ready to send to a website. Each result shows its folder, or the part of the text with your word, and the first line of its note when you are on it, so two pages with the same title can be told apart.
+The search box looks through every bookmark's title, address, tags and note, in every folder, and through the page text Manicule keeps (see **Words inside a page** below). Going to another place clears the search. When nothing matches a search of plain words, a **Search the web** button opens the launcher with your words, ready to send to a website. Each result shows its folder, or a matching tag or the part of the note or page text with your word. Move to a result to see its folder and the first line of its note if they aren’t already shown and there’s room. Beside the tags, `+2` means two more tags didn’t fit. Point at the tags to see them all.
 
 ![A search for bookmarks tagged cooking that mention bread](images/search.png)
 
 Results come in the order Manicule calls **Best**: the closest matches first, then the ones you open most. Manicule learns from the bookmarks you open and the words you picked them with. All of this stays on your computer.
 
-**Keys**: `/` opens the search box above the list. `↓` moves into the results and `Enter` opens one. `Esc` clears the search, and `Esc` in the empty box closes it. On a result, `g` then `w` shows it in its own folder.
+In the full app and side panel, opening a result won’t move it up while you work through the list. Change the search, choose a sort or visit the place again to use what Manicule learned.
+
+**Keys**: `/` opens the search box above the list. `↓` moves into the results and `Enter` opens one. `Esc` closes suggestions first, then clears the search or restores the saved query in a smart collection. Press `Esc` again to close the box. On a result, `g` then `w` shows it in its own folder.
 
 **Mouse**: open **Places**, click **Search** and type. Type `#` for your tags, or the start of a word from the table below, and click a suggestion. To change a filter, click its chip.
 
@@ -47,11 +49,11 @@ Use these words to narrow a search. Filters such as `#tag` become chips when you
 
 `opened:` needs access to your browser history (Settings, Privacy).
 
-**Words inside a page**: when Manicule keeps a page's [text](look-closer-at-a-bookmark.md), the search also finds the page by a word in that text, from three letters on. With the **Best** sort, these pages come after all others. Each shows the part of the text with your word in place of its folder. A few things to know:
+**Words inside a page**: when Manicule keeps a page's [text](look-closer-at-a-bookmark.md), the search also finds the page by a word in that text, from three letters on. With the **Best** sort, these pages come after all others. Each shows the part of the text with your word in place of its folder. In a narrow list the words before it give way first. Point at the passage to see it all. A few things to know:
 
 - `-word` looks at the title, address, tags and note only. A page that mentions the word somewhere in its text stays in the results.
-- Smart collections do not look inside pages. If you save a search as one, it can hold fewer pages than the search did.
-- For remembered pages, add `is:remembered`, or use the launcher, which finds both.
+- While you edit a smart collection, your words also find text inside bookmarks and remembered pages. The saved collection does not look inside pages, so it can have fewer results.
+- In an ordinary search, for remembered pages add `is:remembered`, or use the launcher, which finds both.
 - Spell words as the page does: `cafe` does not find "café", and a typing error finds nothing.
 
 ## Use the launcher
@@ -61,7 +63,9 @@ The launcher is one box that finds bookmarks, open tabs and pages from your hist
 
 **Keys**: `:` opens it in the full app and the side panel. Type a few words; the rows are grouped into **Commands**, **Pages**, **Address** and **Web** ([New Tab](#start-from-new-tab) has its own order). `↑` and `↓` move, `Tab` jumps to the next group, `Enter` runs the row, `Esc` closes. "Search bookmarks for …", at the top everywhere but New Tab, moves what you typed into the main search.
 
-**Pages** holds your bookmarks, open tabs, remembered pages and history in one list, with the best match first. A page you chose before for the same words comes first, and each page is listed once. Last come up to five pages that have your words only in their kept text. If a page is already open, its row says **Switch to tab** and `Enter` takes you to that tab. To open another copy, press `Shift+Enter`, or `Ctrl+Enter` (`Cmd+Enter` on Mac) to open it in the background.
+**Pages** holds your bookmarks, open tabs, remembered pages and history in one list, with the best match first. A page you chose before for the same words comes first, and each page is listed once. Last come up to five pages that have your words only in their kept text. If a page is already open, its row says **Switch to tab** or **Remembered · Switch to tab**, and `Enter` takes you to that tab. To open another copy, press `Shift+Enter`, or `Ctrl+Enter` (`Cmd+Enter` on Mac) to open it in the background.
+
+On New Tab or in the toolbar popup, type a stack’s name and choose **Go to ‹name›** under **Commands**. On New Tab the web search comes first until you’ve chosen the stack for that text.
 
 Website chips wrap to leave room to type. On New Tab, **Open Manicule** is the link in the top corner, above the box.
 
@@ -107,13 +111,15 @@ The launcher can send what you type to a website's own search, such as YouTube, 
 
 **Keys**: in the launcher, type a trigger and a space, such as `yt ` for YouTube, or `!yt`. A chip shows the website; the rest of what you type goes to it. `Backspace` in an empty box removes the chip.
 
+Select all the words and type or paste over them to start fresh without the website chips. To keep the chips, delete the words first.
+
 Type `gp` then `Space` for Grokipedia, or `gpt` then `Space` for ChatGPT. You can also use `!gp` for Grokipedia and `!gpt` or `!chatgpt` for ChatGPT. For `!grok`, first open **Search providers** in Settings, type `grok` in the filter and turn on Grok.
 
 If another website or group already uses one of these new triggers, it keeps it while active. If you already search Grokipedia or Grok through a website you added or edited, the built-in version stays off while yours is on.
 
 **Your default search engine**: type `?` first in the launcher. A chip shows your default search engine, and the rest of what you type goes to it. `?` searches with your default search engine, the one your browser uses for its address bar. `Backspace` in an empty box removes the chip.
 
-To choose from a list instead, type your words, move to **Search with…** at the end of the results and press `Enter`. The websites you use most come first, each with its trigger beside it. `↑` and `↓` move, and `Enter` searches the website you are on. `Esc` goes back to your results. If a chip is already set, **Search with…** adds a second one instead; press `Enter` again to search both websites.
+To choose from a list instead, type your words, move to **Search with…** at the end of the results and press `Enter`. The box shows the words the website will get. The websites you use most come first, each with its trigger beside it. `↑` and `↓` move, and `Enter` searches the website you are on. `Esc` goes back to your results. If a chip is already set, **Search with…** adds a second one instead; press `Enter` again to search both websites.
 
 **Mouse**: type your words, click **Search with…** and click a website. To add, change or turn off websites, open Settings, **Search providers**. You can also make a group that searches several websites at once.
 
@@ -121,6 +127,8 @@ To choose from a list instead, type your words, move to **Search with…** at th
 
 ## Save a search as a smart collection
 <!-- guide: commands search.save smartCollection.save smartCollection.rename smartCollection.update smartCollection.sort smartCollection.reorder smartCollection.resetToDefault smartCollection.delete smartCollection.undo smartCollection.reset smartCollection.restore place.renameSmartCollection place.deleteSmartCollection smartCollection.move; places Smart collections -->
+
+`/` or **Places** › **Search** selects the whole query, filters included. Type to replace it, or press `End` to add words. Leaving the collection discards unsaved changes.
 
 A smart collection is a saved search with a name. It sits in the places panel under **Smart collections**, which opens with a click, and shows every bookmark that matches, including ones you save later. It is not a folder: a bookmark can be in many smart collections at once. Manicule starts you with a few, such as Recently added, Untagged, Videos and Quick reads. Look for the hourglass next to **Quick reads**: it shows pages in Read later that take less than ten minutes. The clock marks **Last opened** and browser history.
 

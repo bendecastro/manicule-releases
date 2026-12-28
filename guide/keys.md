@@ -18,7 +18,7 @@ Manicule is built to be used from the keyboard, and it shows you the keys where 
 
 Single-letter keys work only when you are not typing in a box.
 
-**Keys**: `?` shows every key, grouped by task. Type in its filter box to find a key by what it does. `Esc` closes it, and closes or cancels anything else that is open.
+**Keys**: `?` shows every key, grouped by task. In a narrow window, `Tab` through the groups or scroll the row sideways. Type in its filter box to find a key by what it does. `Esc` closes it, and closes or cancels anything else that is open.
 
 **Mouse**: open **Places**, click **Commands** and choose **Keyboard shortcuts**. In the list, click what a key does to open its part of this guide.
 

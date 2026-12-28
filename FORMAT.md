@@ -13,7 +13,7 @@ The library folder holds the master copy: one file per bookmark, keyed by a perm
 | Path | Holds |
 | --- | --- |
 | `.manicule/library.md` | The library marker: front matter with `manicule_library`, the compatibility floor (`1`–`5`). Floor 1 has no `cutover`; floors 2–5 carry the same `cutover` identity. Explicit creation in Settings starts at floor 2 with the creator’s reserved cutover. See [join and writer authority](../ARCHITECTURE.md#join-and-writer-authority) for upgrade rules. |
-| `<readable part>-<id>.md` | One bookmark. The readable part comes from the title when the file is first written and never changes. The name is only a label: the bookmark is the `id` in the front matter. |
+| `<readable part>-<id>.md` | One bookmark. The readable part comes from the title when Manicule first tries to write the file. A retry keeps that name even if the title has changed. The name is only a label: the bookmark is the `id` in the front matter. |
 | `.manicule/folders/<id>.md` | One folder. |
 | `.manicule/deletes/<id>.md` | A delete record: what stays of a bookmark or folder you emptied from the Trash. A terminal remembered-page purge also uses this path, at floor 4. |
 | `.manicule/settings/settings.md` | Floor 2: `settings`, with the reserved id `settings`. |
@@ -95,6 +95,8 @@ Page text and image copies sit beside the bookmark files, each written once and 
 
 Every hand edit is shown in **Sync conflicts**, never taken in: a file whose bytes do not match its `digest` is shown beside the library's values, where you keep the file's text or the library's. If you change only a discovery’s value and its stamp still matches the library’s, Manicule writes its own value back without asking. Until you choose, Manicule does not write over that file. To clear a field, keep its entry and `stamp` and set its value to `null`: an entry you delete counts as cleared only when the file shows that its writer had the value held in the library, and otherwise that value stays. If no field left in the file has a readable `stamp`, every entry you deleted counts as cleared, except its kind, place, position, reading position and discoveries, which stay. Manicule treats malformed or unclosed front matter as unreadable and leaves the file alone until it can be read. Incomplete intake cannot establish absence or move or release an existing checked path claim; an incomplete join snapshot is refused.
 
+If a field has the wrong type or holds a number too large to save, or you change a bookmark into a folder or vice versa, **Sync conflicts** names the field and leaves the choice open. Nothing from the edit is saved. Fix the file (for example, quote a numeric tag as `"2024"`) or keep the library’s version. If the file is in the wrong place for the version you chose, correct it or wait for the library’s version to arrive.
+
 ### Library file example
 
 ```markdown
@@ -160,7 +162,7 @@ Status: **built** = written today. **reserved (item)** = not written yet; the wo
 | `favorite` | `true` / `false` | Favorite or not. | built |
 | `excerpt` | string or `null` | A short description. | built |
 | `cover` | string or `null` | The cover image's address. | built |
-| `created` | time | When the record was first created. | built |
+| `created` | time | When the record was first created, or the bookmark’s original added date kept on import or deletion if earlier. | built |
 | `updated` | time | When a field you set last changed. | built |
 | `restoreKeys` | list of maps | Where a deleted bookmark was, so Restore puts it back. | built |
 | `linkCheck` | map | The last broken-link check: `status` (`ok`, `redirect`, `blocked`, `broken`, `unreachable`, `timeout` or `local`), `httpStatus` (a number or `null`) and `checkedAt` (time). `redirect` with no `httpStatus`: the checker did not follow the redirect; `blocked`: the site refused the checker (401, 403 or 429); `local`: an address on the local network, not checked. A check does not change `updated`. | built |
@@ -176,8 +178,8 @@ Status: **built** = written today. **reserved (item)** = not written yet; the wo
 | `dropped` | time | When the read-later mark lapsed unread (Dropped from queue); cleared when marked again. | built |
 | `read` | time | When the page was last marked read. | built |
 | `readingPosition` | `{ addressRevision: { time, counter, writer }, value: number }`; value 0 to 1 | Bookmark article progress at the exact stamped address revision. A newer revision wins before field stamps are compared. It neither revives Trash nor marks a page Read. A video's place is `facts.position`. | built (bookmarks from floor 3; remembered pages at floor 4) |
-| `due` | time | When it is due. Snooze sets a later `due`; Done removes it. There is no separate snooze field: `is:snoozed` is a `due` in the future. Snooze writes the start of the chosen day in local time, as a UTC time. | built |
-| `remembered` | boolean on a shared remembered-page record; time on bookmark records | Shared Remembered eligibility. Its stamp starts or restarts the shared clock after an owner action. | built |
+| `due` | time | When it is due. Set reminder writes `due`; Done removes it. There is no separate snooze field: `is:snoozed` is a `due` in the future. The value is the start of the chosen day in local time, as a UTC time. | built |
+| `remembered` | boolean on a shared remembered-page record; time or a boolean carried over on promotion on bookmark records | Shared Remembered eligibility. Its stamp starts or restarts the shared clock after an owner action. | built |
 | `lastUse` | `{ at: number, revision: Stamp }` | Shared remembered-page use in milliseconds. Only the exact address revision counts, and the latest eligible use wins. A closed local day contributes at most one automatic-use write per writer and permanent id. It cannot revive a deleted page. | built |
 | `rememberedOrigin` | `{ writer, epoch, revision: Stamp, preJoin: boolean }` | Origin record-store writer and join epoch of a checked Remembered source, bound to its address revision. The epoch contains no local path. | built |
 | `combinedInto`, `combinedAt`, `retiredFromTrash` | id, `[sourceRevision, survivorRevision]`, boolean | Non-terminal retirement on the source's own body, with its `deleted` mark. Its original content stays in that body, separate from the survivor. | built |
@@ -187,7 +189,7 @@ Status: **built** = written today. **reserved (item)** = not written yet; the wo
 | `promotionSeen` | source field stamps on a retired remembered page | Keeps the promotion’s observed edits separate from a concurrent Forget’s. | built |
 | `promotionSource` | remembered permanent id on a bookmark | Pairs the destination with the checked retirement. | built |
 | `lastUsed` | time | When a remembered page was last used by an explicit action (Remember, re-Remember, restore, a note or tag edit). Opens and visits never write it; the expiry date on a machine is the latest of this field, `updated` and local last use, plus the expiry period (decision 405). | built |
-| `purposePage` | `true` / absent | A purpose page: a remembered page made by Read later or Snooze on an unsaved page, on the short clock (decision 608). | built (204-purpose-pages-and-overdue) |
+| `purposePage` | `true` / absent | A purpose page: a remembered page made by Read later or Set reminder on an unsaved page, on the short clock (decision 608). | built (204-purpose-pages-and-overdue) |
 | `ai` | map | AI metadata with its own `schema` version ([PRD §8.2](PRD.md#82-records-and-fields)). | reserved (010-ai) |
 | `note` | Markdown | The note, written as the file's body. | built |
 | `highlights` | list | Highlights and clips. | reserved (065-highlights) |

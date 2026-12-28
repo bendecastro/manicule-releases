@@ -7,27 +7,35 @@ Back to the [guide](README.md).
 
 Your bookmarks themselves live in the browser. Between your computers, the library carries them (see [Share your library](settings.md#share-your-library-with-your-other-browsers)); a browser not connected to a library keeps its own. Manicule's extras (tags, notes, favorites, due dates, the reading queue, Trash, smart collections, kept page text and your settings) live in Manicule. A backup file holds all of these, so you can bring them back on this computer or move them to another. It holds no full copies.
 
-**Keys**: none; backups are in Settings.
+**Keys**: in Settings, Tab to **Export** and press `Enter`.
 
 **Mouse**: open Settings, **Backup**.
 
-- **Export** saves one file named `manicule-everything` and the date. Keep it somewhere safe.
-- **Export bookmarks only (HTML)**, under **More about this**, saves your bookmarks, with tags and notes, as a file other browsers and bookmark services can import.
-- **Import** reads a Manicule file back. It first shows what would change. A remembered page you have bookmarked or deleted for good since the backup is not brought back; the preview lists it under **Left out**, with the reason. Then it offers two choices:
-  - **Add to what is here**: adds what this browser lacks. For a page in both, the version changed more recently wins. A bookmark you have deleted here since the backup stays deleted and is listed under **Left out**. If it is in the Trash, Restore there puts it back in its own folder; if the backup has a later change to it, Add brings it back itself. Undo takes the pages back.
-  - **Replace everything**: this browser's Manicule data becomes the file's, and bookmarks you have deleted since come back too, even ones deleted for good. A browser connected to a library cannot do this. If there is data here, Manicule first offers to save a copy of it.
-- With the helper set up, **Scheduled backup** saves two files every day or every week on its own: the Manicule file and your bookmarks as HTML. By default, it keeps the last 14 of each.
+- **Export** starts a download named `manicule-everything` and the date, as JSON or, with page text or images, ZIP. Beside the button, check the filename, how many bookmarks and remembered pages it holds, how many are in Trash and what was left out.
+- **Export bookmarks only (HTML)**, under **More about this**, names the HTML download beside the button. Other browsers and bookmark services can import this file of bookmarks with tags and notes.
+- **Import** reads a Manicule file back. It first shows what would change. A remembered page you have bookmarked or deleted for good since the backup is not brought back; the preview lists it under **Left out**, with the reason. If the file would send searches to another site, or brings a search provider of its own, **Search sites from this file** names each provider and its site. Then choose how to import:
+  - **Add to what is here**: adds what this browser lacks. For a page in both, the version changed more recently wins. A bookmark you have deleted here since the backup stays deleted and is listed under **Left out**. If the backup has a later change to it, Add brings it back. Stacks are added as separate copies, even if you already have them. Search providers come without the file’s suggestion choices: choose those in Settings, **Search providers**. Undo takes the pages back.
+  - **Replace everything**: available only if this browser hasn’t joined a library. Check the list of Manicule records you’ll lose, and the sites searches and suggestions would use: here the file’s suggestion choices come too. Chrome bookmarks stay in their folders. If there’s data here, choose **Save a safety copy** and check your downloads for the named JSON or ZIP before **Import now**. The copy leaves out full copies and won’t put bookmarks back in their old folders.
+- With the helper set up, **Scheduled backup** saves two files every day or every week on its own: the Manicule file and your bookmarks as HTML. By default, it runs daily and keeps the last 14 of each. Without the helper it waits for setup. If a backup succeeded before and the helper goes away, the next scheduled backup reports a failure. **Back up now** always tries, even when the schedule is **Off**. The schedule and **Copies kept** are set in each browser; your library does not carry them.
 
-**Example**: before reinstalling your computer, click **Export**. Afterwards, install Manicule, then **Import** the file and choose **Add to what is here**: bookmarks this browser lacks come back in Unsorted. If the browser uses Chrome's own bookmark sync, sign in first so those bookmarks come back in their folders; a browser connected to a library has that sync turned off. Full copies are not in that file: they survive only in a library folder that is also on another computer or drive.
+When **Last backup** says how many full copies it left out, choose **Show bookmarks with full copies** or **Show remembered pages with full copies** to see which pages have one now. The results can change after the backup.
 
-To restore a scheduled backup into an empty browser, import the `manicule-everything` file first, then the `bookmarks` file. The first brings back everything Manicule holds except full copies, with its bookmarks in **Unsorted**, not in their old folders. The second adds the remaining bookmarks under **Imported**, in their folders. The other way round, most bookmarks come in twice.
+**Left out because it’s in Trash here?** You don’t need to import. For a folder, try **Activity → Undo delete** in the browser where you deleted it, before restoring any of its pages. For a single page, use **Trash → Restore**.
 
-A backup file holds the address, title and folder of each bookmark Manicule has data for (in a browser connected to a library, normally every bookmark); Import puts the ones this browser lacks into Unsorted. Bookmarks Manicule holds nothing about, your permissions and your shortcuts are not in it. Full copies are not in it either: without a library, those in this browser are lost when you remove Manicule or the browser profile (see [Keep a whole page](look-closer-at-a-bookmark.md#keep-a-whole-page)).
+**What happens to Trash?** In a browser that hasn’t joined a library, missing bookmarks from the file’s Trash go into **Trash**. Choose **Restore** there to bring one back. If the same bookmark is still live here, it stays live. Another bookmark with the same address doesn’t count. In a browser that has joined a library, **Add** lists bookmarks in Trash only in the file under **Left out** rather than sending those deletions to the library.
+
+If the Manicule file is too large for **Import**, **Export** and **Save a safety copy** name the limit and download nothing. A failed safety copy stops Replace. A scheduled backup or **Back up now** reports a failure but still writes both files unless there are too many entries to zip.
+
+**Example**: before reinstalling your computer, click **Export**. Afterwards, install Manicule, then **Import** the file and choose **Add to what is here**: live bookmarks this browser lacks come back in Unsorted. If the browser uses Chrome's own bookmark sync, sign in first so those bookmarks come back in their folders; a browser connected to a library has that sync turned off. Full copies are not in that file: they survive only in a library folder that is also on another computer or drive.
+
+To restore a scheduled backup into an empty browser, import the `manicule-everything` file first, then the `bookmarks` file. The first brings back everything Manicule holds except full copies, with its live bookmarks in **Unsorted**, not in their old folders. The second adds the remaining bookmarks under **Imported**, in their folders. The other way round, most bookmarks come in twice.
+
+A backup file holds the address, title and folder of each bookmark Manicule has data for (in a browser connected to a library, normally every bookmark); Import puts missing live bookmarks into Unsorted. Bookmarks Manicule holds nothing about, your permissions and your shortcuts are not in it. Full copies are not in it either: without a library, those in this browser are lost when you remove Manicule or the browser profile (see [Keep a whole page](look-closer-at-a-bookmark.md#keep-a-whole-page)).
 
 ## Bring bookmarks from another app
 <!-- guide: commands import.preview import.apply import.undo -->
 
-Import can also read bookmarks from other browsers and bookmark services. It recognises the file by what is in it. Everything goes into a new **Imported** folder in Other bookmarks, and one Undo takes all of it back.
+Import can also read bookmarks from other browsers and bookmark services. It recognises the file by what is in it. Bookmarks go into a new **Imported** folder in Other bookmarks, except Raindrop’s Unsorted pages, which go to **Unsorted**. When the folder is created, **Open Imported** opens it in a new tab. Return to Settings for **Undo import**. When the file says when you added a bookmark, Manicule shows that date instead of the day you imported it.
 
 You can import:
 
@@ -38,7 +46,7 @@ You can import:
 
 An old Manicule backup zip of Markdown files is refused; export a Manicule file instead. Pages you already have are skipped, and your own tags and notes are never overwritten. Unread and archived pages from linkding, Karakeep and Pocket get the tags `unread` and `archived`. Files over 32 MB are refused.
 
-**Keys**: none; import is in Settings.
+**Keys**: Tab to **Import** and press `Enter`. After **Add**, press `Shift+Tab` until **Open Imported** has the focus, then `Enter`.
 
 **Mouse**: open Settings, **Backup**, click **Import**, and choose the file. Check the preview, then confirm. The preview's **Fill in covers and descriptions** box is ticked: confirming then asks the browser for access to all sites and, once the bookmarks are in, [fills them in](#fill-in-your-library). Say no, or untick the box, and the bookmarks are imported as they are.
 

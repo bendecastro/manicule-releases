@@ -29,24 +29,26 @@ Mark the bookmarks you care about most as favorites. **Favorites**, first under 
 
 Tags are labels you add to bookmarks. A bookmark can have many tags, and a tag can be on bookmarks in any folder. **Tags**, near the bottom of the places panel, opens to a list of every tag; click one to see its bookmarks.
 
-**Keys**: `t` opens the bookmark's tags field. With several selected, `t` opens a tag picker that adds or removes a tag on all of them.
+**Keys**: `t` opens the bookmark's tags field. With several selected, `t` opens a tag picker that adds or removes a tag on all of them. On a tag in the places panel, press `Shift+F10` or the Menu key for **Rename tag** or **Delete tag**.
 
-**Mouse**: click Tags in a bookmark's details. With several selected, click **Tags** in the bar above the list. To rename or delete a tag everywhere, open the tag and use the **⋯** menu beside the list's heading: **Rename tag** or **Delete tag**.
+**Mouse**: click Tags in a bookmark's details. With several selected, click **Tags** in the bar above the list. Click a tag’s × and type its replacement. The old tag stays crossed out until you save. To rename or delete a tag everywhere, right-click it in the places panel or open it and use **⋯** beside the list's heading.
+
+If the name belongs to another tag, **Rename** becomes **Merge** and one **Undo** separates the tags again.
 
 **Tags from an AI chat…**: select up to 50 bookmarks and choose this command in **More** or the Launcher. **Copy for the chat** copies their titles, addresses and tags, plus your most used tags. Nothing is sent until you paste that text into a chat; the company behind the chat then has it, so use one you trust. Paste the chat’s reply back into the dialog. Untick any bookmarks you want to leave alone and choose **Add tags**. This only adds tags. One **Undo** in Activity takes them all back. You do not need the helper.
 
-**Example**: select five bookmarks about Italy, press `t`, type `italy`, and press `Enter`. All five now have the tag.
+**Example**: select five bookmarks about Italy, press `t`, type `italy`, and press `Enter` to add the chip. Press `Enter` again with the field empty to save the tag on all five. Those still in the list stay selected, so `m` moves them together.
 
 Renaming or deleting a tag changes every bookmark that has it, and can be undone with `u`.
 
 ## Move bookmarks to a folder
 <!-- guide: commands item.moveTo item.moveToNumber folderNumber.set goTo.unsorted bookmark.move -->
 
-Move to puts the bookmarks you choose at the end of another folder. Give the folders you use most a number from `1` to `9`, and you can move to them, or go to them, with one more key. `0` is always **Unsorted**.
+Move to puts the bookmarks you choose at the end of the chosen folder. Give the folders you use most a number from `1` to `9`, and you can move to them, or go to them, with one more key. `0` is always **Unsorted**.
 
 **Keys**: `m` opens Move to; type part of a folder's name and press `Enter`. `m` then a digit moves straight to that numbered folder. `g` then a digit goes to it. To give the folder you are looking at a number, press `=` then the digit.
 
-**Mouse**: right-click a row and choose **Move to…**, or select several and click **Move to…** in the bar above the list, then check the changes and click **Apply**. Set folder numbers in Settings, **Folder numbers**, or hold `Alt` and press a digit on a folder in Move to.
+**Mouse**: right-click a row and choose **Move to…**, or select several and click **Move to…** in the bar above the list, then click the folder. Set folder numbers in Settings, **Folder numbers**, or hold `Alt` and press a digit on a folder in Move to.
 
 **Example**: open your Recipes folder and press `=` then `3`. From then on, `m` `3` files the bookmark you are on into Recipes, and `g` `3` takes you there.
 
@@ -75,14 +77,14 @@ Each list can be shown in a different order, and a folder keeps your own order (
 ## Act on many bookmarks at once
 <!-- guide: commands item.select selection.run selection.extend selection.all selection.invert selection.open bulk.preview bulk.apply -->
 
-Select several bookmarks, then one key or button acts on all of them: favorite, tag, move, snooze, delete, open.
+Select several bookmarks, then one key or button acts on all of them: favorite, tag, move, set a reminder, delete, open.
 
 ![Three bookmarks selected, with the bar of actions above the list](images/bulk-selection.png)
 
 **Keys**: `Space` selects the row you are on and moves down. `v` starts a run: move with `j` and `k` to extend it, then `v` again to end it. `Shift+↓` and `Shift+↑` extend the selection too, and `Ctrl+A` selects everything in the list. `o` opens every selected bookmark in background tabs. `Esc` clears the selection.
 
-**Mouse**: point at a row and tick its box, or Shift-click to select a range. To select everything, click **⋯** beside the list's title and choose **Select all**. The bar above the list then offers what suits the place, such as **Favorite**, **Tags**, **Move to…** and **Delete** in a folder. **⋯** (More) has the rest, such as **Open all** and **Snooze…**. **Clear** clears the selection. **Invert selection** is in the launcher.
+**Mouse**: point at a row and tick its box, or Shift-click to select a range. To select everything, click **⋯** beside the list's title and choose **Select all**. The bar above the list then offers what suits the place, such as **Favorite**, **Tags**, **Move to…** and **Delete** in a folder. **⋯** (More) has the rest, such as **Open all** and **Set reminder…**. **Clear** clears the selection. **Invert selection** is in the launcher.
 
-**Example**: in Unsorted, select the six bookmarks about your new job with `Space`, press `m`, type `work`, and press `Enter`. Check the changes and press `Enter` again for **Apply**. All six move to Work, and `u` takes the whole move back in one step.
+**Example**: in Unsorted, select the six bookmarks about your new job with `Space`, press `m`, type `work`, and press `Enter`. All six move to Work, and `u` takes the whole move back in one step.
 
 Opening more than 20 bookmarks at once asks first.

@@ -7,6 +7,8 @@ Back to the [guide](README.md).
 
 A stack is a list of pages for one task, such as a trip or a purchase. It doesn’t move bookmarks into a folder. You can make one from the tabs you have open, and later open all of it again as a tab group. Stacks are listed in the places panel, below Remembered, while you work on them.
 
+Saving leaves your tabs open. To close them together, close the window, or close the tab group from its own menu. A stack keeps links, not text typed into a page. When you save a window or tab group as a new stack, the result tells you how long it can go unused before it moves to Trash.
+
 **Keys**: press `A` (Shift and `a`), then `w` for This window, `g` for A tab group, `s` for The selection, or `e` for Empty. If asked, choose the tab group first. Then type a name. You can also set a browser-wide shortcut for **Save window as stack** (see [Keys](keys.md#global-shortcuts)). `u` takes a new stack back.
 
 **Mouse**: select bookmarks, open **⋯** (More) in the bar above the list and choose **New stack…**. To list the pages directly in a folder, right-click it in the places panel and choose **New stack from this folder**.
@@ -39,7 +41,9 @@ A stack that is not shared yet may say why under its heading, after about five m
 
 **Stacks** in the places panel lists your stacks, A to Z. A stack you are done with for now can be put away: it leaves the list but stays searchable, in a folded **Put away** list below. The count shows how many pages are live. The list shows each page in stack order and names its folder or **Remembered**. Use `is:stack` to find stacks or `is:putaway` for just the ones put away.
 
-![A stack open in the full app, with Open stack and Put away beside its heading](images/stack.png)
+On New Tab or in the toolbar popup, type a stack’s name and choose **Go to ‹name›** to see its list, even if you put it away. Type `tabs` for **Go to Stacks** while a stack is out.
+
+![A stack open in the full app, with Keep beside the deadline](images/stack.png)
 
 Inside a stack, `d` removes the page from that list. Undo puts it back. Use **Delete from library** if you want to delete the page itself.
 
@@ -47,10 +51,10 @@ Inside a stack, `d` removes the page from that list. Undo puts it back. Use **De
 
 **Mouse**: open a stack and use **Open stack** or **Put away** beside its heading. In the places panel, right-click a stack for a menu that also offers **Rename** and **Delete stack**. Deleting a stack sends the list to Trash and leaves its pages alone.
 
-A stack saved from tabs starts a forgetting clock. Its row and heading show the deadline, even when it is in **Put away**. Opening or working on the stack moves its deadline. **Keep or enable forgetting**, beside the deadline in the heading, turns forgetting off for that stack, and the button goes with the deadline. To turn forgetting on again, choose it in the stack's menu, where a tick means the stack is not forgotten. A stack made from a selection, an empty stack or a folder starts without a clock; choose it there to start one. **Settings → Saving and keeping** sets the interval (30 days by default).
+A stack saved from tabs starts a forgetting clock. Its row and heading show the deadline, even when it is in **Put away**. Opening or working on the stack moves its deadline. **Keep**, beside the deadline or in the launcher, turns forgetting off for that stack, and the button goes with the deadline. To turn forgetting on again, choose it in the stack's menu, where a tick means the stack is not forgotten. A stack made from a selection, an empty stack or a folder starts without a clock; choose it there to start one. **Settings → Saving and keeping** sets the interval (30 days by default).
 
 When the deadline passes, Manicule sends the stack to **Trash**. Only the list goes to Trash, not its pages. Use **Undo forgetting** in Activity or **Restore** in Trash on the browser that forgot it.
 
-**Example**: back from Lisbon, choose **Keep or enable forgetting**, then press `w` on the Lisbon stack. It moves into Put away. Next year, search for `Lisbon`, or unfold Put away and press `w` again to take it out.
+**Example**: back from Lisbon, choose **Keep**, then press `w` on the Lisbon stack. It moves into Put away. Next year, search for `Lisbon`, or unfold Put away and press `w` again to take it out.
 
 The group hides when you have no stacks.

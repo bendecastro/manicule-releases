@@ -7,7 +7,9 @@ Back to the [guide](README.md).
 
 The details show one bookmark the same way whatever it is: its title, a short line of facts (who made it, when, how long), its address, one button that opens or reads it, what it is (the summary, the video, the picture), your note and tags, and the copies Manicule kept. A filled heart before the facts marks a favorite. Its folder, stacks, type, due date, reading queue, reading time and when you added it are folded under **Details**. You can change the title, address, note, tags, favorite, folder, type and due date right there. Everything else you can do with a bookmark is in its row's menu (right-click the row), with its key beside it.
 
-**Keys**: `l` (or `→`) shows the details of the bookmark you are on. `e` starts editing at the title; `Tab` moves on to the address, note, tags, folder and type without saving. `F2` goes to the title, `t` to the tags, `n` to the note, and `m` opens Move to. `Esc` saves and leaves edit mode. `Enter` in the title, address or note also saves. `Ctrl+Z` takes back the last edit.
+A long address ends in **…** after three lines. To see it all, press `l` again or click **Focus view**. In the article reader, open **Details**.
+
+**Keys**: `l` (or `→`) shows the details of the bookmark you are on. `e` starts editing at the title; `Tab` moves on to the address, note, tags, folder and type without saving. `F2` goes to the title, `t` to the tags, `n` to the note, and `m` opens Move to. `Esc` saves and leaves edit mode. `Enter` in the title or address also saves. In the note, `Enter` and `Shift+Enter` start a new line. `Ctrl+Z` takes back the last edit.
 
 **Mouse**: click a bookmark, then click any field in the details to change it; click **Details** to unfold the rest. A row's edit button, or **Edit** in its menu, does the same.
 
@@ -25,9 +27,9 @@ Manicule shows each bookmark as what it is, from what it kept when you saved it.
 
 When the page is gone, a notice above the button says so; in the reader the notice is above the text. **Open saved copy** in the row's menu and in the launcher goes straight to what Manicule kept of the gone page, when it is on this machine: the [full copy](#keep-a-whole-page), or else the text of an article. **Look on the Wayback Machine** in the row's menu and in the launcher opens archived copies of it, for a page that timed out too. If you change a bookmark's address, the text it already kept stays, and the reader says which address it is from; to keep the present page's text instead, open that page and save it again with **Page text** on.
 
-**Keys**: `l` on a bookmark shows its details, and `l` again opens an article in the reader. There, `j` and `k` move by paragraph, `Enter` opens the original page, and `Esc` steps back to the details.
+**Keys**: `l` on a bookmark shows its details, and `l` again opens an article in the reader. There, `j` and `k` move by paragraph. `Space` or `Page Down` goes forward a page, `Shift+Space` or `Page Up` goes back. The pages overlap so you can pick up the next line. `Enter` opens the original page, and `Esc` steps back to the details.
 
-**Mouse**: click a bookmark. For an article, **Read** and **Read again** open the reader at the beginning. **Resume at N%** takes you to your saved place, marked "You stopped here, N% in". To visit the live site, right-click the row and choose **Open**. **Delete page text** in the same menu removes the text Manicule kept, and can be undone; the bookmark stays. Searches stop finding the page by those words at once. This browser keeps the deleted text for Undo, for up to 30 days.
+**Mouse**: click a bookmark. For an article, **Read** and **Read again** open the reader at the beginning. **Resume at N%** on the row or in details takes you to your saved place, marked "You stopped here, N% in". To visit the live site, right-click the row and choose **Open**. **Delete page text** in the same menu removes the text Manicule kept, and can be undone; the bookmark stays. Searches stop finding the page by those words at once. This browser keeps the deleted text for Undo, for up to 30 days.
 
 The reader starts with the article's title, source and reading time when available. To see the address, author, date and other fields, click **Details** or `Tab` to it and press `Enter`. Close **Details** the same way to return to your place. The edit keys also reveal the fields: for example, press `n` to add a note, then `Esc` to save and return to reading.
 
@@ -47,6 +49,10 @@ Manicule keeps page text only when **Page text** is on in the [filing panel](sav
 <!-- guide: commands focusView.nextPrevious focusView.imageSize -->
 
 Focus view fills the tab with one bookmark's panel, for reading or looking at a picture without the places panel and list.
+
+In details or focus view, `Shift+Enter` opens the bookmark in a new tab. `Ctrl+Enter` (`Cmd+Enter` on a Mac) opens it in the background. Both open just this bookmark, even with others selected.
+
+Open a page in the same tab from a folder, tag or collection and the browser’s Back button returns to the same bookmark with its details or focus view still open.
 
 **Keys**: press `l` on a bookmark to open its details, then `l` again for focus view. On a video, image or link, `]` and `[` go to the next and previous bookmark. On an image, `Space` switches between actual size and fitted; at actual size, `h` `j` `k` `l` and the arrows move around the picture. `h` or `Esc` steps back out. The bookmark stays on the screen until you leave, even when it drops out of the list behind it, as a finished article does from Continue reading.
 

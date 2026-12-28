@@ -7,20 +7,20 @@ Back to the [guide](README.md).
 
 Saving makes a browser bookmark, with tags and a note if you want them. New bookmarks go into **Unsorted** unless you choose another folder.
 
-**Keys**: `Alt+Shift+S` opens the popup with the filing panel open for the page you are on. In the panel, `Enter` saves and `Shift+Enter` starts a new line in the note. `Alt+R` turns Read later on or off, `Alt+Z` opens the Snooze menu, and `Alt+B` remembers the page instead of bookmarking it (see [Keep a page without bookmarking it](remember-a-page.md)). `Esc` closes the panel; if you opened it from the popup, you are back at the actions, and it still holds what you typed if you open it again. Right after saving, `Ctrl+Z` takes the save back.
+**Keys**: `Alt+Shift+S` opens the popup with the filing panel open for the page you are on. In the title, `Enter` saves. In the note, `Enter` and `Shift+Enter` start a new line. `Tab` to **Save** and press `Enter` to finish. `Alt+R` turns Read later on or off, `Alt+Z` opens the Reminder menu, and `Alt+B` remembers the page instead of bookmarking it (see [Keep a page without bookmarking it](remember-a-page.md)). `Esc` closes the panel; if you opened it from the popup, you are back at the actions, and it still holds what you typed if you open it again. Right after saving, `Ctrl+Z` takes the save back.
 
-**Mouse**: click Manicule's icon in the toolbar. On an unsaved page, the top card shows the destination folder. Click **Save to…** to open the filing panel, add any tags or notes, then click **Save**. On a saved page, click **Edit**.
+**Mouse**: click Manicule's icon in the toolbar. On an unsaved page, the top card shows where Save puts the bookmark and how Remember differs. Once the panel opens, **Folder** shows the destination. Click **Save to…** to open the filing panel, add any tags or notes, then click **Save**. On a saved page the card shows the folder and the start of your note. Click **Edit** to see the rest.
 
 The filing panel has these parts:
 
-- **Title**: the page's title. Change it if you want another name for the bookmark.
+- **Title**: selected for a new bookmark. When editing, you start at the beginning with nothing selected.
 - **Folder**: where the bookmark goes. The folder list can be typed into to filter it; your last five folders come first.
 - **Tags**: tags you already use are suggested as you type. `↑` and `↓` choose, `Tab` or `Enter` completes, `Esc` closes the list.
 - **Note**: your own words about the page.
 - **Read later**: adds the page to your reading queue.
-- **Save with…**: click it for Snooze and Page text (keeps the page's readable text so you can read and search it later).
+- **Save with…**: click it for Reminder and Page text (keeps the page's readable text so you can read and search it later). Reminder shows the weekday and date. The day you choose stays the same if you fold the panel and open it again. It takes effect only when you save or remember the page.
 
-Closing the popup after you press **Save** does not cancel the save. The top card says where the bookmark went, with **Undo**, and the popup closes by itself after two seconds. It stays open while you point at **Undo**.
+Closing the popup after you press **Save** does not cancel the save. The top card says where the bookmark went, with **Undo**, and the popup closes by itself after two seconds. Pointing at or focusing **Undo** or the footer keeps it open. The timer starts again when you leave.
 
 Manicule works out the type when you save: Article, Video, Image or Link. An Article is one piece meant to be read, such as a news story or tutorial. A long list of search results is still a Link. When in doubt, Manicule chooses Link. To correct it, change the type in the bookmark's [details](look-closer-at-a-bookmark.md); the **Articles** collection follows your choice.
 

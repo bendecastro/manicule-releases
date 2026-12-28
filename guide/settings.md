@@ -9,7 +9,7 @@ Settings holds the choices that apply everywhere in Manicule. If Settings is alr
 
 ![Settings, open at General](images/settings.png)
 
-**Keys**: `g` then `,` opens Settings. In the launcher, type `settings` and a group's name, for example "Settings: Backup", to go straight to it.
+**Keys**: `g` then `,` opens Settings. In a new tab, **General** has focus. Press `Tab` for **Default save folder**. In the launcher, type `settings` and a group's name, for example "Settings: Backup", to go straight to it.
 
 **Mouse**: click **Settings** at the bottom of the places panel, or in the toolbar popup.
 
@@ -33,6 +33,8 @@ Settings holds the choices that apply everywhere in Manicule. If Settings is alr
 
 ## Share your library with your other browsers
 <!-- guide: commands library.reviewHeldItems library.confirmRememberedOffer -->
+
+To bring in bookmarks from a file, choose **Import bookmarks in Backup** in **Library**. You don’t need the helper.
 
 A library is one copy of your bookmarks, with their folders, tags and notes, kept as files in a library folder on each computer. **Connected** means this browser can reach the library folder on this computer. It does not tell you whether another browser has received your changes. A browser you do not connect keeps its own bookmarks.
 
@@ -88,7 +90,9 @@ A new library takes its first theme from the browser that creates it. For an old
 ## Privacy and search learning
 <!-- guide: commands usage.clear -->
 
-Manicule keeps everything on your computer. It learns which bookmarks you open, to put them first under Best, and it can use your browser history for the same purpose if you allow it.
+Bookmarks are the browser’s own. Manicule keeps tags, notes, remembered pages and saved page text in this browser. A connected library also keeps bookmarks, tags, notes and page text as files in its folder.
+
+Manicule learns which bookmarks you open, to put them first under Best, and it can use your browser history for the same purpose if you allow it.
 
 **Keys**: none; these are in Settings.
 

@@ -61,4 +61,4 @@ manicule-helper uninstall
 
 It lists what it will remove and asks before removing anything. It keeps your folder settings and the files in those folders.
 
-**Example**: you no longer want scheduled backups. Click **Turn off**, then run the line above.
+**Example**: you no longer want scheduled backups. Set **Scheduled backup** to **Off** under **Backup**. Turning off the helper alone leaves the schedule in place. After a successful backup, the next run without the helper reports a failure. **Export** and **Import** still work.

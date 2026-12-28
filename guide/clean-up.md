@@ -5,7 +5,9 @@ Back to the [guide](README.md).
 ## Delete and restore
 <!-- guide: commands item.delete bookmark.delete trash.restoreBookmark trash.restoreBookmarksInto item.restoreTo item.restore trash.listStacks trash.restoreStack goTo.trash trash.empty trash.previewPurge trash.purge; places Trash -->
 
-Deleting a bookmark removes it from the browser. Its tags and note wait in **Trash**, in case you want it back. Deleting a folder deletes everything in it.
+Deleting a bookmark removes it from the browser. Its tags and note wait in **Trash**, in case you want it back. Deleting a folder deletes everything in it. The notice and **Activity** show how many bookmarks went with it, including those in subfolders. **Undo** and **Restore** keep each bookmark’s original date added.
+
+To bring back a folder, try **Undo** in the notice or **Activity** (`g` then `u`) → **Undo delete** in the browser where you deleted it. Try this before restoring individual pages. Restoring a page or deleting it for good can stop the whole folder’s Undo. If Undo is unavailable, restore the remaining pages one at a time in **Trash**.
 
 **Keys**: `d` deletes the bookmark or folder you are on, or everything selected. `g` then `t` goes to Trash. In Trash, `r` or `Enter` restores a page to where it was; the row you are on says where that is. To restore into another folder, cut it with `x`, go to that folder and paste with `p`.
 
@@ -22,11 +24,11 @@ To delete for good, press `d` on a row in Trash, or empty all of it: click **⋯
 ## Undo a change
 <!-- guide: commands undo redo changeset.undo -->
 
-Almost every change in Manicule can be taken back: a delete, a move, a tag, a snooze. After each change, a bar at the bottom says what happened and offers Undo.
+Almost every change in Manicule can be taken back: a delete, a move, a tag, a reminder. If the row itself doesn’t show the change, look for **Undo** in the list heading, at the top of details when they cover the list, or just below search on New Tab. The bar names the page you edited or marked read. It stays for 8 seconds. Point at the bar or focus **Undo** to keep it there. When both leave, you have another 8 seconds.
 
-**Keys**: `u` (or `Ctrl+Z`) undoes your last change, in any Manicule page or tab; press it again to go one more change back. `U` (or `Ctrl+Shift+Z`, and `Ctrl+Y` outside macOS) redoes what you undid. A new change of yours ends what can be redone. Keys typed in a text field are the field's own. Changes made by agents are not undone by these keys.
+**Keys**: `u` (or `Ctrl+Z`) undoes your last change, in any Manicule page or tab; press it again to go one more change back. `U` (or `Ctrl+Shift+Z`, and `Ctrl+Y` outside macOS) redoes what you undid. The result names the change even after you reload. A new change of yours ends what can be redone. Keys typed in a text field are the field's own. Changes made by agents are not undone by these keys.
 
-**Mouse**: click **Undo** in the bar at the bottom.
+**Mouse**: click **Undo** in the bar to take back that change. To see what `u` and `U` would do, open **Commands** (`:`). **Undo** and **Redo** name their next changes, even when you’re on another bookmark. To choose a different change, open **Activity**.
 
 If you renamed a bookmark or folder or changed a bookmark’s address after saving, importing, pasting, restoring or creating it, Undo refuses to remove it. The whole Undo stops and names the current title, or the address if untitled. Put the original title or address back to undo the change from **Activity**. A title you emptied does not stop the Undo.
 
@@ -36,6 +38,8 @@ If you renamed a bookmark or folder or changed a bookmark’s address after savi
 <!-- guide: commands goTo.activity activity.kind activity.undoable activity.clearFilters; places Activity -->
 
 **Activity** lists every change from the last 30 days, newest first: who made it (you, Manicule, or an agent by the name it gave, which Manicule cannot check), what changed and when. The change you are on, or point at, has **Undo**, or **Redo** once undone; when neither is possible, the row says why. This is where you undo a change an agent made. In a joined library at compatibility level 3, Activity also shows shared summaries labelled **Another browser**. A shared summary can link to an item when it arrives here, but only the browser that made the change can Undo or Redo it. This includes summaries of automatic changes. Local Undo and Redo work without the helper. A detected profile copy must rejoin and cannot use the original browser’s Undo data. A local change carries a warning until its shared summary has been checked in the library.
+
+After you settle a sync conflict, Activity shows which version you chose and the bookmark’s name at the time. This records your choice, not whether another browser received it.
 
 To see fewer changes, click **⋯** beside the heading. **Kind…** shows one kind of change, such as Delete or Rename, and **Can be undone** shows only what you can still take back. You can also type either in the launcher while you are in Activity. A line above the changes says what is shown; its **Clear filters** brings every change back, and so does leaving Activity.
 
@@ -64,36 +68,44 @@ Open **Duplicates** under **Tidy up**, or type `duplicates` in the launcher. Eac
 To change the order, press `s`, or click **⋯** beside the heading, and choose **Largest group**, **Folder** or **Date added**.
 
 1. Click **Clean up** to see which copies would go to Trash. The safe pile proposes a keeper for copies in one folder or where at most one copy carries anything of its own.
-2. In **Review**, choose one keeper per group you want to clean up. Groups you skip are left alone. Leave carry-over on to add tags, notes, Favorite and Read later to the keeper, or turn it off to leave the keeper's fields alone.
-3. Click **Confirm**. Every removed copy keeps its own data in Trash. **Undo** on the result or in Activity takes back the whole clean-up in one step if it is still safe to undo.
+2. Press `Tab` to reach a group and use `←` or `→` to choose a keeper or **Skip this group**. You can change the proposed keeper in **Safe removals**. **Review** starts on Skip. Leave carry-over on to add tags, notes, Favorite and Read later to the keeper, or turn it off to leave the keeper's fields alone.
+3. Check how many copies will go to Trash and how many groups will be left. Both counts are beside **Confirm**. Confirm when you are ready, even if some groups are still waiting. Every removed copy keeps its own data in Trash. **Undo** on the result or in Activity takes back the whole clean-up in one step if it is still safe to undo.
+
+When you clear the last group, **Duplicates** stays in **Tidy up** until you leave it.
 
 ## Find broken links
 <!-- guide: commands goTo.broken linkCheck.start linkCheck.cancel linkCheck.recheck linkCheck.recheckProgress linkCheck.cancelRecheck item.recheck item.useFinalAddress savedCopy.open; places Broken links -->
 
-**Broken links** checks whether your bookmarked pages still work, and lists the ones that are broken, unreachable or too slow to answer. **Page gone** lists broken or unreachable pages. **Could not check** lists pages that took too long to answer; they may still work. **Redirected** lists pages that moved. Each row shows the last result and, for a page that is gone, which copy Manicule keeps: **no copy**, **image copy only**, **text copy only**, or **text copy elsewhere** when the text is not on this machine. With a [full copy](look-closer-at-a-bookmark.md#keep-a-whole-page) on this machine the row says nothing more after the result; with one on another machine it says **full copy elsewhere**. In your other bookmark lists such a bookmark says **Page gone** (**Video gone** for a video); point at those words to read the result and the copy (New Tab does not say whether the copy is on this machine). In Broken links the row you are on, or point at, adds when it was checked and, for a moved page, the address it leads to. The check also finds a picture for bookmarks that have none.
+**Broken links** checks whether your bookmarked pages still work, and lists the ones that are broken, unreachable or too slow to answer. **Page gone** lists broken or unreachable pages except those with a server error. **Could not check** lists timeouts and **Server error** results (500–599); they may still work. **Redirected** lists pages that moved. Each row shows the last result and, for a page that is gone or returned a server error, which copy Manicule keeps: **no copy**, **image copy only**, **text copy only**, or **text copy elsewhere** when the text is not on this machine. With a [full copy](look-closer-at-a-bookmark.md#keep-a-whole-page) on this machine the row says **full copy** where space allows; with one on another machine it says **full copy elsewhere**. In your other bookmark lists such a bookmark says **Page gone** (**Video gone** for a video) or **Server error**; point at those words to read the result and the copy (New Tab does not say whether the copy is on this machine). In Broken links the row you are on, or point at, adds when it was checked and, for a moved page, the address it leads to. The check also finds a picture for bookmarks that have none.
+
+**Check links** counts addresses in this browser’s whole-library check. A failed check includes a timeout. The list shows each bookmark’s last result, including earlier checks. Several bookmarks can share one address.
+
+After a check finds no problems, **Broken links** stays in **Tidy up** until you leave it.
 
 To order each group by **Check date** (newest first), **Site** or **Folder**, press `s`, or click **⋯** beside the heading, and choose one.
 
-To check, Manicule needs access to all sites. It explains why and asks only when you click. If you say no, nothing else changes. The check visits each page without your logins, a few at a time, and skips addresses on your own network. When a page has moved, the check follows it, up to five times. A moved page that still works is listed under **Redirected**, not as broken.
+To check, Manicule needs access to all sites. It explains why and asks only when you click. If you say no, nothing else changes. The check visits each page without your logins, a few at a time, and skips addresses on your own network, including one-word names such as `http://printer`. When a page has moved, the check follows it, up to five times. A moved page that still works is listed under **Redirected**, not as broken.
 
 To check a page again, point at its row and click **Recheck**, or choose it in the row’s menu (`Shift+F10` or right-click). For several, select the rows and choose **Recheck** in the bar above the list. Only the chosen addresses are checked. While Recheck runs, rows keep their last result until a new one is stored; they may move to another group or leave the list. Use **Cancel Recheck** to stop. Recheck does not edit your bookmarks and has no Undo.
 
-**Use final address**, on the row of a moved page, changes the bookmark to the address it leads to.
+**Use final address**, on the row of a moved page, changes the bookmark to the address it leads to. **Already saved** means another bookmark has that address. Changing it keeps both bookmarks.
 
-**Open saved copy**, on the row of a gone page, opens its full copy, or else the text Manicule kept of an article. The button is there only when that copy is on this machine. In your other lists the same command is in the row’s menu and in the launcher. `Enter` still opens the address, in case the page is back.
+**Open saved copy**, on a page marked gone or with a server error, opens its full copy, or else the text Manicule kept of an article. The button is there only when that copy is on this machine. In your other lists the same command is in the row’s menu and in the launcher. `Enter` still opens the address, in case the page is back.
 
-**Keys**: open Broken links from the launcher (`:` then `broken`). Select the broken bookmarks with the usual keys and delete or move them.
+**Keys**: open Broken links from the launcher (`:` then `broken`). Move through the results with the arrow keys.
 
 **Mouse**: open **Places**, then **Tidy up**, and click **Broken links**, then **Allow access to all sites** the first time. The check can be cancelled and resumed later.
 
-**Example**: after a few years, some of your saved shops have closed. Run the check, select the rows under **Page gone**, and press `d`.
+**Example**: after a few years, some of your saved shops have closed. Read the result and check what copy you have before deleting a bookmark. If the site timed out or returned a server error, try **Recheck** later.
 
 ## Settle sync conflicts
 <!-- guide: commands goTo.conflicts syncConflict.answer; places Sync conflicts -->
 
 **Sync conflicts** lists the changes Manicule will not settle on its own while it keeps this browser and your library alike: a bookmark file changed by hand (every hand edit waits here; none is taken in until you answer), a bookmark you changed in this browser while the library changed it too, folders that appeared while Manicule was closed, and two bookmarks it cannot tell apart. Each row says what happened, shows both values, and has one button per answer, such as **Keep this browser's title** or **Keep the library's title**. It shows under **Tidy up** in the places panel only while it lists something.
 
-**Keys**: open it from the launcher (`:` then `conflicts`). Move with `j` and `k` and press `Enter` on a button.
+For a changed file or a conflict copy, read the differences before choosing. One answer covers the whole file. The row tells you which library values stay even if you choose the file. Choosing the file also brings a bookmark back from Trash; choosing the library leaves it there. Neither answer has Undo. If either side changes, read the row again before answering.
+
+**Keys**: open it from the launcher (`:` then `conflicts`). Press `Tab` on a row to reach its first answer. Move with `j` and `k` and press `Enter` on a button.
 
 **Mouse**: open **Places**, then **Tidy up**, and click **Sync conflicts**, then the button for the answer you want.
 
@@ -113,7 +125,7 @@ To check a page again, point at its row and click **Recheck**, or choose it in t
 ## See what needs attention
 <!-- guide: commands goTo.needsAttention attention.dismiss; places Needs attention -->
 
-**Needs attention** lists trouble Manicule cannot fix on its own: a helper that needs an update or does not answer, a scheduled backup that failed, stored data the browser may clear or has cleared, and bookmarks that are due. Each row says what happened and has one button to fix it. **Library setup** is an offer, not trouble: once the helper is connected it asks you to [set up or join your library, or stay independent](settings.md#share-your-library-with-your-other-browsers). Two more offers can follow, each until you answer it: **Allow** lets search rank by your browser history, and **Set up** keeps tags and notes as files too, offered after you save one without the helper. It shows in the places panel, under **Reminders**, with its count, only while there is something in it, and an entry leaves by itself once the trouble is fixed. The count of trouble entries (not bookmarks due or offers) also shows on Manicule's toolbar icon.
+**Needs attention** lists things to act on: a helper that needs an update or does not answer, a scheduled backup that failed, stored data the browser may clear or has cleared, and bookmarks that are due. Each row says what happened and has one button to fix it. **Library setup** is an offer, not trouble: once the helper is connected it asks you to [set up or join your library, or stay independent](settings.md#share-your-library-with-your-other-browsers). Two more offers can follow, each until you answer it: **Allow** lets search rank by your browser history, and **Set up** keeps tags and notes as files too, offered after you save one without the helper. You’ll find **Needs attention** under **Reminders** in the places panel while there’s something in it or it’s open. The toolbar icon, popup and places panel count rows marked with a warning triangle. Two conflicts in one row count as one warning. Due bookmarks and offers don’t count. Fix the problem and its warning goes away.
 
 **Keys**: `g` then `n` opens it. Move with `j` and `k` and press `Enter` to run the row's button. To hide a row you cannot fix now, press `d` on it (or click its **Dismiss** button, or choose **Dismiss** in the launcher); it comes back if the trouble changes (for example, a backup fails again). Some rows, such as lost stored data, cannot be dismissed.
 
