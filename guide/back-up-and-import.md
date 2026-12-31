@@ -7,6 +7,8 @@ Back to the [guide](README.md).
 
 Your bookmarks themselves live in the browser. Between your computers, the library carries them (see [Share your library](settings.md#share-your-library-with-your-other-browsers)); a browser not connected to a library keeps its own. Manicule's extras (tags, notes, favorites, due dates, the reading queue, Trash, smart collections, kept page text and your settings) live in Manicule. A backup file holds all of these, so you can bring them back on this computer or move them to another. It holds no full copies.
 
+A Manicule backup includes your saved sort orders for **Duplicates**, **Broken links** and **Missing details**. If an order is waiting to reach the library, the backup still uses the previous saved order, if any. Opening or closing the Details section stays on this browser.
+
 **Keys**: in Settings, Tab to **Export** and press `Enter`.
 
 **Mouse**: open Settings, **Backup**.
@@ -65,7 +67,9 @@ Like the broken-link check, it needs access to all sites, and asks only when you
 
 **Mouse**: click **Missing details** under **Tidy up**. A check mark means a run finished with no bookmarks left to try; it stays until you've seen the results and moved on. The row stays while you look at the results, then leaves when you go somewhere else. Unseen results leave the places panel after seven days. The count includes only bookmarks missing a cover or description that Fill in can visit and has not tried at their current address. In the launcher, **Go to Missing details** opens the place even when there’s nothing left to try. To fill in as part of importing, leave **Fill in covers and descriptions** ticked in the import preview.
 
-Once Fill in knows how many pages to check, it shows the page count and percentage above the progress bar. The summary counts bookmarks, not pages. If some pages **Seem gone**, choose **Open Broken links** to check them. Expand a group below to see its bookmarks.
+Once Fill in knows how many pages to check, it shows the page count and percentage above the progress bar. The summary counts bookmarks, not pages. If some pages **Seem gone**, choose **Open Broken links** to check them. Click a group heading or press Enter on it to show or hide its bookmarks. Manicule remembers which groups you opened in this browser. Select all skips hidden bookmarks.
+
+Press `s` or click **⋯** by the heading to sort each group by **Date added**, **Site** or **Folder**. Missing details [remembers this order](clean-up.md#remove-duplicates).
 
 Beside **Worth another try**, click **Retry all** or Tab to it and press Enter. You can leave the group closed. The number on the button counts bookmarks Manicule can retry. If two bookmarks point to the same page, **Retry all 2** checks one page for both.
 

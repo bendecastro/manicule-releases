@@ -13,6 +13,7 @@ Manicule is built to be used from the keyboard, and it shows you the keys where 
 - When you select rows, the bar above the list shows what you can do to them, each with its key. What does not fit is under **⋯** (More).
 - Some keys wait for a second key: `g` then a place, `s` then an order, `z` then a day, `=` then a digit, `A` then what goes into a new stack. Press the first key and a panel lists what can follow; for `g` it is the places panel. Nothing times out. `Backspace` steps back and `Esc` cancels.
 - `m` opens Move to. Type a folder's name, or its number in the empty field; for a name that starts with a digit, press `Space` first. The toolbar popup's folder field works the same way.
+- In the toolbar popup, `Tab` to **Browse** and press `Enter`. Choose with `↑` and `↓`. `→` enters a place, `Enter` enters it or opens a page, and `←` or `Esc` goes back.
 - Buttons name their key when you point at them, for example "Favorite (f)".
 - The launcher (`:`) finds any action by name and shows its key (see [Find anything](find-anything.md#use-the-launcher)).
 
@@ -27,7 +28,7 @@ Single-letter keys work only when you are not typing in a box.
 ## Global shortcuts
 <!-- guide: commands app.open sidePanel.open -->
 
-Global shortcuts work in any tab while the browser is in front. The table shows suggested defaults. Settings, **Browser shortcuts**, shows the keys your browser actually assigned; the toolbar popup shows them beside the actions they run.
+Global shortcuts work in any tab while the browser is in front. The table shows suggested defaults. Settings, **Browser shortcuts**, shows the keys your browser actually assigned; the toolbar popup shows them when you hover over a page button or type a command.
 
 | Shortcut | What it does |
 | --- | --- |

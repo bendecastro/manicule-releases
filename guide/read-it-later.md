@@ -20,7 +20,7 @@ When you are on a page marked Read later, its row shows an open book and the rea
 ## Choose what to read next
 <!-- guide: commands goTo.readLater item.upNext upNext.toggle upNext.move; places Read later, Up next -->
 
-**Read later**, first in the places panel, lists your queue in three parts: **Up next** (up to five pages you want to read first), then the rest of the queue, newest first, then a folded **Dropped from queue** list. The heading adds up the minutes shown for Up next and the rest of the queue. Pages with no known time count as pages only. Up next shows its own time left here and on New Tab.
+**Read later**, just below **Reminders** in the places panel, lists your queue in three parts: **Up next** (up to five pages you want to read first), then the rest of the queue, newest first, then **Dropped from queue**. This last group starts folded. Manicule remembers whether you leave it open or closed, even after it empties. The heading adds up the minutes shown for Up next and the rest of the queue. Pages with no known time count as pages only. Up next shows its own time left here and on New Tab.
 
 To search just the queue, press `/`, then `End` and type your words after the Read later filter. Replacing the filter searches beyond the queue, so even finished pages can appear, without queue headings.
 

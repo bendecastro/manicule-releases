@@ -26,7 +26,7 @@ Setting a reminder on a page you have not saved does not make a bookmark: Manicu
 
 Open **Reminders** (the bell) with `g` then `z`. The heading counts all reminders. The places panel says **3 due now** if three pages are in **Due now**, the group shown on New Tab. **Upcoming** lists future dates, starting with times later today.
 
-On your first visit, the first visible page has focus. More than three days late? Press `k` from that page to reach **Overdue** at the top. If everything is overdue, you start there. Click the heading or press `Enter` or `Space` to show or hide those rows. Press `j` to reach the first one. You can also search for `is:overdue`.
+On your first visit, the first visible page has focus. More than three days late? Press `k` from that page to reach **Overdue** at the top. If everything is overdue, you start there. Click the heading or press `Enter` or `Space` to show or hide those rows. Manicule remembers your choice, even if the group empties. A link to **Overdue** opens it just for that visit. When the group is open, press `j` from its heading to reach the first page. You can also search for `is:overdue`.
 
 By default a bookmark’s due date clears 30 days after its due day. You can undo that in Activity.
 

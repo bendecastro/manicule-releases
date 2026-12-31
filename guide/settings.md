@@ -19,7 +19,7 @@ Settings holds the choices that apply everywhere in Manicule. If Settings is alr
 
 - **General**: the default save folder, the theme (light or dark, and colour schemes such as Catppuccin Mocha and Tokyo Night, or your own palette), and what a new tab opens.
 - **Saving and keeping**: whether to keep page text, sites to never keep it from, when unused stacks are forgotten, and when things you set aside, such as unread pages and overdue due dates, are cleaned up.
-- **Search providers**: the websites the launcher can search. Type in **Filter by name or trigger** to find one, including those switched off. Point at a website or Tab to it to see **Edit**.
+- **Search providers**: the websites the launcher can search. This browser remembers whether you left **providers switched off** open or closed. **Filter by name or trigger** shows matches either way. Press **Esc** to clear the filter and return to your layout. Point at a website or Tab to it to see **Edit**.
 - **Folder numbers**: which folder, stack or smart collection has which number. **Set a number…** adds one. Point at a number or Tab to it to see **Change** and **Clear**.
 
 **Setup** connects Manicule to the rest of your computer:
@@ -92,10 +92,10 @@ A new library takes its first theme from the browser that creates it. For an old
 
 Bookmarks are the browser’s own. Manicule keeps tags, notes, remembered pages and saved page text in this browser. A connected library also keeps bookmarks, tags, notes and page text as files in its folder.
 
-Manicule learns which bookmarks you open, to put them first under Best, and it can use your browser history for the same purpose if you allow it.
+Manicule learns which bookmarks you open, to put them first under Best, and it can use your browser history for the same purpose if you allow it. The toolbar popup uses the same counts as New Tab for **Frequently used**. Opening a suggestion counts as a use, not a search choice. Frequent filters get buttons. Manicule counts the kind of filter, not its value. Private windows show learned buttons but no suggestions before typing, and teach nothing. A private tab found by typing can only be switched to, never reopened from a regular window.
 
 **Keys**: none; these are in Settings.
 
-**Mouse**: open Settings, **Privacy**. **Browser history** lets Manicule count every visit to a bookmarked page, not just the ones you open from Manicule. **Open tabs** lets the launcher list your tabs, and **Keep full copy** find the page's tab. **Read open pages** lets **Keep full copy** read that page, and **Downloads** lets **Save as…** write files. Turn one off, and Manicule asks again when a command needs it. Under **Search learning**, **Clear what search has learned** wipes learning here; other joined profiles still contribute to Best. Point at that row or Tab to it to see **Forget learning from**, which retires a named contribution from shared ranking. Match its ID against the ID shown in **More about this** on that profile.
+**Mouse**: open Settings, **Privacy**. **Browser history** lets Manicule count every visit to a bookmarked page, not just the ones you open from Manicule. **Open tabs** lets the launcher list your tabs, and **Keep full copy** find the page's tab. **Read open pages** lets **Keep full copy** read that page, and **Downloads** lets **Save as…** write files. Turn one off, and Manicule asks again when a command needs it. Under **Search learning**, **Clear what search has learned** wipes learning here, including filter counts and button choices. Other joined profiles still contribute to Best and can keep a filter button in place. Point at that row or Tab to it to see **Forget learning from**, which retires a named contribution from shared ranking. Match its ID against the ID shown in **More about this** on that profile.
 
 **Example**: you share your computer and would rather Manicule forgot what you opened. Click **Clear what search has learned**; Best then starts without this profile’s old learning.

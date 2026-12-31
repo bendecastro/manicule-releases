@@ -28,9 +28,9 @@ To install Manicule, see the [README](https://github.com/bendecastro/manicule-re
 
 Manicule shows up in five places in the browser. Use the one that fits what you are doing.
 
-![The full app: a folder's bookmarks in the list, and the details of the chosen one on the right](images/full-app.png)
+![The full app: Places on the left, a folder’s bookmarks in the middle and the chosen bookmark’s details on the right](images/full-app.png)
 
-- **Full app**: a tab with your list of bookmarks. The places panel (left) and the details (right) open when you ask for them, with `g` and `l`, and each can be pinned to stay.
+- **Full app**: a tab with your list of bookmarks. The places panel (left) and the details (right) open when you ask for them, with `,` and `l`, and each can be pinned to stay.
 - **Side panel**: the same library in the browser's side panel, beside the page you are reading. Bookmarks open in a new tab.
 - **New Tab**: a search box with what is due, what to read next and the bookmarks you use most. Settings, General, **New Tab** can switch back to the browser's own.
 - **Toolbar popup**: click Manicule's icon in the toolbar to save or remember the page you are on, or to search.

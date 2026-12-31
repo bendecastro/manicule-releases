@@ -11,7 +11,7 @@ The full app opens on one list, in the middle of the window. Two panels open bes
 
 **Mouse**: click a row. To go back up, click a folder before the list's title; where they do not fit, **…** lists them. On a narrow list, a message briefly covers the folder names but leaves **Places** and **⋯** in reach. In the side panel, **⋯** beside the title also has **Back** and **Forward**.
 
-**Example**: press `h` to open the places panel and `j` until Unsorted shows in the list. Press `l` to go into it, which closes the panel, then `j` to step through its bookmarks.
+**Example**: press `,` (comma) to open the places panel and `j` until Unsorted shows in the list. Press `l` to go into it, which closes the panel, then `j` to step through its bookmarks.
 
 ## Continue from another browser
 <!-- guide: places Continue -->
@@ -25,11 +25,13 @@ Look for **Continue** on New Tab with the search box empty, just after **Needs a
 ## Go to a place
 <!-- guide: commands goTo.prefix place.backForward place.backForwardArrows item.reveal -->
 
-Every place has a short key. Press `g`, and the places panel opens with each place's key beside it, so there is nothing to learn by heart. To find a place by name instead, press `g` then `Tab` and type in **Find a place**; `Enter` goes to the first place found.
+Press `,` to go straight to the current place in the panel, or to **Search** when you’re looking at results. Press `g` to see the places panel and its shortcut keys. To go by name instead, press `:`, type the name and choose **Go to …** in the Launcher.
 
-In lists such as All bookmarks, a bar marks the folder of the bookmark you are on. In Trash, an outline marks where it will go back. With Places beside the list, moving by key brings the folder into view. Clicking a bookmark leaves Places where it is.
+In lists such as All bookmarks, a bar marks the folder that holds the bookmark you’re on. A dot means it’s further inside. Click the arrows to follow the dots without leaving the list, or choose **Reveal in collection** in the Launcher to go straight there. In Trash, hollow marks show where a page will go back.
 
-**Keys**: `g` then `a` All bookmarks, `r` Read later, `z` Reminders, `m` Remembered, `f` Favorites, `s` Stacks, `t` Trash, `,` Settings, or a digit for a numbered folder (`0` is Unsorted). `g` then `w` shows the bookmark you are on in its own folder. `H` and `L` (or `Alt+←` and `Alt+→`) go back and forward through the places you visited. `Backspace` or `Esc` closes the panel. While it is open, `Tab` or `↓` moves into **Find a place**.
+**Keys**: `g` then `a` All bookmarks, `r` Read later, `z` Reminders, `m` Remembered, `f` Favorites, `s` Stacks, `t` Trash, `,` Settings, or a digit for a numbered folder (`0` is Unsorted). `g` then `w` shows the bookmark you are on in its own folder. `H` and `L` (or `Alt+←` and `Alt+→`) go back and forward through the places you visited. Press `g` then `Tab` or `↓` to browse from the current place. `Esc` returns to the list.
+
+Walk through Places with `j` and `k` to try each list. `h` shows the parent folder or takes you to the group heading. Press `Enter` to keep a place or `Esc` to go back. Once you preview a different list, `Esc` won’t bring back search results. Clicking a place makes it the new starting point, even with Places pinned. Folders and groups opened for the trip close when you leave their path, not while you walk. Open a group yourself to keep it open across tabs, the side panel and restarts. If a jump opened it for you, press `→` on its heading to keep it. In a pinned panel, the place you click stays under the pointer as far as the scroll range allows.
 
 **Mouse**: click **Places** before the list's title, then a place. A new place starts at the top. Return to a place and you’ll see the row you left. The heading stays in sight as you scroll and when you reopen a long list. Right-click a search result and choose **Reveal in collection** to see it in its folder. The browser’s Back and Forward buttons step through places. After opening a page from a saved place in this tab, use Back to return to the same bookmark and view.
 
@@ -47,9 +49,13 @@ Opening a bookmark takes you to the live website.
 **Example**: going through a folder of articles, press `Ctrl+Enter` on each one you want to read. They open in tabs behind Manicule.
 
 ## Keep a panel open
-<!-- guide: commands panel.pinPlaces panel.unpinPlaces panel.pinDetails panel.unpinDetails -->
+<!-- guide: commands panel.togglePlaces panel.pinPlaces panel.unpinPlaces panel.pinDetails panel.unpinDetails -->
 
 The places and details panels open when you ask and close once you have made a choice. Pin one to keep it open beside the list: a pinned panel also opens whenever you open the full app again. The side panel and narrow windows have no pin, since a panel covers the list there.
+
+Inside the panel, click **Details** or focus it and press `Enter` to show or hide the extra fields. That choice is separate from the pin. The full app and side panel each remember it on this browser. Editing shows the fields without changing your choice. In a private window, a change lasts only for this visit.
+
+In Places, press `,` again or click **Close** to keep the list you’re looking at and hide the panel without unpinning it. To go back instead, press `Esc`. If details are open, the first `Esc` closes them.
 
 **Keys**: press `:`, type `Pin`, and choose **Pin the places panel** or **Pin the details panel**. **Unpin** works the same way.
 

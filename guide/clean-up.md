@@ -9,7 +9,7 @@ Deleting a bookmark removes it from the browser. Its tags and note wait in **Tra
 
 To bring back a folder, try **Undo** in the notice or **Activity** (`g` then `u`) → **Undo delete** in the browser where you deleted it. Try this before restoring individual pages. Restoring a page or deleting it for good can stop the whole folder’s Undo. If Undo is unavailable, restore the remaining pages one at a time in **Trash**.
 
-**Keys**: `d` deletes the bookmark or folder you are on, or everything selected. `g` then `t` goes to Trash. In Trash, `r` or `Enter` restores a page to where it was; the row you are on says where that is. To restore into another folder, cut it with `x`, go to that folder and paste with `p`.
+**Keys**: `d` deletes the bookmark or folder you are on, or everything selected. `g` then `t` goes to Trash. In Trash, `r` or `Enter` restores a page to where it was; the row you are on says where that is. In Places, a hollow bar marks the folder. A hollow dot means the folder is further inside. To restore into another folder, cut it with `x`, go to that folder and paste with `p`.
 
 **Mouse**: point at a row and click its delete button, or right-click it and choose **Delete**. In Trash, point at a row and click **Restore**, or **Restore to…** to choose the folder. In a narrow window, **Restore to…** is under the row's **⋯**.
 
@@ -66,6 +66,10 @@ When an agent asks for a large or destructive change, it waits at the top of Act
 Open **Duplicates** under **Tidy up**, or type `duplicates` in the launcher. Each page is listed once, with its copies under it. A copy shows its folder, and its title if that differs. The copy you are on, or point at, adds its date, tags and note as far as they fit. Press `Enter` or click a copy to open it. Press `d` or click its **Remove** button to send just that copy to Trash.
 
 To change the order, press `s`, or click **⋯** beside the heading, and choose **Largest group**, **Folder** or **Date added**.
+
+**Duplicates**, **Broken links** and **Missing details** each remember their own order. A change from another window or computer takes effect when you return to the list. A private window changes the order only for this visit.
+
+If you’ve joined a library and the helper answers but the folder is unavailable, your choice waits in this browser, even after a restart. If the helper doesn’t answer, a new choice lasts only for this visit. A choice already waiting still counts. If you rejoin the same library, waiting choices carry over only if settings sharing was already active there.
 
 1. Click **Clean up** to see which copies would go to Trash. The safe pile proposes a keeper for copies in one folder or where at most one copy carries anything of its own.
 2. Press `Tab` to reach a group and use `←` or `→` to choose a keeper or **Skip this group**. You can change the proposed keeper in **Safe removals**. **Review** starts on Skip. Leave carry-over on to add tags, notes, Favorite and Read later to the keeper, or turn it off to leave the keeper's fields alone.
@@ -125,7 +129,7 @@ For a changed file or a conflict copy, read the differences before choosing. One
 ## See what needs attention
 <!-- guide: commands goTo.needsAttention attention.dismiss; places Needs attention -->
 
-**Needs attention** lists things to act on: a helper that needs an update or does not answer, a scheduled backup that failed, stored data the browser may clear or has cleared, and bookmarks that are due. Each row says what happened and has one button to fix it. **Library setup** is an offer, not trouble: once the helper is connected it asks you to [set up or join your library, or stay independent](settings.md#share-your-library-with-your-other-browsers). Two more offers can follow, each until you answer it: **Allow** lets search rank by your browser history, and **Set up** keeps tags and notes as files too, offered after you save one without the helper. You’ll find **Needs attention** under **Reminders** in the places panel while there’s something in it or it’s open. The toolbar icon, popup and places panel count rows marked with a warning triangle. Two conflicts in one row count as one warning. Due bookmarks and offers don’t count. Fix the problem and its warning goes away.
+**Needs attention** lists things to act on: a helper that needs an update or does not answer, a scheduled backup that failed, stored data the browser may clear or has cleared, and bookmarks that are due. Each row says what happened and has one button to fix it. **Library setup** is an offer, not trouble: once the helper is connected it asks you to [set up or join your library, or stay independent](settings.md#share-your-library-with-your-other-browsers). Two more offers can follow, each until you answer it: **Allow** lets search rank by your browser history, and **Set up** keeps tags and notes as files too, offered after you save one without the helper. You’ll find **Needs attention** just below **Commands** when there’s a problem or an offer, or while it’s open. If only reminders are due, choose **Reminders**. You can still open **Needs attention** with `g n` or the Launcher. The toolbar icon, popup and places panel count rows marked with a warning triangle. Two conflicts in one row count as one warning. Due bookmarks and offers don’t count. Fix the problem and its warning goes away.
 
 **Keys**: `g` then `n` opens it. Move with `j` and `k` and press `Enter` to run the row's button. To hide a row you cannot fix now, press `d` on it (or click its **Dismiss** button, or choose **Dismiss** in the launcher); it comes back if the trouble changes (for example, a backup fails again). Some rows, such as lost stored data, cannot be dismissed.
 
